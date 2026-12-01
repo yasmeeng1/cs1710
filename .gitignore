@@ -1,0 +1,17 @@
+# Raw Arab Barometer microdata: requires registration at arabbarometer.org, so it is not published here.
+# (It is included in the course submission zip; see README "Rebuild the data".)
+data-pipeline/raw/
+
+# map builder dependencies (data-pipeline/build_pixel_map.mjs)
+node_modules/
+package-lock.json
+data-pipeline/package.json
+
+# Python / OS / editor clutter
+__pycache__/
+*.pyc
+.DS_Store
+__MACOSX/
+.vscode/
+.idea/
+*.swp

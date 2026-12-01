@@ -1,0 +1,9 @@
+country,share,n,questions,modal_answers
+Iraq,1.0,1134,7,Q1005=A housewife; Q104=No; Q301A=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses
+Jordan,2.7,580,7,Q1005=A student; Q104=Yes; Q301A=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses
+Kuwait,4.2,313,7,Q1005=A student; Q104=No; Q301A=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income covers expenses
+Lebanon,2.2,579,7,Q1005=A student; Q104=Yes; Q301A=No; Q421=Social media; Q867A=Worse; Q601_3=Disagree; Q1016=Income does not cover expenses
+Mauritania,0.5,409,7,Q1005=A student; Q104=No; Q301A=Yes; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses
+Morocco,1.9,849,7,Q1005=A student; Q104=Yes; Q301A=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses
+Palestine,1.1,400,6,Q1005=A housewife; Q104=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses
+Tunisia,2.1,474,7,Q1005=A student; Q104=Yes; Q301A=No; Q421=Social media; Q867A=Better; Q601_3=Agree; Q1016=Income does not cover expenses

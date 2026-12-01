@@ -1,0 +1,15 @@
+country,indicator,variable
+Jordan,will_vote,Q301B
+Kuwait,power_cuts,Q274A
+Kuwait,water_cuts,Q274B
+Kuwait,no_power,Q274A
+Kuwait,no_water,Q274B
+Kuwait,wasta_job,Q270_1
+Kuwait,bribe_job,Q271_1
+Kuwait,will_vote,Q301B
+Kuwait,would_go_no_papers,Q104C
+Lebanon,will_vote,Q301B
+Morocco,will_vote,Q301B
+Palestine,voted,Q301A
+Palestine,will_vote,Q301B
+Tunisia,will_vote,Q301B

@@ -1,0 +1,1873 @@
+country,group,indicator,chapter,value,n
+Egypt,all,news_social,hook,42.7,1220
+Egypt,18-29,news_social,hook,66.7,248
+Egypt,30-49,news_social,hook,43.4,618
+Egypt,50+,news_social,hook,13.5,353
+Egypt,18-29 F,news_social,hook,59.3,123
+Egypt,18-29 M,news_social,hook,74.0,125
+Egypt,50+ F,news_social,hook,8.8,128
+Egypt,50+ M,news_social,hook,16.5,225
+Egypt,all,news_tv,hook,45.3,1220
+Egypt,18-29,news_tv,hook,25.5,248
+Egypt,30-49,news_tv,hook,44.2,618
+Egypt,50+,news_tv,hook,70.3,353
+Egypt,18-29 F,news_tv,hook,31.1,123
+Egypt,18-29 M,news_tv,hook,19.9,125
+Egypt,50+ F,news_tv,hook,76.2,128
+Egypt,50+ M,news_tv,hook,66.5,225
+Egypt,all,social_5h,hook,17.3,790
+Egypt,18-29,social_5h,hook,27.7,211
+Egypt,30-49,social_5h,hook,12.5,443
+Egypt,50+,social_5h,hook,3.6,135
+Egypt,18-29 F,social_5h,hook,27.7,95
+Egypt,18-29 M,social_5h,hook,27.7,116
+Egypt,50+ F,social_5h,hook,,29
+Egypt,50+ M,social_5h,hook,4.6,106
+Egypt,all,corruption_large,basics,,0
+Egypt,18-29,corruption_large,basics,,0
+Egypt,30-49,corruption_large,basics,,0
+Egypt,50+,corruption_large,basics,,0
+Egypt,18-29 F,corruption_large,basics,,0
+Egypt,18-29 M,corruption_large,basics,,0
+Egypt,50+ F,corruption_large,basics,,0
+Egypt,50+ M,corruption_large,basics,,0
+Egypt,all,no_crackdown,basics,29.6,1220
+Egypt,18-29,no_crackdown,basics,31.4,247
+Egypt,30-49,no_crackdown,basics,30.4,619
+Egypt,50+,no_crackdown,basics,26.1,353
+Egypt,18-29 F,no_crackdown,basics,29.8,121
+Egypt,18-29 M,no_crackdown,basics,32.9,126
+Egypt,50+ F,no_crackdown,basics,24.3,127
+Egypt,50+ M,no_crackdown,basics,27.3,226
+Egypt,all,cant_cover,basics,74.4,1223
+Egypt,18-29,cant_cover,basics,65.8,249
+Egypt,30-49,cant_cover,basics,81.3,620
+Egypt,50+,cant_cover,basics,73.2,353
+Egypt,18-29 F,cant_cover,basics,70.5,123
+Egypt,18-29 M,cant_cover,basics,61.1,126
+Egypt,50+ F,cant_cover,basics,79.5,128
+Egypt,50+ M,cant_cover,basics,69.0,225
+Egypt,all,food_ran_out,basics,60.9,1224
+Egypt,18-29,food_ran_out,basics,54.3,249
+Egypt,30-49,food_ran_out,basics,64.0,620
+Egypt,50+,food_ran_out,basics,63.9,354
+Egypt,18-29 F,food_ran_out,basics,62.2,123
+Egypt,18-29 M,food_ran_out,basics,46.5,126
+Egypt,50+ F,food_ran_out,basics,73.2,128
+Egypt,50+ M,food_ran_out,basics,57.8,226
+Egypt,all,power_cuts,basics,16.8,1225
+Egypt,18-29,power_cuts,basics,15.3,249
+Egypt,30-49,power_cuts,basics,17.2,621
+Egypt,50+,power_cuts,basics,17.9,354
+Egypt,18-29 F,power_cuts,basics,14.4,123
+Egypt,18-29 M,power_cuts,basics,16.1,126
+Egypt,50+ F,power_cuts,basics,25.6,128
+Egypt,50+ M,power_cuts,basics,12.9,226
+Egypt,all,water_cuts,basics,16.8,1220
+Egypt,18-29,water_cuts,basics,15.8,248
+Egypt,30-49,water_cuts,basics,18.2,618
+Egypt,50+,water_cuts,basics,15.6,353
+Egypt,18-29 F,water_cuts,basics,18.6,122
+Egypt,18-29 M,water_cuts,basics,13.0,126
+Egypt,50+ F,water_cuts,basics,25.9,128
+Egypt,50+ M,water_cuts,basics,9.0,225
+Egypt,all,climate_critical,basics,52.3,1194
+Egypt,18-29,climate_critical,basics,54.6,245
+Egypt,30-49,climate_critical,basics,54.8,608
+Egypt,50+,climate_critical,basics,45.4,340
+Egypt,18-29 F,climate_critical,basics,54.2,120
+Egypt,18-29 M,climate_critical,basics,55.0,125
+Egypt,50+ F,climate_critical,basics,47.3,119
+Egypt,50+ M,climate_critical,basics,44.2,221
+Egypt,all,unemployed,jobs,5.7,1225
+Egypt,18-29,unemployed,jobs,11.7,249
+Egypt,30-49,unemployed,jobs,3.2,621
+Egypt,50+,unemployed,jobs,2.7,354
+Egypt,18-29 F,unemployed,jobs,14.2,123
+Egypt,18-29 M,unemployed,jobs,9.1,126
+Egypt,50+ F,unemployed,jobs,0.6,128
+Egypt,50+ M,unemployed,jobs,4.0,226
+Egypt,all,wasta_job,jobs,,0
+Egypt,18-29,wasta_job,jobs,,0
+Egypt,30-49,wasta_job,jobs,,0
+Egypt,50+,wasta_job,jobs,,0
+Egypt,18-29 F,wasta_job,jobs,,0
+Egypt,18-29 M,wasta_job,jobs,,0
+Egypt,50+ F,wasta_job,jobs,,0
+Egypt,50+ M,wasta_job,jobs,,0
+Egypt,all,bribe_job,jobs,,0
+Egypt,18-29,bribe_job,jobs,,0
+Egypt,30-49,bribe_job,jobs,,0
+Egypt,50+,bribe_job,jobs,,0
+Egypt,18-29 F,bribe_job,jobs,,0
+Egypt,18-29 M,bribe_job,jobs,,0
+Egypt,50+ F,bribe_job,jobs,,0
+Egypt,50+ M,bribe_job,jobs,,0
+Egypt,all,econ_bad,jobs,72.4,1223
+Egypt,18-29,econ_bad,jobs,71.7,249
+Egypt,30-49,econ_bad,jobs,73.1,620
+Egypt,50+,econ_bad,jobs,72.1,353
+Egypt,18-29 F,econ_bad,jobs,74.4,123
+Egypt,18-29 M,econ_bad,jobs,69.1,126
+Egypt,50+ F,econ_bad,jobs,82.6,127
+Egypt,50+ M,econ_bad,jobs,65.4,226
+Egypt,all,voted,voice,29.2,1223
+Egypt,18-29,voted,voice,17.8,249
+Egypt,30-49,voted,voice,31.7,620
+Egypt,50+,voted,voice,38.4,353
+Egypt,18-29 F,voted,voice,16.7,123
+Egypt,18-29 M,voted,voice,18.8,126
+Egypt,50+ F,voted,voice,31.0,128
+Egypt,50+ M,voted,voice,43.4,225
+Egypt,all,democracy_best,voice,81.4,1191
+Egypt,18-29,democracy_best,voice,85.9,242
+Egypt,30-49,democracy_best,voice,80.1,607
+Egypt,50+,democracy_best,voice,78.2,341
+Egypt,18-29 F,democracy_best,voice,86.1,117
+Egypt,18-29 M,democracy_best,voice,85.7,125
+Egypt,50+ F,democracy_best,voice,80.5,121
+Egypt,50+ M,democracy_best,voice,76.7,220
+Egypt,all,expression_limited,voice,62.5,1216
+Egypt,18-29,expression_limited,voice,57.3,248
+Egypt,30-49,expression_limited,voice,68.1,618
+Egypt,50+,expression_limited,voice,59.5,349
+Egypt,18-29 F,expression_limited,voice,53.9,122
+Egypt,18-29 M,expression_limited,voice,60.6,126
+Egypt,50+ F,expression_limited,voice,58.1,125
+Egypt,50+ M,expression_limited,voice,60.4,224
+Egypt,all,men_better_leaders,gender,76.8,1220
+Egypt,18-29,men_better_leaders,gender,78.4,248
+Egypt,30-49,men_better_leaders,gender,75.9,618
+Egypt,50+,men_better_leaders,gender,76.3,353
+Egypt,18-29 F,men_better_leaders,gender,74.1,122
+Egypt,18-29 M,men_better_leaders,gender,82.5,126
+Egypt,50+ F,men_better_leaders,gender,75.1,127
+Egypt,50+ M,men_better_leaders,gender,77.0,226
+Egypt,all,man_final_say,gender,64.9,1224
+Egypt,18-29,man_final_say,gender,61.5,249
+Egypt,30-49,man_final_say,gender,64.5,620
+Egypt,50+,man_final_say,gender,69.5,354
+Egypt,18-29 F,man_final_say,gender,47.4,123
+Egypt,18-29 M,man_final_say,gender,75.4,126
+Egypt,50+ F,man_final_say,gender,64.9,128
+Egypt,50+ M,man_final_say,gender,72.4,226
+Egypt,all,equal_work,gender,64.9,1221
+Egypt,18-29,equal_work,gender,62.0,247
+Egypt,30-49,equal_work,gender,67.6,619
+Egypt,50+,equal_work,gender,63.8,354
+Egypt,18-29 F,equal_work,gender,77.7,123
+Egypt,18-29 M,equal_work,gender,46.4,124
+Egypt,50+ F,equal_work,gender,67.1,128
+Egypt,50+ M,equal_work,gender,61.8,226
+Egypt,all,univ_men_first,gender,,0
+Egypt,18-29,univ_men_first,gender,,0
+Egypt,30-49,univ_men_first,gender,,0
+Egypt,50+,univ_men_first,gender,,0
+Egypt,18-29 F,univ_men_first,gender,,0
+Egypt,18-29 M,univ_men_first,gender,,0
+Egypt,50+ F,univ_men_first,gender,,0
+Egypt,50+ M,univ_men_first,gender,,0
+Egypt,all,thought_emigrating,exit,22.0,1224
+Egypt,18-29,thought_emigrating,exit,34.8,249
+Egypt,30-49,thought_emigrating,exit,19.8,620
+Egypt,50+,thought_emigrating,exit,10.4,354
+Egypt,18-29 F,thought_emigrating,exit,20.1,123
+Egypt,18-29 M,thought_emigrating,exit,49.3,126
+Egypt,50+ F,thought_emigrating,exit,1.4,128
+Egypt,50+ M,thought_emigrating,exit,16.2,226
+Egypt,all,would_go_no_papers,exit,2.0,238
+Egypt,18-29,would_go_no_papers,exit,2.2,77
+Egypt,30-49,would_go_no_papers,exit,2.3,126
+Egypt,50+,would_go_no_papers,exit,,34
+Egypt,18-29 F,would_go_no_papers,exit,,17
+Egypt,18-29 M,would_go_no_papers,exit,3.1,60
+Egypt,50+ F,would_go_no_papers,exit,,1
+Egypt,50+ M,would_go_no_papers,exit,,33
+Egypt,all,life_better_parents,future,42.2,1224
+Egypt,18-29,life_better_parents,future,44.2,248
+Egypt,30-49,life_better_parents,future,38.4,621
+Egypt,50+,life_better_parents,future,46.0,354
+Egypt,18-29 F,life_better_parents,future,43.8,123
+Egypt,18-29 M,life_better_parents,future,44.5,125
+Egypt,50+ F,life_better_parents,future,38.3,128
+Egypt,50+ M,life_better_parents,future,51.0,226
+Egypt,all,life_worse_parents,future,35.4,1224
+Egypt,18-29,life_worse_parents,future,27.3,248
+Egypt,30-49,life_worse_parents,future,38.6,621
+Egypt,50+,life_worse_parents,future,39.7,354
+Egypt,18-29 F,life_worse_parents,future,24.6,123
+Egypt,18-29 M,life_worse_parents,future,30.0,125
+Egypt,50+ F,life_worse_parents,future,47.5,128
+Egypt,50+ M,life_worse_parents,future,34.6,226
+Egypt,all,children_better,future,73.3,1156
+Egypt,18-29,children_better,future,75.4,237
+Egypt,30-49,children_better,future,72.7,580
+Egypt,50+,children_better,future,71.6,338
+Egypt,18-29 F,children_better,future,78.8,120
+Egypt,18-29 M,children_better,future,71.8,117
+Egypt,50+ F,children_better,future,70.4,122
+Egypt,50+ M,children_better,future,72.3,216
+Iraq,all,news_social,hook,51.2,1240
+Iraq,18-29,news_social,hook,56.3,590
+Iraq,30-49,news_social,hook,54.4,487
+Iraq,50+,news_social,hook,35.6,163
+Iraq,18-29 F,news_social,hook,53.5,297
+Iraq,18-29 M,news_social,hook,58.8,293
+Iraq,50+ F,news_social,hook,32.7,75
+Iraq,50+ M,news_social,hook,37.9,88
+Iraq,all,news_tv,hook,28.5,1240
+Iraq,18-29,news_tv,hook,24.4,590
+Iraq,30-49,news_tv,hook,24.6,487
+Iraq,50+,news_tv,hook,43.7,163
+Iraq,18-29 F,news_tv,hook,26.5,297
+Iraq,18-29 M,news_tv,hook,22.6,293
+Iraq,50+ F,news_tv,hook,41.9,75
+Iraq,50+ M,news_tv,hook,45.2,88
+Iraq,all,social_5h,hook,28.0,1080
+Iraq,18-29,social_5h,hook,37.5,529
+Iraq,30-49,social_5h,hook,22.1,420
+Iraq,50+,social_5h,hook,20.0,131
+Iraq,18-29 F,social_5h,hook,33.0,264
+Iraq,18-29 M,social_5h,hook,41.3,265
+Iraq,50+ F,social_5h,hook,13.1,63
+Iraq,50+ M,social_5h,hook,26.2,68
+Iraq,all,corruption_large,basics,65.3,1248
+Iraq,18-29,corruption_large,basics,64.2,593
+Iraq,30-49,corruption_large,basics,63.8,492
+Iraq,50+,corruption_large,basics,70.2,163
+Iraq,18-29 F,corruption_large,basics,61.6,299
+Iraq,18-29 M,corruption_large,basics,66.5,294
+Iraq,50+ F,corruption_large,basics,67.8,75
+Iraq,50+ M,corruption_large,basics,72.1,88
+Iraq,all,no_crackdown,basics,62.4,1145
+Iraq,18-29,no_crackdown,basics,62.2,551
+Iraq,30-49,no_crackdown,basics,63.8,441
+Iraq,50+,no_crackdown,basics,60.2,153
+Iraq,18-29 F,no_crackdown,basics,64.4,273
+Iraq,18-29 M,no_crackdown,basics,60.4,278
+Iraq,50+ F,no_crackdown,basics,67.3,68
+Iraq,50+ M,no_crackdown,basics,54.9,85
+Iraq,all,cant_cover,basics,61.7,1247
+Iraq,18-29,cant_cover,basics,55.1,594
+Iraq,30-49,cant_cover,basics,68.6,488
+Iraq,50+,cant_cover,basics,61.3,165
+Iraq,18-29 F,cant_cover,basics,57.8,300
+Iraq,18-29 M,cant_cover,basics,52.7,294
+Iraq,50+ F,cant_cover,basics,59.2,76
+Iraq,50+ M,cant_cover,basics,63.0,89
+Iraq,all,food_ran_out,basics,47.5,1229
+Iraq,18-29,food_ran_out,basics,39.7,586
+Iraq,30-49,food_ran_out,basics,58.6,480
+Iraq,50+,food_ran_out,basics,41.6,163
+Iraq,18-29 F,food_ran_out,basics,43.5,298
+Iraq,18-29 M,food_ran_out,basics,36.4,288
+Iraq,50+ F,food_ran_out,basics,43.6,76
+Iraq,50+ M,food_ran_out,basics,39.9,87
+Iraq,all,power_cuts,basics,78.6,1252
+Iraq,18-29,power_cuts,basics,76.1,595
+Iraq,30-49,power_cuts,basics,80.2,492
+Iraq,50+,power_cuts,basics,80.3,165
+Iraq,18-29 F,power_cuts,basics,73.0,301
+Iraq,18-29 M,power_cuts,basics,78.9,294
+Iraq,50+ F,power_cuts,basics,75.9,76
+Iraq,50+ M,power_cuts,basics,83.7,89
+Iraq,all,water_cuts,basics,66.3,1251
+Iraq,18-29,water_cuts,basics,64.5,595
+Iraq,30-49,water_cuts,basics,64.8,491
+Iraq,50+,water_cuts,basics,72.2,165
+Iraq,18-29 F,water_cuts,basics,63.4,301
+Iraq,18-29 M,water_cuts,basics,65.6,294
+Iraq,50+ F,water_cuts,basics,71.8,76
+Iraq,50+ M,water_cuts,basics,72.6,89
+Iraq,all,climate_critical,basics,67.2,1235
+Iraq,18-29,climate_critical,basics,64.9,588
+Iraq,30-49,climate_critical,basics,68.4,483
+Iraq,50+,climate_critical,basics,69.1,164
+Iraq,18-29 F,climate_critical,basics,66.8,295
+Iraq,18-29 M,climate_critical,basics,63.3,293
+Iraq,50+ F,climate_critical,basics,60.2,75
+Iraq,50+ M,climate_critical,basics,76.1,89
+Iraq,all,unemployed,jobs,10.2,1251
+Iraq,18-29,unemployed,jobs,14.6,595
+Iraq,30-49,unemployed,jobs,7.7,491
+Iraq,50+,unemployed,jobs,6.6,165
+Iraq,18-29 F,unemployed,jobs,6.4,301
+Iraq,18-29 M,unemployed,jobs,21.8,294
+Iraq,50+ F,unemployed,jobs,0.0,76
+Iraq,50+ M,unemployed,jobs,11.9,89
+Iraq,all,wasta_job,jobs,,0
+Iraq,18-29,wasta_job,jobs,,0
+Iraq,30-49,wasta_job,jobs,,0
+Iraq,50+,wasta_job,jobs,,0
+Iraq,18-29 F,wasta_job,jobs,,0
+Iraq,18-29 M,wasta_job,jobs,,0
+Iraq,50+ F,wasta_job,jobs,,0
+Iraq,50+ M,wasta_job,jobs,,0
+Iraq,all,bribe_job,jobs,,0
+Iraq,18-29,bribe_job,jobs,,0
+Iraq,30-49,bribe_job,jobs,,0
+Iraq,50+,bribe_job,jobs,,0
+Iraq,18-29 F,bribe_job,jobs,,0
+Iraq,18-29 M,bribe_job,jobs,,0
+Iraq,50+ F,bribe_job,jobs,,0
+Iraq,50+ M,bribe_job,jobs,,0
+Iraq,all,econ_bad,jobs,61.9,1252
+Iraq,18-29,econ_bad,jobs,62.4,595
+Iraq,30-49,econ_bad,jobs,63.2,492
+Iraq,50+,econ_bad,jobs,58.7,165
+Iraq,18-29 F,econ_bad,jobs,59.7,301
+Iraq,18-29 M,econ_bad,jobs,64.8,294
+Iraq,50+ F,econ_bad,jobs,53.0,76
+Iraq,50+ M,econ_bad,jobs,63.1,89
+Iraq,all,voted,voice,43.9,1249
+Iraq,18-29,voted,voice,25.1,594
+Iraq,30-49,voted,voice,51.7,491
+Iraq,50+,voted,voice,64.7,164
+Iraq,18-29 F,voted,voice,25.6,301
+Iraq,18-29 M,voted,voice,24.6,293
+Iraq,50+ F,voted,voice,64.5,75
+Iraq,50+ M,voted,voice,64.9,89
+Iraq,all,democracy_best,voice,77.0,1238
+Iraq,18-29,democracy_best,voice,78.3,591
+Iraq,30-49,democracy_best,voice,80.2,486
+Iraq,50+,democracy_best,voice,68.3,161
+Iraq,18-29 F,democracy_best,voice,77.5,300
+Iraq,18-29 M,democracy_best,voice,78.9,291
+Iraq,50+ F,democracy_best,voice,69.4,73
+Iraq,50+ M,democracy_best,voice,67.5,88
+Iraq,all,expression_limited,voice,63.2,1252
+Iraq,18-29,expression_limited,voice,70.0,595
+Iraq,30-49,expression_limited,voice,61.7,492
+Iraq,50+,expression_limited,voice,53.3,165
+Iraq,18-29 F,expression_limited,voice,69.3,301
+Iraq,18-29 M,expression_limited,voice,70.6,294
+Iraq,50+ F,expression_limited,voice,69.2,76
+Iraq,50+ M,expression_limited,voice,40.7,89
+Iraq,all,men_better_leaders,gender,77.3,1251
+Iraq,18-29,men_better_leaders,gender,77.3,594
+Iraq,30-49,men_better_leaders,gender,79.2,492
+Iraq,50+,men_better_leaders,gender,74.0,165
+Iraq,18-29 F,men_better_leaders,gender,65.3,301
+Iraq,18-29 M,men_better_leaders,gender,87.8,293
+Iraq,50+ F,men_better_leaders,gender,77.3,76
+Iraq,50+ M,men_better_leaders,gender,71.4,89
+Iraq,all,man_final_say,gender,77.0,1250
+Iraq,18-29,man_final_say,gender,79.6,594
+Iraq,30-49,man_final_say,gender,76.9,491
+Iraq,50+,man_final_say,gender,72.3,165
+Iraq,18-29 F,man_final_say,gender,70.5,301
+Iraq,18-29 M,man_final_say,gender,87.6,293
+Iraq,50+ F,man_final_say,gender,72.9,76
+Iraq,50+ M,man_final_say,gender,71.7,89
+Iraq,all,equal_work,gender,79.3,1251
+Iraq,18-29,equal_work,gender,78.4,594
+Iraq,30-49,equal_work,gender,80.9,492
+Iraq,50+,equal_work,gender,78.3,165
+Iraq,18-29 F,equal_work,gender,90.4,301
+Iraq,18-29 M,equal_work,gender,67.7,293
+Iraq,50+ F,equal_work,gender,87.3,76
+Iraq,50+ M,equal_work,gender,71.2,89
+Iraq,all,univ_men_first,gender,,0
+Iraq,18-29,univ_men_first,gender,,0
+Iraq,30-49,univ_men_first,gender,,0
+Iraq,50+,univ_men_first,gender,,0
+Iraq,18-29 F,univ_men_first,gender,,0
+Iraq,18-29 M,univ_men_first,gender,,0
+Iraq,50+ F,univ_men_first,gender,,0
+Iraq,50+ M,univ_men_first,gender,,0
+Iraq,all,thought_emigrating,exit,23.4,1249
+Iraq,18-29,thought_emigrating,exit,26.8,594
+Iraq,30-49,thought_emigrating,exit,24.9,490
+Iraq,50+,thought_emigrating,exit,14.5,165
+Iraq,18-29 F,thought_emigrating,exit,25.3,300
+Iraq,18-29 M,thought_emigrating,exit,28.1,294
+Iraq,50+ F,thought_emigrating,exit,8.6,76
+Iraq,50+ M,thought_emigrating,exit,19.2,89
+Iraq,all,would_go_no_papers,exit,40.6,313
+Iraq,18-29,would_go_no_papers,exit,43.4,164
+Iraq,30-49,would_go_no_papers,exit,39.2,126
+Iraq,50+,would_go_no_papers,exit,,23
+Iraq,18-29 F,would_go_no_papers,exit,28.9,79
+Iraq,18-29 M,would_go_no_papers,exit,54.9,85
+Iraq,50+ F,would_go_no_papers,exit,,8
+Iraq,50+ M,would_go_no_papers,exit,,15
+Iraq,all,life_better_parents,future,47.5,1252
+Iraq,18-29,life_better_parents,future,49.5,595
+Iraq,30-49,life_better_parents,future,46.2,492
+Iraq,50+,life_better_parents,future,46.4,165
+Iraq,18-29 F,life_better_parents,future,53.0,301
+Iraq,18-29 M,life_better_parents,future,46.3,294
+Iraq,50+ F,life_better_parents,future,48.0,76
+Iraq,50+ M,life_better_parents,future,45.1,89
+Iraq,all,life_worse_parents,future,23.6,1252
+Iraq,18-29,life_worse_parents,future,18.1,595
+Iraq,30-49,life_worse_parents,future,27.1,492
+Iraq,50+,life_worse_parents,future,27.6,165
+Iraq,18-29 F,life_worse_parents,future,18.8,301
+Iraq,18-29 M,life_worse_parents,future,17.5,294
+Iraq,50+ F,life_worse_parents,future,26.0,76
+Iraq,50+ M,life_worse_parents,future,28.9,89
+Iraq,all,children_better,future,60.2,1246
+Iraq,18-29,children_better,future,66.5,592
+Iraq,30-49,children_better,future,60.5,491
+Iraq,50+,children_better,future,47.9,163
+Iraq,18-29 F,children_better,future,70.0,299
+Iraq,18-29 M,children_better,future,63.5,293
+Iraq,50+ F,children_better,future,53.1,75
+Iraq,50+ M,children_better,future,43.8,88
+Jordan,all,news_social,hook,56.3,1258
+Jordan,18-29,news_social,hook,63.4,261
+Jordan,30-49,news_social,hook,60.2,492
+Jordan,50+,news_social,hook,36.6,505
+Jordan,18-29 F,news_social,hook,70.2,123
+Jordan,18-29 M,news_social,hook,58.4,138
+Jordan,50+ F,news_social,hook,37.7,243
+Jordan,50+ M,news_social,hook,35.6,262
+Jordan,all,news_tv,hook,31.9,1258
+Jordan,18-29,news_tv,hook,22.6,261
+Jordan,30-49,news_tv,hook,28.4,492
+Jordan,50+,news_tv,hook,54.5,505
+Jordan,18-29 F,news_tv,hook,22.0,123
+Jordan,18-29 M,news_tv,hook,23.0,138
+Jordan,50+ F,news_tv,hook,52.9,243
+Jordan,50+ M,news_tv,hook,55.9,262
+Jordan,all,social_5h,hook,39.6,1162
+Jordan,18-29,social_5h,hook,58.4,258
+Jordan,30-49,social_5h,hook,33.4,480
+Jordan,50+,social_5h,hook,16.9,424
+Jordan,18-29 F,social_5h,hook,54.7,122
+Jordan,18-29 M,social_5h,hook,61.3,136
+Jordan,50+ F,social_5h,hook,17.3,207
+Jordan,50+ M,social_5h,hook,16.6,217
+Jordan,all,corruption_large,basics,44.6,1224
+Jordan,18-29,corruption_large,basics,42.1,254
+Jordan,30-49,corruption_large,basics,45.2,478
+Jordan,50+,corruption_large,basics,47.8,492
+Jordan,18-29 F,corruption_large,basics,44.2,118
+Jordan,18-29 M,corruption_large,basics,40.6,136
+Jordan,50+ F,corruption_large,basics,43.2,235
+Jordan,50+ M,corruption_large,basics,51.7,257
+Jordan,all,no_crackdown,basics,44.6,1143
+Jordan,18-29,no_crackdown,basics,43.5,227
+Jordan,30-49,no_crackdown,basics,45.9,450
+Jordan,50+,no_crackdown,basics,44.0,466
+Jordan,18-29 F,no_crackdown,basics,42.6,110
+Jordan,18-29 M,no_crackdown,basics,44.3,117
+Jordan,50+ F,no_crackdown,basics,40.2,225
+Jordan,50+ M,no_crackdown,basics,47.3,241
+Jordan,all,cant_cover,basics,69.2,1264
+Jordan,18-29,cant_cover,basics,60.0,261
+Jordan,30-49,cant_cover,basics,74.4,494
+Jordan,50+,cant_cover,basics,74.7,509
+Jordan,18-29 F,cant_cover,basics,65.5,123
+Jordan,18-29 M,cant_cover,basics,55.9,138
+Jordan,50+ F,cant_cover,basics,81.3,246
+Jordan,50+ M,cant_cover,basics,69.0,263
+Jordan,all,food_ran_out,basics,61.0,1261
+Jordan,18-29,food_ran_out,basics,53.8,261
+Jordan,30-49,food_ran_out,basics,65.7,493
+Jordan,50+,food_ran_out,basics,64.1,507
+Jordan,18-29 F,food_ran_out,basics,65.7,123
+Jordan,18-29 M,food_ran_out,basics,45.1,138
+Jordan,50+ F,food_ran_out,basics,66.9,246
+Jordan,50+ M,food_ran_out,basics,61.6,261
+Jordan,all,power_cuts,basics,2.0,1261
+Jordan,18-29,power_cuts,basics,1.9,261
+Jordan,30-49,power_cuts,basics,2.5,492
+Jordan,50+,power_cuts,basics,1.3,508
+Jordan,18-29 F,power_cuts,basics,4.5,122
+Jordan,18-29 M,power_cuts,basics,0.0,139
+Jordan,50+ F,power_cuts,basics,0.2,245
+Jordan,50+ M,power_cuts,basics,2.3,263
+Jordan,all,water_cuts,basics,11.7,1256
+Jordan,18-29,water_cuts,basics,11.5,260
+Jordan,30-49,water_cuts,basics,11.5,491
+Jordan,50+,water_cuts,basics,12.4,505
+Jordan,18-29 F,water_cuts,basics,12.3,121
+Jordan,18-29 M,water_cuts,basics,10.9,139
+Jordan,50+ F,water_cuts,basics,12.2,243
+Jordan,50+ M,water_cuts,basics,12.5,262
+Jordan,all,climate_critical,basics,47.1,1229
+Jordan,18-29,climate_critical,basics,42.1,252
+Jordan,30-49,climate_critical,basics,49.7,484
+Jordan,50+,climate_critical,basics,50.4,493
+Jordan,18-29 F,climate_critical,basics,52.4,121
+Jordan,18-29 M,climate_critical,basics,34.3,131
+Jordan,50+ F,climate_critical,basics,53.1,243
+Jordan,50+ M,climate_critical,basics,48.0,250
+Jordan,all,unemployed,jobs,16.5,1262
+Jordan,18-29,unemployed,jobs,24.3,261
+Jordan,30-49,unemployed,jobs,15.7,492
+Jordan,50+,unemployed,jobs,4.7,509
+Jordan,18-29 F,unemployed,jobs,27.2,123
+Jordan,18-29 M,unemployed,jobs,22.1,138
+Jordan,50+ F,unemployed,jobs,2.7,246
+Jordan,50+ M,unemployed,jobs,6.5,263
+Jordan,all,wasta_job,jobs,,0
+Jordan,18-29,wasta_job,jobs,,0
+Jordan,30-49,wasta_job,jobs,,0
+Jordan,50+,wasta_job,jobs,,0
+Jordan,18-29 F,wasta_job,jobs,,0
+Jordan,18-29 M,wasta_job,jobs,,0
+Jordan,50+ F,wasta_job,jobs,,0
+Jordan,50+ M,wasta_job,jobs,,0
+Jordan,all,bribe_job,jobs,,0
+Jordan,18-29,bribe_job,jobs,,0
+Jordan,30-49,bribe_job,jobs,,0
+Jordan,50+,bribe_job,jobs,,0
+Jordan,18-29 F,bribe_job,jobs,,0
+Jordan,18-29 M,bribe_job,jobs,,0
+Jordan,50+ F,bribe_job,jobs,,0
+Jordan,50+ M,bribe_job,jobs,,0
+Jordan,all,econ_bad,jobs,72.8,1265
+Jordan,18-29,econ_bad,jobs,65.3,261
+Jordan,30-49,econ_bad,jobs,76.7,495
+Jordan,50+,econ_bad,jobs,77.9,509
+Jordan,18-29 F,econ_bad,jobs,65.2,123
+Jordan,18-29 M,econ_bad,jobs,65.4,138
+Jordan,50+ F,econ_bad,jobs,75.4,246
+Jordan,50+ M,econ_bad,jobs,80.1,263
+Jordan,all,voted,voice,53.5,1266
+Jordan,18-29,voted,voice,48.2,262
+Jordan,30-49,voted,voice,51.7,495
+Jordan,50+,voted,voice,66.3,509
+Jordan,18-29 F,voted,voice,42.3,123
+Jordan,18-29 M,voted,voice,52.5,139
+Jordan,50+ F,voted,voice,60.0,246
+Jordan,50+ M,voted,voice,71.8,263
+Jordan,all,democracy_best,voice,89.0,1236
+Jordan,18-29,democracy_best,voice,88.9,255
+Jordan,30-49,democracy_best,voice,90.0,485
+Jordan,50+,democracy_best,voice,87.3,496
+Jordan,18-29 F,democracy_best,voice,88.4,120
+Jordan,18-29 M,democracy_best,voice,89.3,135
+Jordan,50+ F,democracy_best,voice,87.3,239
+Jordan,50+ M,democracy_best,voice,87.4,257
+Jordan,all,expression_limited,voice,54.2,1260
+Jordan,18-29,expression_limited,voice,51.5,261
+Jordan,30-49,expression_limited,voice,54.7,494
+Jordan,50+,expression_limited,voice,57.9,505
+Jordan,18-29 F,expression_limited,voice,61.8,123
+Jordan,18-29 M,expression_limited,voice,43.8,138
+Jordan,50+ F,expression_limited,voice,54.0,245
+Jordan,50+ M,expression_limited,voice,61.2,260
+Jordan,all,men_better_leaders,gender,76.4,1265
+Jordan,18-29,men_better_leaders,gender,78.5,262
+Jordan,30-49,men_better_leaders,gender,75.4,495
+Jordan,50+,men_better_leaders,gender,74.9,508
+Jordan,18-29 F,men_better_leaders,gender,70.8,123
+Jordan,18-29 M,men_better_leaders,gender,84.1,139
+Jordan,50+ F,men_better_leaders,gender,69.4,245
+Jordan,50+ M,men_better_leaders,gender,79.6,263
+Jordan,all,man_final_say,gender,69.0,1266
+Jordan,18-29,man_final_say,gender,68.2,262
+Jordan,30-49,man_final_say,gender,70.6,495
+Jordan,50+,man_final_say,gender,67.3,509
+Jordan,18-29 F,man_final_say,gender,53.2,123
+Jordan,18-29 M,man_final_say,gender,79.2,139
+Jordan,50+ F,man_final_say,gender,62.8,246
+Jordan,50+ M,man_final_say,gender,71.3,263
+Jordan,all,equal_work,gender,65.4,1266
+Jordan,18-29,equal_work,gender,64.6,262
+Jordan,30-49,equal_work,gender,66.0,495
+Jordan,50+,equal_work,gender,65.7,509
+Jordan,18-29 F,equal_work,gender,84.5,123
+Jordan,18-29 M,equal_work,gender,50.0,139
+Jordan,50+ F,equal_work,gender,76.0,246
+Jordan,50+ M,equal_work,gender,56.9,263
+Jordan,all,univ_men_first,gender,,0
+Jordan,18-29,univ_men_first,gender,,0
+Jordan,30-49,univ_men_first,gender,,0
+Jordan,50+,univ_men_first,gender,,0
+Jordan,18-29 F,univ_men_first,gender,,0
+Jordan,18-29 M,univ_men_first,gender,,0
+Jordan,50+ F,univ_men_first,gender,,0
+Jordan,50+ M,univ_men_first,gender,,0
+Jordan,all,thought_emigrating,exit,43.8,1263
+Jordan,18-29,thought_emigrating,exit,52.7,262
+Jordan,30-49,thought_emigrating,exit,44.6,492
+Jordan,50+,thought_emigrating,exit,27.0,509
+Jordan,18-29 F,thought_emigrating,exit,37.7,123
+Jordan,18-29 M,thought_emigrating,exit,63.6,139
+Jordan,50+ F,thought_emigrating,exit,15.0,246
+Jordan,50+ M,thought_emigrating,exit,37.2,263
+Jordan,all,would_go_no_papers,exit,14.0,446
+Jordan,18-29,would_go_no_papers,exit,14.2,136
+Jordan,30-49,would_go_no_papers,exit,14.8,188
+Jordan,50+,would_go_no_papers,exit,10.8,122
+Jordan,18-29 F,would_go_no_papers,exit,6.1,50
+Jordan,18-29 M,would_go_no_papers,exit,17.7,86
+Jordan,50+ F,would_go_no_papers,exit,,38
+Jordan,50+ M,would_go_no_papers,exit,12.6,84
+Jordan,all,life_better_parents,future,45.8,1263
+Jordan,18-29,life_better_parents,future,50.7,260
+Jordan,30-49,life_better_parents,future,41.4,495
+Jordan,50+,life_better_parents,future,45.9,508
+Jordan,18-29 F,life_better_parents,future,53.7,122
+Jordan,18-29 M,life_better_parents,future,48.5,138
+Jordan,50+ F,life_better_parents,future,44.6,246
+Jordan,50+ M,life_better_parents,future,47.0,262
+Jordan,all,life_worse_parents,future,31.0,1263
+Jordan,18-29,life_worse_parents,future,21.2,260
+Jordan,30-49,life_worse_parents,future,36.3,495
+Jordan,50+,life_worse_parents,future,37.3,508
+Jordan,18-29 F,life_worse_parents,future,15.8,122
+Jordan,18-29 M,life_worse_parents,future,25.1,138
+Jordan,50+ F,life_worse_parents,future,37.3,246
+Jordan,50+ M,life_worse_parents,future,37.3,262
+Jordan,all,children_better,future,58.9,1229
+Jordan,18-29,children_better,future,62.6,255
+Jordan,30-49,children_better,future,58.0,484
+Jordan,50+,children_better,future,54.3,490
+Jordan,18-29 F,children_better,future,65.3,120
+Jordan,18-29 M,children_better,future,60.7,135
+Jordan,50+ F,children_better,future,60.5,236
+Jordan,50+ M,children_better,future,49.0,254
+Lebanon,all,news_social,hook,57.3,1197
+Lebanon,18-29,news_social,hook,83.6,221
+Lebanon,30-49,news_social,hook,64.7,546
+Lebanon,50+,news_social,hook,30.3,427
+Lebanon,18-29 F,news_social,hook,90.5,129
+Lebanon,18-29 M,news_social,hook,73.8,92
+Lebanon,50+ F,news_social,hook,30.9,201
+Lebanon,50+ M,news_social,hook,29.8,226
+Lebanon,all,news_tv,hook,33.8,1197
+Lebanon,18-29,news_tv,hook,10.5,221
+Lebanon,30-49,news_tv,hook,24.4,546
+Lebanon,50+,news_tv,hook,60.6,427
+Lebanon,18-29 F,news_tv,hook,4.9,129
+Lebanon,18-29 M,news_tv,hook,18.4,92
+Lebanon,50+ F,news_tv,hook,60.9,201
+Lebanon,50+ M,news_tv,hook,60.4,226
+Lebanon,all,social_5h,hook,40.5,1146
+Lebanon,18-29,social_5h,hook,66.3,219
+Lebanon,30-49,social_5h,hook,35.1,541
+Lebanon,50+,social_5h,hook,24.2,384
+Lebanon,18-29 F,social_5h,hook,64.2,126
+Lebanon,18-29 M,social_5h,hook,69.2,93
+Lebanon,50+ F,social_5h,hook,22.3,178
+Lebanon,50+ M,social_5h,hook,25.9,206
+Lebanon,all,corruption_large,basics,57.6,1200
+Lebanon,18-29,corruption_large,basics,61.6,222
+Lebanon,30-49,corruption_large,basics,52.8,548
+Lebanon,50+,corruption_large,basics,59.1,427
+Lebanon,18-29 F,corruption_large,basics,57.6,129
+Lebanon,18-29 M,corruption_large,basics,67.2,93
+Lebanon,50+ F,corruption_large,basics,59.4,201
+Lebanon,50+ M,corruption_large,basics,58.7,226
+Lebanon,all,no_crackdown,basics,72.8,1192
+Lebanon,18-29,no_crackdown,basics,80.2,221
+Lebanon,30-49,no_crackdown,basics,66.0,546
+Lebanon,50+,no_crackdown,basics,73.3,423
+Lebanon,18-29 F,no_crackdown,basics,83.6,129
+Lebanon,18-29 M,no_crackdown,basics,75.3,92
+Lebanon,50+ F,no_crackdown,basics,72.9,201
+Lebanon,50+ M,no_crackdown,basics,73.6,222
+Lebanon,all,cant_cover,basics,57.1,1196
+Lebanon,18-29,cant_cover,basics,58.0,222
+Lebanon,30-49,cant_cover,basics,56.8,545
+Lebanon,50+,cant_cover,basics,56.9,427
+Lebanon,18-29 F,cant_cover,basics,57.9,129
+Lebanon,18-29 M,cant_cover,basics,58.2,93
+Lebanon,50+ F,cant_cover,basics,57.6,201
+Lebanon,50+ M,cant_cover,basics,56.3,226
+Lebanon,all,food_ran_out,basics,28.5,1199
+Lebanon,18-29,food_ran_out,basics,17.5,222
+Lebanon,30-49,food_ran_out,basics,30.2,548
+Lebanon,50+,food_ran_out,basics,34.8,426
+Lebanon,18-29 F,food_ran_out,basics,17.3,129
+Lebanon,18-29 M,food_ran_out,basics,17.8,93
+Lebanon,50+ F,food_ran_out,basics,34.9,200
+Lebanon,50+ M,food_ran_out,basics,34.7,226
+Lebanon,all,power_cuts,basics,85.7,1199
+Lebanon,18-29,power_cuts,basics,83.2,221
+Lebanon,30-49,power_cuts,basics,83.2,548
+Lebanon,50+,power_cuts,basics,89.8,427
+Lebanon,18-29 F,power_cuts,basics,87.0,128
+Lebanon,18-29 M,power_cuts,basics,77.8,93
+Lebanon,50+ F,power_cuts,basics,88.0,201
+Lebanon,50+ M,power_cuts,basics,91.5,226
+Lebanon,all,water_cuts,basics,63.2,1199
+Lebanon,18-29,water_cuts,basics,55.1,221
+Lebanon,30-49,water_cuts,basics,65.0,548
+Lebanon,50+,water_cuts,basics,67.9,427
+Lebanon,18-29 F,water_cuts,basics,54.0,128
+Lebanon,18-29 M,water_cuts,basics,56.7,93
+Lebanon,50+ F,water_cuts,basics,65.1,201
+Lebanon,50+ M,water_cuts,basics,70.3,226
+Lebanon,all,climate_critical,basics,73.0,1188
+Lebanon,18-29,climate_critical,basics,68.2,217
+Lebanon,30-49,climate_critical,basics,70.7,544
+Lebanon,50+,climate_critical,basics,79.1,424
+Lebanon,18-29 F,climate_critical,basics,65.2,127
+Lebanon,18-29 M,climate_critical,basics,72.3,90
+Lebanon,50+ F,climate_critical,basics,79.7,199
+Lebanon,50+ M,climate_critical,basics,78.5,225
+Lebanon,all,unemployed,jobs,4.7,1197
+Lebanon,18-29,unemployed,jobs,11.2,221
+Lebanon,30-49,unemployed,jobs,3.2,546
+Lebanon,50+,unemployed,jobs,1.0,427
+Lebanon,18-29 F,unemployed,jobs,9.4,128
+Lebanon,18-29 M,unemployed,jobs,13.8,93
+Lebanon,50+ F,unemployed,jobs,0.8,201
+Lebanon,50+ M,unemployed,jobs,1.2,226
+Lebanon,all,wasta_job,jobs,,0
+Lebanon,18-29,wasta_job,jobs,,0
+Lebanon,30-49,wasta_job,jobs,,0
+Lebanon,50+,wasta_job,jobs,,0
+Lebanon,18-29 F,wasta_job,jobs,,0
+Lebanon,18-29 M,wasta_job,jobs,,0
+Lebanon,50+ F,wasta_job,jobs,,0
+Lebanon,50+ M,wasta_job,jobs,,0
+Lebanon,all,bribe_job,jobs,,0
+Lebanon,18-29,bribe_job,jobs,,0
+Lebanon,30-49,bribe_job,jobs,,0
+Lebanon,50+,bribe_job,jobs,,0
+Lebanon,18-29 F,bribe_job,jobs,,0
+Lebanon,18-29 M,bribe_job,jobs,,0
+Lebanon,50+ F,bribe_job,jobs,,0
+Lebanon,50+ M,bribe_job,jobs,,0
+Lebanon,all,econ_bad,jobs,94.8,1198
+Lebanon,18-29,econ_bad,jobs,93.3,221
+Lebanon,30-49,econ_bad,jobs,94.0,547
+Lebanon,50+,econ_bad,jobs,96.8,427
+Lebanon,18-29 F,econ_bad,jobs,92.3,128
+Lebanon,18-29 M,econ_bad,jobs,94.7,93
+Lebanon,50+ F,econ_bad,jobs,97.1,201
+Lebanon,50+ M,econ_bad,jobs,96.5,226
+Lebanon,all,voted,voice,59.1,1192
+Lebanon,18-29,voted,voice,24.0,221
+Lebanon,30-49,voted,voice,74.8,545
+Lebanon,50+,voted,voice,72.1,423
+Lebanon,18-29 F,voted,voice,25.9,129
+Lebanon,18-29 M,voted,voice,21.4,92
+Lebanon,50+ F,voted,voice,70.7,198
+Lebanon,50+ M,voted,voice,73.4,225
+Lebanon,all,democracy_best,voice,83.3,1180
+Lebanon,18-29,democracy_best,voice,79.6,213
+Lebanon,30-49,democracy_best,voice,82.0,542
+Lebanon,50+,democracy_best,voice,87.7,424
+Lebanon,18-29 F,democracy_best,voice,80.6,125
+Lebanon,18-29 M,democracy_best,voice,78.2,88
+Lebanon,50+ F,democracy_best,voice,89.1,199
+Lebanon,50+ M,democracy_best,voice,86.4,225
+Lebanon,all,expression_limited,voice,41.0,1199
+Lebanon,18-29,expression_limited,voice,34.9,222
+Lebanon,30-49,expression_limited,voice,47.7,548
+Lebanon,50+,expression_limited,voice,39.5,426
+Lebanon,18-29 F,expression_limited,voice,35.0,129
+Lebanon,18-29 M,expression_limited,voice,34.8,93
+Lebanon,50+ F,expression_limited,voice,32.9,200
+Lebanon,50+ M,expression_limited,voice,45.4,226
+Lebanon,all,men_better_leaders,gender,43.9,1196
+Lebanon,18-29,men_better_leaders,gender,41.8,222
+Lebanon,30-49,men_better_leaders,gender,46.2,547
+Lebanon,50+,men_better_leaders,gender,43.1,425
+Lebanon,18-29 F,men_better_leaders,gender,30.8,129
+Lebanon,18-29 M,men_better_leaders,gender,57.2,93
+Lebanon,50+ F,men_better_leaders,gender,31.0,200
+Lebanon,50+ M,men_better_leaders,gender,53.9,225
+Lebanon,all,man_final_say,gender,36.0,1198
+Lebanon,18-29,man_final_say,gender,30.8,222
+Lebanon,30-49,man_final_say,gender,38.1,547
+Lebanon,50+,man_final_say,gender,38.0,426
+Lebanon,18-29 F,man_final_say,gender,20.2,129
+Lebanon,18-29 M,man_final_say,gender,45.8,93
+Lebanon,50+ F,man_final_say,gender,31.7,201
+Lebanon,50+ M,man_final_say,gender,43.7,225
+Lebanon,all,equal_work,gender,82.6,1198
+Lebanon,18-29,equal_work,gender,80.4,222
+Lebanon,30-49,equal_work,gender,82.3,547
+Lebanon,50+,equal_work,gender,84.5,426
+Lebanon,18-29 F,equal_work,gender,89.8,129
+Lebanon,18-29 M,equal_work,gender,67.1,93
+Lebanon,50+ F,equal_work,gender,89.0,200
+Lebanon,50+ M,equal_work,gender,80.5,226
+Lebanon,all,univ_men_first,gender,,0
+Lebanon,18-29,univ_men_first,gender,,0
+Lebanon,30-49,univ_men_first,gender,,0
+Lebanon,50+,univ_men_first,gender,,0
+Lebanon,18-29 F,univ_men_first,gender,,0
+Lebanon,18-29 M,univ_men_first,gender,,0
+Lebanon,50+ F,univ_men_first,gender,,0
+Lebanon,50+ M,univ_men_first,gender,,0
+Lebanon,all,thought_emigrating,exit,28.6,1194
+Lebanon,18-29,thought_emigrating,exit,46.3,221
+Lebanon,30-49,thought_emigrating,exit,24.6,544
+Lebanon,50+,thought_emigrating,exit,19.0,427
+Lebanon,18-29 F,thought_emigrating,exit,44.7,128
+Lebanon,18-29 M,thought_emigrating,exit,48.5,93
+Lebanon,50+ F,thought_emigrating,exit,20.8,201
+Lebanon,50+ M,thought_emigrating,exit,17.4,226
+Lebanon,all,would_go_no_papers,exit,10.0,311
+Lebanon,18-29,would_go_no_papers,exit,4.0,100
+Lebanon,30-49,would_go_no_papers,exit,18.0,137
+Lebanon,50+,would_go_no_papers,exit,11.6,74
+Lebanon,18-29 F,would_go_no_papers,exit,1.0,51
+Lebanon,18-29 M,would_go_no_papers,exit,,49
+Lebanon,50+ F,would_go_no_papers,exit,,37
+Lebanon,50+ M,would_go_no_papers,exit,,37
+Lebanon,all,life_better_parents,future,21.8,1195
+Lebanon,18-29,life_better_parents,future,25.3,219
+Lebanon,30-49,life_better_parents,future,22.2,546
+Lebanon,50+,life_better_parents,future,18.8,427
+Lebanon,18-29 F,life_better_parents,future,29.5,127
+Lebanon,18-29 M,life_better_parents,future,19.3,92
+Lebanon,50+ F,life_better_parents,future,18.5,201
+Lebanon,50+ M,life_better_parents,future,19.0,226
+Lebanon,all,life_worse_parents,future,45.0,1195
+Lebanon,18-29,life_worse_parents,future,38.0,219
+Lebanon,30-49,life_worse_parents,future,48.9,546
+Lebanon,50+,life_worse_parents,future,47.2,427
+Lebanon,18-29 F,life_worse_parents,future,37.1,127
+Lebanon,18-29 M,life_worse_parents,future,39.3,92
+Lebanon,50+ F,life_worse_parents,future,49.7,201
+Lebanon,50+ M,life_worse_parents,future,45.0,226
+Lebanon,all,children_better,future,32.4,1148
+Lebanon,18-29,children_better,future,31.8,198
+Lebanon,30-49,children_better,future,34.8,530
+Lebanon,50+,children_better,future,31.0,418
+Lebanon,18-29 F,children_better,future,29.7,116
+Lebanon,18-29 M,children_better,future,34.7,82
+Lebanon,50+ F,children_better,future,32.4,194
+Lebanon,50+ M,children_better,future,29.7,224
+Mauritania,all,news_social,hook,35.1,1198
+Mauritania,18-29,news_social,hook,52.1,386
+Mauritania,30-49,news_social,hook,34.8,538
+Mauritania,50+,news_social,hook,5.1,267
+Mauritania,18-29 F,news_social,hook,52.8,227
+Mauritania,18-29 M,news_social,hook,51.0,159
+Mauritania,50+ F,news_social,hook,4.5,85
+Mauritania,50+ M,news_social,hook,5.4,182
+Mauritania,all,news_tv,hook,18.9,1198
+Mauritania,18-29,news_tv,hook,10.5,386
+Mauritania,30-49,news_tv,hook,23.9,538
+Mauritania,50+,news_tv,hook,25.9,267
+Mauritania,18-29 F,news_tv,hook,11.5,227
+Mauritania,18-29 M,news_tv,hook,9.1,159
+Mauritania,50+ F,news_tv,hook,16.0,85
+Mauritania,50+ M,news_tv,hook,31.5,182
+Mauritania,all,social_5h,hook,38.3,755
+Mauritania,18-29,social_5h,hook,48.8,299
+Mauritania,30-49,social_5h,hook,32.2,361
+Mauritania,50+,social_5h,hook,16.8,90
+Mauritania,18-29 F,social_5h,hook,47.9,174
+Mauritania,18-29 M,social_5h,hook,50.1,125
+Mauritania,50+ F,social_5h,hook,,15
+Mauritania,50+ M,social_5h,hook,17.4,75
+Mauritania,all,corruption_large,basics,37.7,1191
+Mauritania,18-29,corruption_large,basics,39.1,380
+Mauritania,30-49,corruption_large,basics,41.4,537
+Mauritania,50+,corruption_large,basics,29.3,267
+Mauritania,18-29 F,corruption_large,basics,34.6,225
+Mauritania,18-29 M,corruption_large,basics,45.5,155
+Mauritania,50+ F,corruption_large,basics,29.2,86
+Mauritania,50+ M,corruption_large,basics,29.5,181
+Mauritania,all,no_crackdown,basics,61.2,1139
+Mauritania,18-29,no_crackdown,basics,66.8,362
+Mauritania,30-49,no_crackdown,basics,59.7,521
+Mauritania,50+,no_crackdown,basics,55.2,250
+Mauritania,18-29 F,no_crackdown,basics,64.8,215
+Mauritania,18-29 M,no_crackdown,basics,69.7,147
+Mauritania,50+ F,no_crackdown,basics,56.5,80
+Mauritania,50+ M,no_crackdown,basics,54.4,170
+Mauritania,all,cant_cover,basics,48.2,1202
+Mauritania,18-29,cant_cover,basics,47.9,386
+Mauritania,30-49,cant_cover,basics,49.3,541
+Mauritania,50+,cant_cover,basics,45.7,268
+Mauritania,18-29 F,cant_cover,basics,43.9,227
+Mauritania,18-29 M,cant_cover,basics,53.5,159
+Mauritania,50+ F,cant_cover,basics,45.7,87
+Mauritania,50+ M,cant_cover,basics,45.6,181
+Mauritania,all,food_ran_out,basics,66.6,1194
+Mauritania,18-29,food_ran_out,basics,66.6,383
+Mauritania,30-49,food_ran_out,basics,68.3,539
+Mauritania,50+,food_ran_out,basics,64.0,267
+Mauritania,18-29 F,food_ran_out,basics,65.8,227
+Mauritania,18-29 M,food_ran_out,basics,67.7,156
+Mauritania,50+ F,food_ran_out,basics,64.5,87
+Mauritania,50+ M,food_ran_out,basics,63.7,180
+Mauritania,all,power_cuts,basics,60.7,685
+Mauritania,18-29,power_cuts,basics,64.4,201
+Mauritania,30-49,power_cuts,basics,61.0,329
+Mauritania,50+,power_cuts,basics,56.6,148
+Mauritania,18-29 F,power_cuts,basics,66.2,116
+Mauritania,18-29 M,power_cuts,basics,62.1,85
+Mauritania,50+ F,power_cuts,basics,,45
+Mauritania,50+ M,power_cuts,basics,53.7,103
+Mauritania,all,water_cuts,basics,63.8,802
+Mauritania,18-29,water_cuts,basics,64.2,248
+Mauritania,30-49,water_cuts,basics,63.7,382
+Mauritania,50+,water_cuts,basics,64.3,165
+Mauritania,18-29 F,water_cuts,basics,66.8,144
+Mauritania,18-29 M,water_cuts,basics,60.7,104
+Mauritania,50+ F,water_cuts,basics,,47
+Mauritania,50+ M,water_cuts,basics,60.9,118
+Mauritania,all,climate_critical,basics,54.9,1186
+Mauritania,18-29,climate_critical,basics,54.5,381
+Mauritania,30-49,climate_critical,basics,58.9,534
+Mauritania,50+,climate_critical,basics,49.9,265
+Mauritania,18-29 F,climate_critical,basics,54.2,226
+Mauritania,18-29 M,climate_critical,basics,55.0,155
+Mauritania,50+ F,climate_critical,basics,46.0,85
+Mauritania,50+ M,climate_critical,basics,52.2,180
+Mauritania,all,unemployed,jobs,15.8,1191
+Mauritania,18-29,unemployed,jobs,25.6,386
+Mauritania,30-49,unemployed,jobs,13.5,535
+Mauritania,50+,unemployed,jobs,2.1,265
+Mauritania,18-29 F,unemployed,jobs,26.9,227
+Mauritania,18-29 M,unemployed,jobs,23.7,159
+Mauritania,50+ F,unemployed,jobs,0.1,85
+Mauritania,50+ M,unemployed,jobs,3.3,180
+Mauritania,all,wasta_job,jobs,,0
+Mauritania,18-29,wasta_job,jobs,,0
+Mauritania,30-49,wasta_job,jobs,,0
+Mauritania,50+,wasta_job,jobs,,0
+Mauritania,18-29 F,wasta_job,jobs,,0
+Mauritania,18-29 M,wasta_job,jobs,,0
+Mauritania,50+ F,wasta_job,jobs,,0
+Mauritania,50+ M,wasta_job,jobs,,0
+Mauritania,all,bribe_job,jobs,,0
+Mauritania,18-29,bribe_job,jobs,,0
+Mauritania,30-49,bribe_job,jobs,,0
+Mauritania,50+,bribe_job,jobs,,0
+Mauritania,18-29 F,bribe_job,jobs,,0
+Mauritania,18-29 M,bribe_job,jobs,,0
+Mauritania,50+ F,bribe_job,jobs,,0
+Mauritania,50+ M,bribe_job,jobs,,0
+Mauritania,all,econ_bad,jobs,62.9,1199
+Mauritania,18-29,econ_bad,jobs,68.7,387
+Mauritania,30-49,econ_bad,jobs,59.3,539
+Mauritania,50+,econ_bad,jobs,59.0,267
+Mauritania,18-29 F,econ_bad,jobs,71.2,228
+Mauritania,18-29 M,econ_bad,jobs,65.2,159
+Mauritania,50+ F,econ_bad,jobs,56.8,86
+Mauritania,50+ M,econ_bad,jobs,60.2,181
+Mauritania,all,voted,voice,54.9,1204
+Mauritania,18-29,voted,voice,36.0,387
+Mauritania,30-49,voted,voice,65.1,541
+Mauritania,50+,voted,voice,71.2,269
+Mauritania,18-29 F,voted,voice,36.4,228
+Mauritania,18-29 M,voted,voice,35.5,159
+Mauritania,50+ F,voted,voice,65.5,87
+Mauritania,50+ M,voted,voice,74.6,182
+Mauritania,all,democracy_best,voice,74.7,1188
+Mauritania,18-29,democracy_best,voice,74.2,385
+Mauritania,30-49,democracy_best,voice,73.2,532
+Mauritania,50+,democracy_best,voice,78.3,264
+Mauritania,18-29 F,democracy_best,voice,76.1,226
+Mauritania,18-29 M,democracy_best,voice,71.6,159
+Mauritania,50+ F,democracy_best,voice,83.4,83
+Mauritania,50+ M,democracy_best,voice,75.4,181
+Mauritania,all,expression_limited,voice,54.7,1201
+Mauritania,18-29,expression_limited,voice,59.4,387
+Mauritania,30-49,expression_limited,voice,53.8,540
+Mauritania,50+,expression_limited,voice,48.6,267
+Mauritania,18-29 F,expression_limited,voice,57.1,228
+Mauritania,18-29 M,expression_limited,voice,62.7,159
+Mauritania,50+ F,expression_limited,voice,53.0,85
+Mauritania,50+ M,expression_limited,voice,46.0,182
+Mauritania,all,men_better_leaders,gender,81.6,1192
+Mauritania,18-29,men_better_leaders,gender,80.1,385
+Mauritania,30-49,men_better_leaders,gender,80.5,538
+Mauritania,50+,men_better_leaders,gender,86.1,263
+Mauritania,18-29 F,men_better_leaders,gender,74.7,227
+Mauritania,18-29 M,men_better_leaders,gender,87.7,158
+Mauritania,50+ F,men_better_leaders,gender,78.6,86
+Mauritania,50+ M,men_better_leaders,gender,90.7,177
+Mauritania,all,man_final_say,gender,78.4,1202
+Mauritania,18-29,man_final_say,gender,77.2,387
+Mauritania,30-49,man_final_say,gender,78.8,541
+Mauritania,50+,man_final_say,gender,79.2,268
+Mauritania,18-29 F,man_final_say,gender,69.3,228
+Mauritania,18-29 M,man_final_say,gender,88.2,159
+Mauritania,50+ F,man_final_say,gender,74.1,87
+Mauritania,50+ M,man_final_say,gender,82.2,181
+Mauritania,all,equal_work,gender,67.1,1201
+Mauritania,18-29,equal_work,gender,65.3,386
+Mauritania,30-49,equal_work,gender,67.3,540
+Mauritania,50+,equal_work,gender,69.9,268
+Mauritania,18-29 F,equal_work,gender,74.4,227
+Mauritania,18-29 M,equal_work,gender,52.6,159
+Mauritania,50+ F,equal_work,gender,89.7,86
+Mauritania,50+ M,equal_work,gender,58.3,182
+Mauritania,all,univ_men_first,gender,,0
+Mauritania,18-29,univ_men_first,gender,,0
+Mauritania,30-49,univ_men_first,gender,,0
+Mauritania,50+,univ_men_first,gender,,0
+Mauritania,18-29 F,univ_men_first,gender,,0
+Mauritania,18-29 M,univ_men_first,gender,,0
+Mauritania,50+ F,univ_men_first,gender,,0
+Mauritania,50+ M,univ_men_first,gender,,0
+Mauritania,all,thought_emigrating,exit,16.3,1199
+Mauritania,18-29,thought_emigrating,exit,24.6,385
+Mauritania,30-49,thought_emigrating,exit,12.4,539
+Mauritania,50+,thought_emigrating,exit,7.6,268
+Mauritania,18-29 F,thought_emigrating,exit,13.4,228
+Mauritania,18-29 M,thought_emigrating,exit,40.5,157
+Mauritania,50+ F,thought_emigrating,exit,4.8,87
+Mauritania,50+ M,thought_emigrating,exit,9.2,181
+Mauritania,all,would_go_no_papers,exit,33.2,175
+Mauritania,18-29,would_go_no_papers,exit,44.1,94
+Mauritania,30-49,would_go_no_papers,exit,21.4,65
+Mauritania,50+,would_go_no_papers,exit,,15
+Mauritania,18-29 F,would_go_no_papers,exit,,28
+Mauritania,18-29 M,would_go_no_papers,exit,46.1,66
+Mauritania,50+ F,would_go_no_papers,exit,,3
+Mauritania,50+ M,would_go_no_papers,exit,,12
+Mauritania,all,life_better_parents,future,55.6,1201
+Mauritania,18-29,life_better_parents,future,59.1,385
+Mauritania,30-49,life_better_parents,future,53.7,541
+Mauritania,50+,life_better_parents,future,52.3,269
+Mauritania,18-29 F,life_better_parents,future,55.5,227
+Mauritania,18-29 M,life_better_parents,future,64.3,158
+Mauritania,50+ F,life_better_parents,future,49.4,87
+Mauritania,50+ M,life_better_parents,future,54.0,182
+Mauritania,all,life_worse_parents,future,15.3,1201
+Mauritania,18-29,life_worse_parents,future,15.5,385
+Mauritania,30-49,life_worse_parents,future,16.4,541
+Mauritania,50+,life_worse_parents,future,13.4,269
+Mauritania,18-29 F,life_worse_parents,future,16.5,227
+Mauritania,18-29 M,life_worse_parents,future,14.2,158
+Mauritania,50+ F,life_worse_parents,future,17.4,87
+Mauritania,50+ M,life_worse_parents,future,11.0,182
+Mauritania,all,children_better,future,62.9,1182
+Mauritania,18-29,children_better,future,61.2,374
+Mauritania,30-49,children_better,future,64.9,534
+Mauritania,50+,children_better,future,62.4,267
+Mauritania,18-29 F,children_better,future,61.2,222
+Mauritania,18-29 M,children_better,future,61.2,152
+Mauritania,50+ F,children_better,future,62.9,87
+Mauritania,50+ M,children_better,future,62.1,180
+Morocco,all,news_social,hook,16.2,1189
+Morocco,18-29,news_social,hook,30.3,412
+Morocco,30-49,news_social,hook,12.6,576
+Morocco,50+,news_social,hook,9.1,196
+Morocco,18-29 F,news_social,hook,32.7,214
+Morocco,18-29 M,news_social,hook,27.6,198
+Morocco,50+ F,news_social,hook,6.7,87
+Morocco,50+ M,news_social,hook,11.3,109
+Morocco,all,news_tv,hook,30.3,1189
+Morocco,18-29,news_tv,hook,21.9,412
+Morocco,30-49,news_tv,hook,26.8,576
+Morocco,50+,news_tv,hook,41.8,196
+Morocco,18-29 F,news_tv,hook,21.8,214
+Morocco,18-29 M,news_tv,hook,22.1,198
+Morocco,50+ F,news_tv,hook,43.0,87
+Morocco,50+ M,news_tv,hook,40.7,109
+Morocco,all,social_5h,hook,16.4,1103
+Morocco,18-29,social_5h,hook,28.2,405
+Morocco,30-49,social_5h,hook,11.9,554
+Morocco,50+,social_5h,hook,10.5,139
+Morocco,18-29 F,social_5h,hook,21.9,209
+Morocco,18-29 M,social_5h,hook,35.0,196
+Morocco,50+ F,social_5h,hook,13.9,64
+Morocco,50+ M,social_5h,hook,7.4,75
+Morocco,all,corruption_large,basics,20.3,1203
+Morocco,18-29,corruption_large,basics,20.8,415
+Morocco,30-49,corruption_large,basics,21.1,588
+Morocco,50+,corruption_large,basics,19.8,195
+Morocco,18-29 F,corruption_large,basics,16.7,214
+Morocco,18-29 M,corruption_large,basics,25.2,201
+Morocco,50+ F,corruption_large,basics,20.6,86
+Morocco,50+ M,corruption_large,basics,19.1,109
+Morocco,all,no_crackdown,basics,52.2,1104
+Morocco,18-29,no_crackdown,basics,48.8,387
+Morocco,30-49,no_crackdown,basics,52.7,538
+Morocco,50+,no_crackdown,basics,56.5,174
+Morocco,18-29 F,no_crackdown,basics,48.7,197
+Morocco,18-29 M,no_crackdown,basics,49.0,190
+Morocco,50+ F,no_crackdown,basics,47.7,75
+Morocco,50+ M,no_crackdown,basics,64.6,99
+Morocco,all,cant_cover,basics,52.4,1113
+Morocco,18-29,cant_cover,basics,50.7,385
+Morocco,30-49,cant_cover,basics,48.4,530
+Morocco,50+,cant_cover,basics,57.5,194
+Morocco,18-29 F,cant_cover,basics,47.9,199
+Morocco,18-29 M,cant_cover,basics,53.8,186
+Morocco,50+ F,cant_cover,basics,51.2,86
+Morocco,50+ M,cant_cover,basics,63.2,108
+Morocco,all,food_ran_out,basics,56.9,1195
+Morocco,18-29,food_ran_out,basics,58.6,411
+Morocco,30-49,food_ran_out,basics,57.9,582
+Morocco,50+,food_ran_out,basics,53.1,197
+Morocco,18-29 F,food_ran_out,basics,57.1,213
+Morocco,18-29 M,food_ran_out,basics,60.2,198
+Morocco,50+ F,food_ran_out,basics,50.5,87
+Morocco,50+ M,food_ran_out,basics,55.4,110
+Morocco,all,power_cuts,basics,15.9,1204
+Morocco,18-29,power_cuts,basics,17.3,417
+Morocco,30-49,power_cuts,basics,19.4,585
+Morocco,50+,power_cuts,basics,7.7,197
+Morocco,18-29 F,power_cuts,basics,17.3,216
+Morocco,18-29 M,power_cuts,basics,17.4,201
+Morocco,50+ F,power_cuts,basics,12.6,87
+Morocco,50+ M,power_cuts,basics,3.3,110
+Morocco,all,water_cuts,basics,14.1,1174
+Morocco,18-29,water_cuts,basics,16.2,410
+Morocco,30-49,water_cuts,basics,17.5,569
+Morocco,50+,water_cuts,basics,5.9,190
+Morocco,18-29 F,water_cuts,basics,16.3,212
+Morocco,18-29 M,water_cuts,basics,16.1,198
+Morocco,50+ F,water_cuts,basics,5.9,83
+Morocco,50+ M,water_cuts,basics,5.8,107
+Morocco,all,climate_critical,basics,41.3,1192
+Morocco,18-29,climate_critical,basics,42.0,413
+Morocco,30-49,climate_critical,basics,44.9,586
+Morocco,50+,climate_critical,basics,32.9,188
+Morocco,18-29 F,climate_critical,basics,37.4,212
+Morocco,18-29 M,climate_critical,basics,47.0,201
+Morocco,50+ F,climate_critical,basics,36.9,79
+Morocco,50+ M,climate_critical,basics,29.7,109
+Morocco,all,unemployed,jobs,13.1,1157
+Morocco,18-29,unemployed,jobs,24.1,400
+Morocco,30-49,unemployed,jobs,10.3,556
+Morocco,50+,unemployed,jobs,7.2,196
+Morocco,18-29 F,unemployed,jobs,24.3,206
+Morocco,18-29 M,unemployed,jobs,23.9,194
+Morocco,50+ F,unemployed,jobs,9.1,87
+Morocco,50+ M,unemployed,jobs,5.4,109
+Morocco,all,wasta_job,jobs,,0
+Morocco,18-29,wasta_job,jobs,,0
+Morocco,30-49,wasta_job,jobs,,0
+Morocco,50+,wasta_job,jobs,,0
+Morocco,18-29 F,wasta_job,jobs,,0
+Morocco,18-29 M,wasta_job,jobs,,0
+Morocco,50+ F,wasta_job,jobs,,0
+Morocco,50+ M,wasta_job,jobs,,0
+Morocco,all,bribe_job,jobs,,0
+Morocco,18-29,bribe_job,jobs,,0
+Morocco,30-49,bribe_job,jobs,,0
+Morocco,50+,bribe_job,jobs,,0
+Morocco,18-29 F,bribe_job,jobs,,0
+Morocco,18-29 M,bribe_job,jobs,,0
+Morocco,50+ F,bribe_job,jobs,,0
+Morocco,50+ M,bribe_job,jobs,,0
+Morocco,all,econ_bad,jobs,57.8,1193
+Morocco,18-29,econ_bad,jobs,58.8,414
+Morocco,30-49,econ_bad,jobs,59.1,584
+Morocco,50+,econ_bad,jobs,55.2,190
+Morocco,18-29 F,econ_bad,jobs,61.1,216
+Morocco,18-29 M,econ_bad,jobs,56.1,198
+Morocco,50+ F,econ_bad,jobs,44.9,83
+Morocco,50+ M,econ_bad,jobs,64.3,107
+Morocco,all,voted,voice,49.9,1198
+Morocco,18-29,voted,voice,27.8,413
+Morocco,30-49,voted,voice,54.0,583
+Morocco,50+,voted,voice,62.7,197
+Morocco,18-29 F,voted,voice,26.3,212
+Morocco,18-29 M,voted,voice,29.4,201
+Morocco,50+ F,voted,voice,62.6,87
+Morocco,50+ M,voted,voice,62.8,110
+Morocco,all,democracy_best,voice,51.5,1197
+Morocco,18-29,democracy_best,voice,52.4,415
+Morocco,30-49,democracy_best,voice,56.7,586
+Morocco,50+,democracy_best,voice,43.1,191
+Morocco,18-29 F,democracy_best,voice,55.8,215
+Morocco,18-29 M,democracy_best,voice,48.8,200
+Morocco,50+ F,democracy_best,voice,51.0,87
+Morocco,50+ M,democracy_best,voice,35.4,104
+Morocco,all,expression_limited,voice,37.5,1207
+Morocco,18-29,expression_limited,voice,43.3,416
+Morocco,30-49,expression_limited,voice,38.0,589
+Morocco,50+,expression_limited,voice,33.5,197
+Morocco,18-29 F,expression_limited,voice,47.5,215
+Morocco,18-29 M,expression_limited,voice,38.8,201
+Morocco,50+ F,expression_limited,voice,30.6,87
+Morocco,50+ M,expression_limited,voice,36.2,110
+Morocco,all,men_better_leaders,gender,47.4,1196
+Morocco,18-29,men_better_leaders,gender,51.3,412
+Morocco,30-49,men_better_leaders,gender,50.7,584
+Morocco,50+,men_better_leaders,gender,39.3,195
+Morocco,18-29 F,men_better_leaders,gender,47.9,214
+Morocco,18-29 M,men_better_leaders,gender,55.1,198
+Morocco,50+ F,men_better_leaders,gender,39.2,87
+Morocco,50+ M,men_better_leaders,gender,39.3,108
+Morocco,all,man_final_say,gender,44.8,1198
+Morocco,18-29,man_final_say,gender,48.2,413
+Morocco,30-49,man_final_say,gender,43.0,585
+Morocco,50+,man_final_say,gender,42.7,195
+Morocco,18-29 F,man_final_say,gender,45.8,215
+Morocco,18-29 M,man_final_say,gender,50.9,198
+Morocco,50+ F,man_final_say,gender,58.6,86
+Morocco,50+ M,man_final_say,gender,28.5,109
+Morocco,all,equal_work,gender,64.1,1202
+Morocco,18-29,equal_work,gender,59.5,415
+Morocco,30-49,equal_work,gender,64.3,588
+Morocco,50+,equal_work,gender,67.7,194
+Morocco,18-29 F,equal_work,gender,59.3,216
+Morocco,18-29 M,equal_work,gender,59.7,199
+Morocco,50+ F,equal_work,gender,63.4,85
+Morocco,50+ M,equal_work,gender,71.5,109
+Morocco,all,univ_men_first,gender,,0
+Morocco,18-29,univ_men_first,gender,,0
+Morocco,30-49,univ_men_first,gender,,0
+Morocco,50+,univ_men_first,gender,,0
+Morocco,18-29 F,univ_men_first,gender,,0
+Morocco,18-29 M,univ_men_first,gender,,0
+Morocco,50+ F,univ_men_first,gender,,0
+Morocco,50+ M,univ_men_first,gender,,0
+Morocco,all,thought_emigrating,exit,16.1,1192
+Morocco,18-29,thought_emigrating,exit,24.6,409
+Morocco,30-49,thought_emigrating,exit,17.8,582
+Morocco,50+,thought_emigrating,exit,7.2,196
+Morocco,18-29 F,thought_emigrating,exit,28.0,212
+Morocco,18-29 M,thought_emigrating,exit,20.8,197
+Morocco,50+ F,thought_emigrating,exit,6.2,86
+Morocco,50+ M,thought_emigrating,exit,8.1,110
+Morocco,all,would_go_no_papers,exit,30.1,216
+Morocco,18-29,would_go_no_papers,exit,36.6,101
+Morocco,30-49,would_go_no_papers,exit,24.1,102
+Morocco,50+,would_go_no_papers,exit,,13
+Morocco,18-29 F,would_go_no_papers,exit,28.0,59
+Morocco,18-29 M,would_go_no_papers,exit,,42
+Morocco,50+ F,would_go_no_papers,exit,,5
+Morocco,50+ M,would_go_no_papers,exit,,8
+Morocco,all,life_better_parents,future,28.9,1192
+Morocco,18-29,life_better_parents,future,27.8,413
+Morocco,30-49,life_better_parents,future,28.5,579
+Morocco,50+,life_better_parents,future,28.5,195
+Morocco,18-29 F,life_better_parents,future,28.8,213
+Morocco,18-29 M,life_better_parents,future,26.7,200
+Morocco,50+ F,life_better_parents,future,32.1,87
+Morocco,50+ M,life_better_parents,future,25.2,108
+Morocco,all,life_worse_parents,future,25.2,1192
+Morocco,18-29,life_worse_parents,future,23.5,413
+Morocco,30-49,life_worse_parents,future,27.4,579
+Morocco,50+,life_worse_parents,future,25.0,195
+Morocco,18-29 F,life_worse_parents,future,23.6,213
+Morocco,18-29 M,life_worse_parents,future,23.4,200
+Morocco,50+ F,life_worse_parents,future,19.0,87
+Morocco,50+ M,life_worse_parents,future,30.5,108
+Morocco,all,children_better,future,35.1,1186
+Morocco,18-29,children_better,future,37.3,406
+Morocco,30-49,children_better,future,34.7,579
+Morocco,50+,children_better,future,34.0,196
+Morocco,18-29 F,children_better,future,39.2,213
+Morocco,18-29 M,children_better,future,35.2,193
+Morocco,50+ F,children_better,future,37.9,87
+Morocco,50+ M,children_better,future,30.5,109
+Palestine,all,news_social,hook,59.7,800
+Palestine,18-29,news_social,hook,80.1,175
+Palestine,30-49,news_social,hook,68.8,336
+Palestine,50+,news_social,hook,38.1,289
+Palestine,18-29 F,news_social,hook,80.2,85
+Palestine,18-29 M,news_social,hook,79.9,90
+Palestine,50+ F,news_social,hook,37.6,135
+Palestine,50+ M,news_social,hook,38.4,154
+Palestine,all,news_tv,hook,34.6,800
+Palestine,18-29,news_tv,hook,13.9,175
+Palestine,30-49,news_tv,hook,27.5,336
+Palestine,50+,news_tv,hook,54.2,289
+Palestine,18-29 F,news_tv,hook,18.2,85
+Palestine,18-29 M,news_tv,hook,9.9,90
+Palestine,50+ F,news_tv,hook,49.3,135
+Palestine,50+ M,news_tv,hook,58.4,154
+Palestine,all,social_5h,hook,22.6,756
+Palestine,18-29,social_5h,hook,39.3,174
+Palestine,30-49,social_5h,hook,20.8,333
+Palestine,50+,social_5h,hook,13.9,249
+Palestine,18-29 F,social_5h,hook,37.4,85
+Palestine,18-29 M,social_5h,hook,41.0,89
+Palestine,50+ F,social_5h,hook,6.3,118
+Palestine,50+ M,social_5h,hook,20.7,131
+Palestine,all,corruption_large,basics,65.1,756
+Palestine,18-29,corruption_large,basics,52.8,170
+Palestine,30-49,corruption_large,basics,67.3,313
+Palestine,50+,corruption_large,basics,70.0,273
+Palestine,18-29 F,corruption_large,basics,56.3,83
+Palestine,18-29 M,corruption_large,basics,49.7,87
+Palestine,50+ F,corruption_large,basics,64.2,124
+Palestine,50+ M,corruption_large,basics,74.8,149
+Palestine,all,no_crackdown,basics,70.2,715
+Palestine,18-29,no_crackdown,basics,64.6,159
+Palestine,30-49,no_crackdown,basics,67.4,291
+Palestine,50+,no_crackdown,basics,76.0,265
+Palestine,18-29 F,no_crackdown,basics,67.6,80
+Palestine,18-29 M,no_crackdown,basics,61.8,79
+Palestine,50+ F,no_crackdown,basics,71.9,121
+Palestine,50+ M,no_crackdown,basics,79.5,144
+Palestine,all,cant_cover,basics,71.4,800
+Palestine,18-29,cant_cover,basics,68.0,175
+Palestine,30-49,cant_cover,basics,78.4,336
+Palestine,50+,cant_cover,basics,65.8,289
+Palestine,18-29 F,cant_cover,basics,67.2,85
+Palestine,18-29 M,cant_cover,basics,68.7,90
+Palestine,50+ F,cant_cover,basics,73.0,135
+Palestine,50+ M,cant_cover,basics,59.6,154
+Palestine,all,food_ran_out,basics,51.4,800
+Palestine,18-29,food_ran_out,basics,52.3,175
+Palestine,30-49,food_ran_out,basics,54.4,336
+Palestine,50+,food_ran_out,basics,47.6,289
+Palestine,18-29 F,food_ran_out,basics,53.5,85
+Palestine,18-29 M,food_ran_out,basics,51.2,90
+Palestine,50+ F,food_ran_out,basics,56.2,135
+Palestine,50+ M,food_ran_out,basics,40.2,154
+Palestine,all,power_cuts,basics,9.6,800
+Palestine,18-29,power_cuts,basics,11.8,175
+Palestine,30-49,power_cuts,basics,12.1,336
+Palestine,50+,power_cuts,basics,5.5,289
+Palestine,18-29 F,power_cuts,basics,12.3,85
+Palestine,18-29 M,power_cuts,basics,11.3,90
+Palestine,50+ F,power_cuts,basics,6.0,135
+Palestine,50+ M,power_cuts,basics,5.2,154
+Palestine,all,water_cuts,basics,30.4,795
+Palestine,18-29,water_cuts,basics,28.6,173
+Palestine,30-49,water_cuts,basics,36.2,334
+Palestine,50+,water_cuts,basics,25.2,288
+Palestine,18-29 F,water_cuts,basics,30.8,85
+Palestine,18-29 M,water_cuts,basics,26.5,88
+Palestine,50+ F,water_cuts,basics,25.6,135
+Palestine,50+ M,water_cuts,basics,24.9,153
+Palestine,all,climate_critical,basics,33.6,1621
+Palestine,18-29,climate_critical,basics,30.0,447
+Palestine,30-49,climate_critical,basics,34.2,717
+Palestine,50+,climate_critical,basics,35.8,457
+Palestine,18-29 F,climate_critical,basics,29.2,238
+Palestine,18-29 M,climate_critical,basics,30.9,209
+Palestine,50+ F,climate_critical,basics,35.9,199
+Palestine,50+ M,climate_critical,basics,35.7,258
+Palestine,all,unemployed,jobs,12.5,1653
+Palestine,18-29,unemployed,jobs,15.7,452
+Palestine,30-49,unemployed,jobs,13.0,730
+Palestine,50+,unemployed,jobs,9.2,471
+Palestine,18-29 F,unemployed,jobs,11.3,240
+Palestine,18-29 M,unemployed,jobs,20.5,212
+Palestine,50+ F,unemployed,jobs,1.2,206
+Palestine,50+ M,unemployed,jobs,15.4,265
+Palestine,all,wasta_job,jobs,,0
+Palestine,18-29,wasta_job,jobs,,0
+Palestine,30-49,wasta_job,jobs,,0
+Palestine,50+,wasta_job,jobs,,0
+Palestine,18-29 F,wasta_job,jobs,,0
+Palestine,18-29 M,wasta_job,jobs,,0
+Palestine,50+ F,wasta_job,jobs,,0
+Palestine,50+ M,wasta_job,jobs,,0
+Palestine,all,bribe_job,jobs,,0
+Palestine,18-29,bribe_job,jobs,,0
+Palestine,30-49,bribe_job,jobs,,0
+Palestine,50+,bribe_job,jobs,,0
+Palestine,18-29 F,bribe_job,jobs,,0
+Palestine,18-29 M,bribe_job,jobs,,0
+Palestine,50+ F,bribe_job,jobs,,0
+Palestine,50+ M,bribe_job,jobs,,0
+Palestine,all,econ_bad,jobs,91.8,800
+Palestine,18-29,econ_bad,jobs,89.3,175
+Palestine,30-49,econ_bad,jobs,92.5,336
+Palestine,50+,econ_bad,jobs,92.6,289
+Palestine,18-29 F,econ_bad,jobs,91.1,85
+Palestine,18-29 M,econ_bad,jobs,87.6,90
+Palestine,50+ F,econ_bad,jobs,87.8,135
+Palestine,50+ M,econ_bad,jobs,96.8,154
+Palestine,all,voted,voice,,0
+Palestine,18-29,voted,voice,,0
+Palestine,30-49,voted,voice,,0
+Palestine,50+,voted,voice,,0
+Palestine,18-29 F,voted,voice,,0
+Palestine,18-29 M,voted,voice,,0
+Palestine,50+ F,voted,voice,,0
+Palestine,50+ M,voted,voice,,0
+Palestine,all,democracy_best,voice,78.6,779
+Palestine,18-29,democracy_best,voice,80.2,173
+Palestine,30-49,democracy_best,voice,76.8,329
+Palestine,50+,democracy_best,voice,79.7,277
+Palestine,18-29 F,democracy_best,voice,84.3,84
+Palestine,18-29 M,democracy_best,voice,76.5,89
+Palestine,50+ F,democracy_best,voice,78.9,124
+Palestine,50+ M,democracy_best,voice,80.4,153
+Palestine,all,expression_limited,voice,83.9,790
+Palestine,18-29,expression_limited,voice,79.4,174
+Palestine,30-49,expression_limited,voice,86.9,331
+Palestine,50+,expression_limited,voice,83.3,285
+Palestine,18-29 F,expression_limited,voice,83.6,84
+Palestine,18-29 M,expression_limited,voice,75.7,90
+Palestine,50+ F,expression_limited,voice,83.2,133
+Palestine,50+ M,expression_limited,voice,83.5,152
+Palestine,all,men_better_leaders,gender,75.1,798
+Palestine,18-29,men_better_leaders,gender,83.2,175
+Palestine,30-49,men_better_leaders,gender,70.7,336
+Palestine,50+,men_better_leaders,gender,75.2,287
+Palestine,18-29 F,men_better_leaders,gender,73.3,85
+Palestine,18-29 M,men_better_leaders,gender,92.3,90
+Palestine,50+ F,men_better_leaders,gender,72.1,133
+Palestine,50+ M,men_better_leaders,gender,77.7,154
+Palestine,all,man_final_say,gender,57.1,798
+Palestine,18-29,man_final_say,gender,66.8,175
+Palestine,30-49,man_final_say,gender,50.9,336
+Palestine,50+,man_final_say,gender,58.3,287
+Palestine,18-29 F,man_final_say,gender,53.7,85
+Palestine,18-29 M,man_final_say,gender,78.7,90
+Palestine,50+ F,man_final_say,gender,52.8,133
+Palestine,50+ M,man_final_say,gender,62.8,154
+Palestine,all,equal_work,gender,61.6,799
+Palestine,18-29,equal_work,gender,64.3,175
+Palestine,30-49,equal_work,gender,61.3,336
+Palestine,50+,equal_work,gender,60.3,288
+Palestine,18-29 F,equal_work,gender,76.5,85
+Palestine,18-29 M,equal_work,gender,53.3,90
+Palestine,50+ F,equal_work,gender,60.8,134
+Palestine,50+ M,equal_work,gender,59.9,154
+Palestine,all,univ_men_first,gender,,0
+Palestine,18-29,univ_men_first,gender,,0
+Palestine,30-49,univ_men_first,gender,,0
+Palestine,50+,univ_men_first,gender,,0
+Palestine,18-29 F,univ_men_first,gender,,0
+Palestine,18-29 M,univ_men_first,gender,,0
+Palestine,50+ F,univ_men_first,gender,,0
+Palestine,50+ M,univ_men_first,gender,,0
+Palestine,all,thought_emigrating,exit,24.5,800
+Palestine,18-29,thought_emigrating,exit,35.3,175
+Palestine,30-49,thought_emigrating,exit,31.9,336
+Palestine,50+,thought_emigrating,exit,10.1,289
+Palestine,18-29 F,thought_emigrating,exit,37.0,85
+Palestine,18-29 M,thought_emigrating,exit,33.8,90
+Palestine,50+ F,thought_emigrating,exit,10.3,135
+Palestine,50+ M,thought_emigrating,exit,9.9,154
+Palestine,all,would_go_no_papers,exit,20.3,208
+Palestine,18-29,would_go_no_papers,exit,21.2,62
+Palestine,30-49,would_go_no_papers,exit,21.4,113
+Palestine,50+,would_go_no_papers,exit,,33
+Palestine,18-29 F,would_go_no_papers,exit,,31
+Palestine,18-29 M,would_go_no_papers,exit,,31
+Palestine,50+ F,would_go_no_papers,exit,,13
+Palestine,50+ M,would_go_no_papers,exit,,20
+Palestine,all,life_better_parents,future,46.3,800
+Palestine,18-29,life_better_parents,future,51.2,175
+Palestine,30-49,life_better_parents,future,45.8,336
+Palestine,50+,life_better_parents,future,43.9,289
+Palestine,18-29 F,life_better_parents,future,53.9,85
+Palestine,18-29 M,life_better_parents,future,48.8,90
+Palestine,50+ F,life_better_parents,future,45.2,135
+Palestine,50+ M,life_better_parents,future,42.8,154
+Palestine,all,life_worse_parents,future,31.6,800
+Palestine,18-29,life_worse_parents,future,23.0,175
+Palestine,30-49,life_worse_parents,future,34.4,336
+Palestine,50+,life_worse_parents,future,33.6,289
+Palestine,18-29 F,life_worse_parents,future,19.2,85
+Palestine,18-29 M,life_worse_parents,future,26.5,90
+Palestine,50+ F,life_worse_parents,future,36.4,135
+Palestine,50+ M,life_worse_parents,future,31.1,154
+Palestine,all,children_better,future,55.7,1586
+Palestine,18-29,children_better,future,56.4,433
+Palestine,30-49,children_better,future,56.9,703
+Palestine,50+,children_better,future,53.3,450
+Palestine,18-29 F,children_better,future,51.4,231
+Palestine,18-29 M,children_better,future,61.8,202
+Palestine,50+ F,children_better,future,53.4,197
+Palestine,50+ M,children_better,future,53.3,253
+Syria,all,news_social,hook,57.4,1221
+Syria,18-29,news_social,hook,71.1,252
+Syria,30-49,news_social,hook,63.8,584
+Syria,50+,news_social,hook,38.3,373
+Syria,18-29 F,news_social,hook,67.9,154
+Syria,18-29 M,news_social,hook,75.7,98
+Syria,50+ F,news_social,hook,35.1,152
+Syria,50+ M,news_social,hook,40.3,221
+Syria,all,news_tv,hook,22.9,1221
+Syria,18-29,news_tv,hook,13.7,252
+Syria,30-49,news_tv,hook,18.1,584
+Syria,50+,news_tv,hook,36.8,373
+Syria,18-29 F,news_tv,hook,13.6,154
+Syria,18-29 M,news_tv,hook,13.8,98
+Syria,50+ F,news_tv,hook,28.1,152
+Syria,50+ M,news_tv,hook,42.1,221
+Syria,all,social_5h,hook,21.8,1097
+Syria,18-29,social_5h,hook,30.6,246
+Syria,30-49,social_5h,hook,24.2,542
+Syria,50+,social_5h,hook,10.1,299
+Syria,18-29 F,social_5h,hook,28.3,149
+Syria,18-29 M,social_5h,hook,33.9,97
+Syria,50+ F,social_5h,hook,10.9,117
+Syria,50+ M,social_5h,hook,9.7,182
+Syria,all,corruption_large,basics,,0
+Syria,18-29,corruption_large,basics,,0
+Syria,30-49,corruption_large,basics,,0
+Syria,50+,corruption_large,basics,,0
+Syria,18-29 F,corruption_large,basics,,0
+Syria,18-29 M,corruption_large,basics,,0
+Syria,50+ F,corruption_large,basics,,0
+Syria,50+ M,corruption_large,basics,,0
+Syria,all,no_crackdown,basics,21.0,1006
+Syria,18-29,no_crackdown,basics,21.7,217
+Syria,30-49,no_crackdown,basics,20.9,474
+Syria,50+,no_crackdown,basics,20.6,309
+Syria,18-29 F,no_crackdown,basics,26.3,132
+Syria,18-29 M,no_crackdown,basics,15.6,85
+Syria,50+ F,no_crackdown,basics,21.5,120
+Syria,50+ M,no_crackdown,basics,20.1,189
+Syria,all,cant_cover,basics,87.1,1218
+Syria,18-29,cant_cover,basics,85.3,250
+Syria,30-49,cant_cover,basics,87.5,586
+Syria,50+,cant_cover,basics,87.8,372
+Syria,18-29 F,cant_cover,basics,85.8,153
+Syria,18-29 M,cant_cover,basics,84.6,97
+Syria,50+ F,cant_cover,basics,89.0,152
+Syria,50+ M,cant_cover,basics,87.1,220
+Syria,all,food_ran_out,basics,65.3,1222
+Syria,18-29,food_ran_out,basics,66.6,251
+Syria,30-49,food_ran_out,basics,72.3,586
+Syria,50+,food_ran_out,basics,54.2,374
+Syria,18-29 F,food_ran_out,basics,69.3,154
+Syria,18-29 M,food_ran_out,basics,62.7,97
+Syria,50+ F,food_ran_out,basics,60.6,150
+Syria,50+ M,food_ran_out,basics,50.4,224
+Syria,all,power_cuts,basics,,0
+Syria,18-29,power_cuts,basics,,0
+Syria,30-49,power_cuts,basics,,0
+Syria,50+,power_cuts,basics,,0
+Syria,18-29 F,power_cuts,basics,,0
+Syria,18-29 M,power_cuts,basics,,0
+Syria,50+ F,power_cuts,basics,,0
+Syria,50+ M,power_cuts,basics,,0
+Syria,all,water_cuts,basics,,0
+Syria,18-29,water_cuts,basics,,0
+Syria,30-49,water_cuts,basics,,0
+Syria,50+,water_cuts,basics,,0
+Syria,18-29 F,water_cuts,basics,,0
+Syria,18-29 M,water_cuts,basics,,0
+Syria,50+ F,water_cuts,basics,,0
+Syria,50+ M,water_cuts,basics,,0
+Syria,all,climate_critical,basics,67.8,1138
+Syria,18-29,climate_critical,basics,67.2,236
+Syria,30-49,climate_critical,basics,66.5,541
+Syria,50+,climate_critical,basics,69.3,349
+Syria,18-29 F,climate_critical,basics,68.9,145
+Syria,18-29 M,climate_critical,basics,65.0,91
+Syria,50+ F,climate_critical,basics,81.1,139
+Syria,50+ M,climate_critical,basics,62.3,210
+Syria,all,unemployed,jobs,13.1,1225
+Syria,18-29,unemployed,jobs,18.0,251
+Syria,30-49,unemployed,jobs,14.4,588
+Syria,50+,unemployed,jobs,8.1,376
+Syria,18-29 F,unemployed,jobs,16.4,154
+Syria,18-29 M,unemployed,jobs,20.2,97
+Syria,50+ F,unemployed,jobs,3.8,153
+Syria,50+ M,unemployed,jobs,10.8,223
+Syria,all,wasta_job,jobs,16.4,572
+Syria,18-29,wasta_job,jobs,23.6,135
+Syria,30-49,wasta_job,jobs,17.3,278
+Syria,50+,wasta_job,jobs,7.7,152
+Syria,18-29 F,wasta_job,jobs,27.8,79
+Syria,18-29 M,wasta_job,jobs,17.4,56
+Syria,50+ F,wasta_job,jobs,8.4,68
+Syria,50+ M,wasta_job,jobs,7.1,84
+Syria,all,bribe_job,jobs,45.8,552
+Syria,18-29,bribe_job,jobs,42.2,109
+Syria,30-49,bribe_job,jobs,47.8,259
+Syria,50+,bribe_job,jobs,43.8,179
+Syria,18-29 F,bribe_job,jobs,37.2,69
+Syria,18-29 M,bribe_job,jobs,,40
+Syria,50+ F,bribe_job,jobs,43.4,63
+Syria,50+ M,bribe_job,jobs,44.0,116
+Syria,all,econ_bad,jobs,82.6,1222
+Syria,18-29,econ_bad,jobs,80.1,252
+Syria,30-49,econ_bad,jobs,82.7,585
+Syria,50+,econ_bad,jobs,83.9,373
+Syria,18-29 F,econ_bad,jobs,79.1,154
+Syria,18-29 M,econ_bad,jobs,81.5,98
+Syria,50+ F,econ_bad,jobs,82.5,153
+Syria,50+ M,econ_bad,jobs,84.8,220
+Syria,all,voted,voice,,0
+Syria,18-29,voted,voice,,0
+Syria,30-49,voted,voice,,0
+Syria,50+,voted,voice,,0
+Syria,18-29 F,voted,voice,,0
+Syria,18-29 M,voted,voice,,0
+Syria,50+ F,voted,voice,,0
+Syria,50+ M,voted,voice,,0
+Syria,all,democracy_best,voice,81.5,535
+Syria,18-29,democracy_best,voice,83.3,116
+Syria,30-49,democracy_best,voice,83.4,261
+Syria,50+,democracy_best,voice,78.0,151
+Syria,18-29 F,democracy_best,voice,83.2,65
+Syria,18-29 M,democracy_best,voice,83.4,51
+Syria,50+ F,democracy_best,voice,81.2,65
+Syria,50+ M,democracy_best,voice,75.6,86
+Syria,all,expression_limited,voice,25.8,1201
+Syria,18-29,expression_limited,voice,24.5,246
+Syria,30-49,expression_limited,voice,26.3,578
+Syria,50+,expression_limited,voice,25.3,365
+Syria,18-29 F,expression_limited,voice,24.9,151
+Syria,18-29 M,expression_limited,voice,24.0,95
+Syria,50+ F,expression_limited,voice,24.2,144
+Syria,50+ M,expression_limited,voice,25.9,221
+Syria,all,men_better_leaders,gender,83.5,1223
+Syria,18-29,men_better_leaders,gender,81.6,250
+Syria,30-49,men_better_leaders,gender,81.9,585
+Syria,50+,men_better_leaders,gender,87.1,376
+Syria,18-29 F,men_better_leaders,gender,76.3,153
+Syria,18-29 M,men_better_leaders,gender,89.2,97
+Syria,50+ F,men_better_leaders,gender,79.2,152
+Syria,50+ M,men_better_leaders,gender,92.0,224
+Syria,all,man_final_say,gender,65.5,1226
+Syria,18-29,man_final_say,gender,58.4,251
+Syria,30-49,man_final_say,gender,67.2,587
+Syria,50+,man_final_say,gender,67.4,376
+Syria,18-29 F,man_final_say,gender,47.9,153
+Syria,18-29 M,man_final_say,gender,73.4,98
+Syria,50+ F,man_final_say,gender,46.3,153
+Syria,50+ M,man_final_say,gender,80.7,223
+Syria,all,equal_work,gender,79.8,1225
+Syria,18-29,equal_work,gender,85.4,252
+Syria,30-49,equal_work,gender,78.2,586
+Syria,50+,equal_work,gender,77.5,375
+Syria,18-29 F,equal_work,gender,90.4,154
+Syria,18-29 M,equal_work,gender,78.2,98
+Syria,50+ F,equal_work,gender,87.5,152
+Syria,50+ M,equal_work,gender,71.3,223
+Syria,all,univ_men_first,gender,,0
+Syria,18-29,univ_men_first,gender,,0
+Syria,30-49,univ_men_first,gender,,0
+Syria,50+,univ_men_first,gender,,0
+Syria,18-29 F,univ_men_first,gender,,0
+Syria,18-29 M,univ_men_first,gender,,0
+Syria,50+ F,univ_men_first,gender,,0
+Syria,50+ M,univ_men_first,gender,,0
+Syria,all,thought_emigrating,exit,26.2,1220
+Syria,18-29,thought_emigrating,exit,35.2,250
+Syria,30-49,thought_emigrating,exit,27.8,584
+Syria,50+,thought_emigrating,exit,17.4,374
+Syria,18-29 F,thought_emigrating,exit,35.0,153
+Syria,18-29 M,thought_emigrating,exit,35.4,97
+Syria,50+ F,thought_emigrating,exit,14.7,152
+Syria,50+ M,thought_emigrating,exit,19.0,222
+Syria,all,would_go_no_papers,exit,29.8,325
+Syria,18-29,would_go_no_papers,exit,29.2,87
+Syria,30-49,would_go_no_papers,exit,32.6,170
+Syria,50+,would_go_no_papers,exit,19.8,62
+Syria,18-29 F,would_go_no_papers,exit,30.5,53
+Syria,18-29 M,would_go_no_papers,exit,,34
+Syria,50+ F,would_go_no_papers,exit,,21
+Syria,50+ M,would_go_no_papers,exit,,41
+Syria,all,life_better_parents,future,23.7,1217
+Syria,18-29,life_better_parents,future,24.6,246
+Syria,30-49,life_better_parents,future,24.9,583
+Syria,50+,life_better_parents,future,21.2,376
+Syria,18-29 F,life_better_parents,future,21.1,150
+Syria,18-29 M,life_better_parents,future,29.5,96
+Syria,50+ F,life_better_parents,future,20.3,153
+Syria,50+ M,life_better_parents,future,21.8,223
+Syria,all,life_worse_parents,future,50.8,1217
+Syria,18-29,life_worse_parents,future,50.2,246
+Syria,30-49,life_worse_parents,future,52.9,583
+Syria,50+,life_worse_parents,future,49.1,376
+Syria,18-29 F,life_worse_parents,future,52.5,150
+Syria,18-29 M,life_worse_parents,future,47.1,96
+Syria,50+ F,life_worse_parents,future,49.1,153
+Syria,50+ M,life_worse_parents,future,49.2,223
+Syria,all,children_better,future,84.5,1111
+Syria,18-29,children_better,future,86.8,216
+Syria,30-49,children_better,future,84.7,530
+Syria,50+,children_better,future,83.3,354
+Syria,18-29 F,children_better,future,90.6,133
+Syria,18-29 M,children_better,future,81.3,83
+Syria,50+ F,children_better,future,87.1,147
+Syria,50+ M,children_better,future,80.9,207
+Tunisia,all,news_social,hook,35.9,1015
+Tunisia,18-29,news_social,hook,53.9,176
+Tunisia,30-49,news_social,hook,46.7,402
+Tunisia,50+,news_social,hook,15.8,433
+Tunisia,18-29 F,news_social,hook,63.1,93
+Tunisia,18-29 M,news_social,hook,43.9,83
+Tunisia,50+ F,news_social,hook,16.5,187
+Tunisia,50+ M,news_social,hook,15.2,246
+Tunisia,all,news_tv,hook,39.6,1015
+Tunisia,18-29,news_tv,hook,17.5,176
+Tunisia,30-49,news_tv,hook,29.2,402
+Tunisia,50+,news_tv,hook,61.7,433
+Tunisia,18-29 F,news_tv,hook,17.7,93
+Tunisia,18-29 M,news_tv,hook,17.3,83
+Tunisia,50+ F,news_tv,hook,60.4,187
+Tunisia,50+ M,news_tv,hook,62.7,246
+Tunisia,all,social_5h,hook,24.4,698
+Tunisia,18-29,social_5h,hook,45.9,168
+Tunisia,30-49,social_5h,hook,19.1,325
+Tunisia,50+,social_5h,hook,10.1,201
+Tunisia,18-29 F,social_5h,hook,43.5,87
+Tunisia,18-29 M,social_5h,hook,48.4,81
+Tunisia,50+ F,social_5h,hook,5.2,89
+Tunisia,50+ M,social_5h,hook,14.2,112
+Tunisia,all,corruption_large,basics,,0
+Tunisia,18-29,corruption_large,basics,,0
+Tunisia,30-49,corruption_large,basics,,0
+Tunisia,50+,corruption_large,basics,,0
+Tunisia,18-29 F,corruption_large,basics,,0
+Tunisia,18-29 M,corruption_large,basics,,0
+Tunisia,50+ F,corruption_large,basics,,0
+Tunisia,50+ M,corruption_large,basics,,0
+Tunisia,all,no_crackdown,basics,,0
+Tunisia,18-29,no_crackdown,basics,,0
+Tunisia,30-49,no_crackdown,basics,,0
+Tunisia,50+,no_crackdown,basics,,0
+Tunisia,18-29 F,no_crackdown,basics,,0
+Tunisia,18-29 M,no_crackdown,basics,,0
+Tunisia,50+ F,no_crackdown,basics,,0
+Tunisia,50+ M,no_crackdown,basics,,0
+Tunisia,all,cant_cover,basics,70.3,1021
+Tunisia,18-29,cant_cover,basics,60.2,176
+Tunisia,30-49,cant_cover,basics,74.4,406
+Tunisia,50+,cant_cover,basics,71.5,435
+Tunisia,18-29 F,cant_cover,basics,66.7,92
+Tunisia,18-29 M,cant_cover,basics,53.2,84
+Tunisia,50+ F,cant_cover,basics,71.6,186
+Tunisia,50+ M,cant_cover,basics,71.4,249
+Tunisia,all,food_ran_out,basics,61.9,1023
+Tunisia,18-29,food_ran_out,basics,62.1,177
+Tunisia,30-49,food_ran_out,basics,66.6,406
+Tunisia,50+,food_ran_out,basics,57.4,436
+Tunisia,18-29 F,food_ran_out,basics,68.8,93
+Tunisia,18-29 M,food_ran_out,basics,54.8,84
+Tunisia,50+ F,food_ran_out,basics,57.5,187
+Tunisia,50+ M,food_ran_out,basics,57.2,249
+Tunisia,all,power_cuts,basics,18.7,1023
+Tunisia,18-29,power_cuts,basics,23.0,177
+Tunisia,30-49,power_cuts,basics,21.3,406
+Tunisia,50+,power_cuts,basics,14.0,436
+Tunisia,18-29 F,power_cuts,basics,21.6,93
+Tunisia,18-29 M,power_cuts,basics,24.6,84
+Tunisia,50+ F,power_cuts,basics,13.8,187
+Tunisia,50+ M,power_cuts,basics,14.1,249
+Tunisia,all,water_cuts,basics,27.4,983
+Tunisia,18-29,water_cuts,basics,28.8,172
+Tunisia,30-49,water_cuts,basics,32.2,387
+Tunisia,50+,water_cuts,basics,22.3,420
+Tunisia,18-29 F,water_cuts,basics,29.3,89
+Tunisia,18-29 M,water_cuts,basics,28.3,83
+Tunisia,50+ F,water_cuts,basics,23.1,183
+Tunisia,50+ M,water_cuts,basics,21.7,237
+Tunisia,all,climate_critical,basics,,0
+Tunisia,18-29,climate_critical,basics,,0
+Tunisia,30-49,climate_critical,basics,,0
+Tunisia,50+,climate_critical,basics,,0
+Tunisia,18-29 F,climate_critical,basics,,0
+Tunisia,18-29 M,climate_critical,basics,,0
+Tunisia,50+ F,climate_critical,basics,,0
+Tunisia,50+ M,climate_critical,basics,,0
+Tunisia,all,unemployed,jobs,14.3,1020
+Tunisia,18-29,unemployed,jobs,20.1,177
+Tunisia,30-49,unemployed,jobs,20.2,405
+Tunisia,50+,unemployed,jobs,5.5,434
+Tunisia,18-29 F,unemployed,jobs,25.2,93
+Tunisia,18-29 M,unemployed,jobs,14.6,84
+Tunisia,50+ F,unemployed,jobs,5.2,186
+Tunisia,50+ M,unemployed,jobs,5.7,248
+Tunisia,all,wasta_job,jobs,,0
+Tunisia,18-29,wasta_job,jobs,,0
+Tunisia,30-49,wasta_job,jobs,,0
+Tunisia,50+,wasta_job,jobs,,0
+Tunisia,18-29 F,wasta_job,jobs,,0
+Tunisia,18-29 M,wasta_job,jobs,,0
+Tunisia,50+ F,wasta_job,jobs,,0
+Tunisia,50+ M,wasta_job,jobs,,0
+Tunisia,all,bribe_job,jobs,,0
+Tunisia,18-29,bribe_job,jobs,,0
+Tunisia,30-49,bribe_job,jobs,,0
+Tunisia,50+,bribe_job,jobs,,0
+Tunisia,18-29 F,bribe_job,jobs,,0
+Tunisia,18-29 M,bribe_job,jobs,,0
+Tunisia,50+ F,bribe_job,jobs,,0
+Tunisia,50+ M,bribe_job,jobs,,0
+Tunisia,all,econ_bad,jobs,68.8,1018
+Tunisia,18-29,econ_bad,jobs,75.1,177
+Tunisia,30-49,econ_bad,jobs,72.5,405
+Tunisia,50+,econ_bad,jobs,61.8,432
+Tunisia,18-29 F,econ_bad,jobs,71.6,93
+Tunisia,18-29 M,econ_bad,jobs,78.9,84
+Tunisia,50+ F,econ_bad,jobs,66.1,186
+Tunisia,50+ M,econ_bad,jobs,58.5,246
+Tunisia,all,voted,voice,52.2,1015
+Tunisia,18-29,voted,voice,26.6,176
+Tunisia,30-49,voted,voice,49.1,404
+Tunisia,50+,voted,voice,68.9,431
+Tunisia,18-29 F,voted,voice,25.9,93
+Tunisia,18-29 M,voted,voice,27.5,83
+Tunisia,50+ F,voted,voice,68.8,183
+Tunisia,50+ M,voted,voice,69.0,248
+Tunisia,all,democracy_best,voice,,0
+Tunisia,18-29,democracy_best,voice,,0
+Tunisia,30-49,democracy_best,voice,,0
+Tunisia,50+,democracy_best,voice,,0
+Tunisia,18-29 F,democracy_best,voice,,0
+Tunisia,18-29 M,democracy_best,voice,,0
+Tunisia,50+ F,democracy_best,voice,,0
+Tunisia,50+ M,democracy_best,voice,,0
+Tunisia,all,expression_limited,voice,,0
+Tunisia,18-29,expression_limited,voice,,0
+Tunisia,30-49,expression_limited,voice,,0
+Tunisia,50+,expression_limited,voice,,0
+Tunisia,18-29 F,expression_limited,voice,,0
+Tunisia,18-29 M,expression_limited,voice,,0
+Tunisia,50+ F,expression_limited,voice,,0
+Tunisia,50+ M,expression_limited,voice,,0
+Tunisia,all,men_better_leaders,gender,54.5,1014
+Tunisia,18-29,men_better_leaders,gender,53.7,176
+Tunisia,30-49,men_better_leaders,gender,53.7,402
+Tunisia,50+,men_better_leaders,gender,56.0,432
+Tunisia,18-29 F,men_better_leaders,gender,35.0,93
+Tunisia,18-29 M,men_better_leaders,gender,74.4,83
+Tunisia,50+ F,men_better_leaders,gender,53.2,185
+Tunisia,50+ M,men_better_leaders,gender,58.1,247
+Tunisia,all,man_final_say,gender,56.8,1020
+Tunisia,18-29,man_final_say,gender,55.1,176
+Tunisia,30-49,man_final_say,gender,52.9,406
+Tunisia,50+,man_final_say,gender,61.6,434
+Tunisia,18-29 F,man_final_say,gender,35.9,93
+Tunisia,18-29 M,man_final_say,gender,76.2,83
+Tunisia,50+ F,man_final_say,gender,50.1,186
+Tunisia,50+ M,man_final_say,gender,70.4,248
+Tunisia,all,equal_work,gender,84.5,1016
+Tunisia,18-29,equal_work,gender,79.9,177
+Tunisia,30-49,equal_work,gender,84.9,406
+Tunisia,50+,equal_work,gender,86.6,429
+Tunisia,18-29 F,equal_work,gender,91.2,93
+Tunisia,18-29 M,equal_work,gender,67.6,84
+Tunisia,50+ F,equal_work,gender,89.1,184
+Tunisia,50+ M,equal_work,gender,84.6,245
+Tunisia,all,univ_men_first,gender,,0
+Tunisia,18-29,univ_men_first,gender,,0
+Tunisia,30-49,univ_men_first,gender,,0
+Tunisia,50+,univ_men_first,gender,,0
+Tunisia,18-29 F,univ_men_first,gender,,0
+Tunisia,18-29 M,univ_men_first,gender,,0
+Tunisia,50+ F,univ_men_first,gender,,0
+Tunisia,50+ M,univ_men_first,gender,,0
+Tunisia,all,thought_emigrating,exit,41.3,1023
+Tunisia,18-29,thought_emigrating,exit,66.7,177
+Tunisia,30-49,thought_emigrating,exit,47.6,406
+Tunisia,50+,thought_emigrating,exit,21.5,436
+Tunisia,18-29 F,thought_emigrating,exit,59.7,93
+Tunisia,18-29 M,thought_emigrating,exit,74.3,84
+Tunisia,50+ F,thought_emigrating,exit,14.8,187
+Tunisia,50+ M,thought_emigrating,exit,26.7,249
+Tunisia,all,would_go_no_papers,exit,40.6,385
+Tunisia,18-29,would_go_no_papers,exit,38.8,116
+Tunisia,30-49,would_go_no_papers,exit,47.0,178
+Tunisia,50+,would_go_no_papers,exit,29.6,89
+Tunisia,18-29 F,would_go_no_papers,exit,21.2,52
+Tunisia,18-29 M,would_go_no_papers,exit,54.1,64
+Tunisia,50+ F,would_go_no_papers,exit,,31
+Tunisia,50+ M,would_go_no_papers,exit,37.1,58
+Tunisia,all,life_better_parents,future,53.4,1014
+Tunisia,18-29,life_better_parents,future,60.3,175
+Tunisia,30-49,life_better_parents,future,49.9,402
+Tunisia,50+,life_better_parents,future,53.1,433
+Tunisia,18-29 F,life_better_parents,future,63.4,92
+Tunisia,18-29 M,life_better_parents,future,56.8,83
+Tunisia,50+ F,life_better_parents,future,56.3,185
+Tunisia,50+ M,life_better_parents,future,50.8,248
+Tunisia,all,life_worse_parents,future,27.6,1014
+Tunisia,18-29,life_worse_parents,future,20.0,175
+Tunisia,30-49,life_worse_parents,future,29.8,402
+Tunisia,50+,life_worse_parents,future,29.2,433
+Tunisia,18-29 F,life_worse_parents,future,19.7,92
+Tunisia,18-29 M,life_worse_parents,future,20.3,83
+Tunisia,50+ F,life_worse_parents,future,22.7,185
+Tunisia,50+ M,life_worse_parents,future,34.1,248
+Tunisia,all,children_better,future,79.8,994
+Tunisia,18-29,children_better,future,88.4,175
+Tunisia,30-49,children_better,future,82.3,391
+Tunisia,50+,children_better,future,72.6,424
+Tunisia,18-29 F,children_better,future,89.7,92
+Tunisia,18-29 M,children_better,future,87.1,83
+Tunisia,50+ F,children_better,future,81.5,180
+Tunisia,50+ M,children_better,future,65.8,244

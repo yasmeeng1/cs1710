@@ -1,0 +1,385 @@
+country,group,question,answer,share,n
+Iraq,all,Q867A,Better,44.3,2408
+Iraq,all,Q867A,Same,26.5,2408
+Iraq,all,Q867A,Worse,29.2,2408
+Iraq,all,Q867B,Better,60.1,2388
+Iraq,all,Q867B,Same,22.1,2388
+Iraq,all,Q867B,Worse,17.8,2388
+Iraq,18-29,Q867A,Better,47.1,1152
+Iraq,18-29,Q867A,Same,28.6,1152
+Iraq,18-29,Q867A,Worse,24.2,1152
+Iraq,18-29,Q867B,Better,66.5,1143
+Iraq,18-29,Q867B,Same,21.4,1143
+Iraq,18-29,Q867B,Worse,12.2,1143
+Iraq,30-49,Q867A,Better,42.1,1002
+Iraq,30-49,Q867A,Same,26.2,1002
+Iraq,30-49,Q867A,Worse,31.7,1002
+Iraq,30-49,Q867B,Better,59.5,994
+Iraq,30-49,Q867B,Same,20.1,994
+Iraq,30-49,Q867B,Worse,20.4,994
+Iraq,50+,Q867A,Better,42.4,254
+Iraq,50+,Q867A,Same,22.5,254
+Iraq,50+,Q867A,Worse,35.1,254
+Iraq,50+,Q867B,Better,47.4,251
+Iraq,50+,Q867B,Same,27.7,251
+Iraq,50+,Q867B,Worse,24.9,251
+Iraq,18-29 F,Q867A,Better,47.9,563
+Iraq,18-29 F,Q867A,Same,27.7,563
+Iraq,18-29 F,Q867A,Worse,24.4,563
+Iraq,18-29 F,Q867B,Better,71.7,560
+Iraq,18-29 F,Q867B,Same,19.8,560
+Iraq,18-29 F,Q867B,Worse,8.5,560
+Iraq,18-29 M,Q867A,Better,46.3,589
+Iraq,18-29 M,Q867A,Same,29.6,589
+Iraq,18-29 M,Q867A,Worse,24.1,589
+Iraq,18-29 M,Q867B,Better,60.9,583
+Iraq,18-29 M,Q867B,Same,23.1,583
+Iraq,18-29 M,Q867B,Worse,16.0,583
+Iraq,50+ F,Q867A,Better,41.7,112
+Iraq,50+ F,Q867A,Same,23.7,112
+Iraq,50+ F,Q867A,Worse,34.6,112
+Iraq,50+ F,Q867B,Better,49.0,110
+Iraq,50+ F,Q867B,Same,30.1,110
+Iraq,50+ F,Q867B,Worse,20.9,110
+Iraq,50+ M,Q867A,Better,42.9,142
+Iraq,50+ M,Q867A,Same,21.6,142
+Iraq,50+ M,Q867A,Worse,35.5,142
+Iraq,50+ M,Q867B,Better,46.0,141
+Iraq,50+ M,Q867B,Same,25.9,141
+Iraq,50+ M,Q867B,Worse,28.1,141
+Jordan,all,Q867A,Better,41.4,2398
+Jordan,all,Q867A,Same,23.4,2398
+Jordan,all,Q867A,Worse,35.3,2398
+Jordan,all,Q867B,Better,52.9,2313
+Jordan,all,Q867B,Same,16.2,2313
+Jordan,all,Q867B,Worse,30.9,2313
+Jordan,18-29,Q867A,Better,43.6,582
+Jordan,18-29,Q867A,Same,26.1,582
+Jordan,18-29,Q867A,Worse,30.2,582
+Jordan,18-29,Q867B,Better,56.8,555
+Jordan,18-29,Q867B,Same,17.0,555
+Jordan,18-29,Q867B,Worse,26.2,555
+Jordan,30-49,Q867A,Better,40.0,1076
+Jordan,30-49,Q867A,Same,22.2,1076
+Jordan,30-49,Q867A,Worse,37.8,1076
+Jordan,30-49,Q867B,Better,53.1,1045
+Jordan,30-49,Q867B,Same,16.1,1045
+Jordan,30-49,Q867B,Worse,30.7,1045
+Jordan,50+,Q867A,Better,40.4,740
+Jordan,50+,Q867A,Same,21.2,740
+Jordan,50+,Q867A,Worse,38.4,740
+Jordan,50+,Q867B,Better,46.4,713
+Jordan,50+,Q867B,Same,15.1,713
+Jordan,50+,Q867B,Worse,38.5,713
+Jordan,18-29 F,Q867A,Better,50.7,256
+Jordan,18-29 F,Q867A,Same,30.5,256
+Jordan,18-29 F,Q867A,Worse,18.8,256
+Jordan,18-29 F,Q867B,Better,66.5,250
+Jordan,18-29 F,Q867B,Same,16.7,250
+Jordan,18-29 F,Q867B,Worse,16.8,250
+Jordan,18-29 M,Q867A,Better,39.0,326
+Jordan,18-29 M,Q867A,Same,23.3,326
+Jordan,18-29 M,Q867A,Worse,37.6,326
+Jordan,18-29 M,Q867B,Better,50.2,305
+Jordan,18-29 M,Q867B,Same,17.2,305
+Jordan,18-29 M,Q867B,Worse,32.6,305
+Jordan,50+ F,Q867A,Better,36.4,336
+Jordan,50+ F,Q867A,Same,22.4,336
+Jordan,50+ F,Q867A,Worse,41.2,336
+Jordan,50+ F,Q867B,Better,52.9,323
+Jordan,50+ F,Q867B,Same,15.3,323
+Jordan,50+ F,Q867B,Worse,31.8,323
+Jordan,50+ M,Q867A,Better,43.8,404
+Jordan,50+ M,Q867A,Same,20.2,404
+Jordan,50+ M,Q867A,Worse,35.9,404
+Jordan,50+ M,Q867B,Better,40.8,390
+Jordan,50+ M,Q867B,Same,15.0,390
+Jordan,50+ M,Q867B,Worse,44.2,390
+Kuwait,all,Q867A,Better,61.0,1209
+Kuwait,all,Q867A,Same,15.6,1209
+Kuwait,all,Q867A,Worse,23.3,1209
+Kuwait,all,Q867B,Better,50.8,1168
+Kuwait,all,Q867B,Same,30.8,1168
+Kuwait,all,Q867B,Worse,18.3,1168
+Kuwait,18-29,Q867A,Better,56.4,322
+Kuwait,18-29,Q867A,Same,22.7,322
+Kuwait,18-29,Q867A,Worse,20.9,322
+Kuwait,18-29,Q867B,Better,57.0,303
+Kuwait,18-29,Q867B,Same,27.1,303
+Kuwait,18-29,Q867B,Worse,16.0,303
+Kuwait,30-49,Q867A,Better,58.6,494
+Kuwait,30-49,Q867A,Same,14.6,494
+Kuwait,30-49,Q867A,Worse,26.8,494
+Kuwait,30-49,Q867B,Better,46.9,478
+Kuwait,30-49,Q867B,Same,33.4,478
+Kuwait,30-49,Q867B,Worse,19.7,478
+Kuwait,50+,Q867A,Better,70.6,393
+Kuwait,50+,Q867A,Same,8.0,393
+Kuwait,50+,Q867A,Worse,21.4,393
+Kuwait,50+,Q867B,Better,48.9,387
+Kuwait,50+,Q867B,Same,31.8,387
+Kuwait,50+,Q867B,Worse,19.4,387
+Kuwait,18-29 F,Q867A,Better,64.3,160
+Kuwait,18-29 F,Q867A,Same,23.0,160
+Kuwait,18-29 F,Q867A,Worse,12.8,160
+Kuwait,18-29 F,Q867B,Better,62.8,152
+Kuwait,18-29 F,Q867B,Same,26.6,152
+Kuwait,18-29 F,Q867B,Worse,10.5,152
+Kuwait,18-29 M,Q867A,Better,47.9,162
+Kuwait,18-29 M,Q867A,Same,22.4,162
+Kuwait,18-29 M,Q867A,Worse,29.7,162
+Kuwait,18-29 M,Q867B,Better,50.5,151
+Kuwait,18-29 M,Q867B,Same,27.5,151
+Kuwait,18-29 M,Q867B,Worse,22.0,151
+Kuwait,50+ F,Q867A,Better,67.4,187
+Kuwait,50+ F,Q867A,Same,11.3,187
+Kuwait,50+ F,Q867A,Worse,21.3,187
+Kuwait,50+ F,Q867B,Better,48.1,184
+Kuwait,50+ F,Q867B,Same,35.8,184
+Kuwait,50+ F,Q867B,Worse,16.1,184
+Kuwait,50+ M,Q867A,Better,74.1,206
+Kuwait,50+ M,Q867A,Same,4.5,206
+Kuwait,50+ M,Q867A,Worse,21.4,206
+Kuwait,50+ M,Q867B,Better,49.7,203
+Kuwait,50+ M,Q867B,Same,27.5,203
+Kuwait,50+ M,Q867B,Worse,22.9,203
+Lebanon,all,Q867A,Better,19.7,2399
+Lebanon,all,Q867A,Same,27.6,2399
+Lebanon,all,Q867A,Worse,52.7,2399
+Lebanon,all,Q867B,Better,30.5,2209
+Lebanon,all,Q867B,Same,25.0,2209
+Lebanon,all,Q867B,Worse,44.5,2209
+Lebanon,18-29,Q867A,Better,19.2,597
+Lebanon,18-29,Q867A,Same,30.3,597
+Lebanon,18-29,Q867A,Worse,50.4,597
+Lebanon,18-29,Q867B,Better,36.0,537
+Lebanon,18-29,Q867B,Same,24.4,537
+Lebanon,18-29,Q867B,Worse,39.5,537
+Lebanon,30-49,Q867A,Better,18.6,990
+Lebanon,30-49,Q867A,Same,27.0,990
+Lebanon,30-49,Q867A,Worse,54.4,990
+Lebanon,30-49,Q867B,Better,27.7,914
+Lebanon,30-49,Q867B,Same,25.1,914
+Lebanon,30-49,Q867B,Worse,47.2,914
+Lebanon,50+,Q867A,Better,21.7,811
+Lebanon,50+,Q867A,Same,25.3,811
+Lebanon,50+,Q867A,Worse,53.0,811
+Lebanon,50+,Q867B,Better,28.4,757
+Lebanon,50+,Q867B,Same,25.2,757
+Lebanon,50+,Q867B,Worse,46.4,757
+Lebanon,18-29 F,Q867A,Better,19.5,334
+Lebanon,18-29 F,Q867A,Same,30.2,334
+Lebanon,18-29 F,Q867A,Worse,50.4,334
+Lebanon,18-29 F,Q867B,Better,34.1,303
+Lebanon,18-29 F,Q867B,Same,24.8,303
+Lebanon,18-29 F,Q867B,Worse,41.1,303
+Lebanon,18-29 M,Q867A,Better,19.0,263
+Lebanon,18-29 M,Q867A,Same,30.4,263
+Lebanon,18-29 M,Q867A,Worse,50.5,263
+Lebanon,18-29 M,Q867B,Better,38.3,234
+Lebanon,18-29 M,Q867B,Same,24.0,234
+Lebanon,18-29 M,Q867B,Worse,37.7,234
+Lebanon,50+ F,Q867A,Better,20.1,360
+Lebanon,50+ F,Q867A,Same,23.6,360
+Lebanon,50+ F,Q867A,Worse,56.3,360
+Lebanon,50+ F,Q867B,Better,25.4,328
+Lebanon,50+ F,Q867B,Same,28.5,328
+Lebanon,50+ F,Q867B,Worse,46.1,328
+Lebanon,50+ M,Q867A,Better,22.9,451
+Lebanon,50+ M,Q867A,Same,26.6,451
+Lebanon,50+ M,Q867A,Worse,50.5,451
+Lebanon,50+ M,Q867B,Better,30.5,429
+Lebanon,50+ M,Q867B,Same,22.8,429
+Lebanon,50+ M,Q867B,Worse,46.7,429
+Mauritania,all,Q867A,Better,57.1,1176
+Mauritania,all,Q867A,Same,31.9,1176
+Mauritania,all,Q867A,Worse,11.1,1176
+Mauritania,all,Q867B,Better,63.9,1146
+Mauritania,all,Q867B,Same,27.7,1146
+Mauritania,all,Q867B,Worse,8.4,1146
+Mauritania,18-29,Q867A,Better,59.1,422
+Mauritania,18-29,Q867A,Same,31.9,422
+Mauritania,18-29,Q867A,Worse,9.0,422
+Mauritania,18-29,Q867B,Better,67.8,400
+Mauritania,18-29,Q867B,Same,23.3,400
+Mauritania,18-29,Q867B,Worse,8.9,400
+Mauritania,30-49,Q867A,Better,56.3,510
+Mauritania,30-49,Q867A,Same,34.7,510
+Mauritania,30-49,Q867A,Worse,9.0,510
+Mauritania,30-49,Q867B,Better,61.0,506
+Mauritania,30-49,Q867B,Same,32.3,506
+Mauritania,30-49,Q867B,Worse,6.7,506
+Mauritania,50+,Q867A,Better,57.8,222
+Mauritania,50+,Q867A,Same,27.2,222
+Mauritania,50+,Q867A,Worse,15.0,222
+Mauritania,50+,Q867B,Better,64.7,218
+Mauritania,50+,Q867B,Same,29.1,218
+Mauritania,50+,Q867B,Worse,6.2,218
+Mauritania,18-29 F,Q867A,Better,60.2,213
+Mauritania,18-29 F,Q867A,Same,33.8,213
+Mauritania,18-29 F,Q867A,Worse,6.0,213
+Mauritania,18-29 F,Q867B,Better,69.0,203
+Mauritania,18-29 F,Q867B,Same,24.3,203
+Mauritania,18-29 F,Q867B,Worse,6.7,203
+Mauritania,18-29 M,Q867A,Better,57.9,209
+Mauritania,18-29 M,Q867A,Same,30.1,209
+Mauritania,18-29 M,Q867A,Worse,12.0,209
+Mauritania,18-29 M,Q867B,Better,66.5,197
+Mauritania,18-29 M,Q867B,Same,22.3,197
+Mauritania,18-29 M,Q867B,Worse,11.1,197
+Mauritania,50+ F,Q867A,Better,48.7,87
+Mauritania,50+ F,Q867A,Same,30.9,87
+Mauritania,50+ F,Q867A,Worse,20.4,87
+Mauritania,50+ F,Q867B,Better,59.8,87
+Mauritania,50+ F,Q867B,Same,29.6,87
+Mauritania,50+ F,Q867B,Worse,10.6,87
+Mauritania,50+ M,Q867A,Better,65.6,135
+Mauritania,50+ M,Q867A,Same,24.1,135
+Mauritania,50+ M,Q867A,Worse,10.4,135
+Mauritania,50+ M,Q867B,Better,69.2,131
+Mauritania,50+ M,Q867B,Same,28.6,131
+Mauritania,50+ M,Q867B,Worse,2.2,131
+Morocco,all,Q867A,Better,49.8,2405
+Morocco,all,Q867A,Same,37.8,2405
+Morocco,all,Q867A,Worse,12.3,2405
+Morocco,all,Q867B,Better,67.0,2291
+Morocco,all,Q867B,Same,25.6,2291
+Morocco,all,Q867B,Worse,7.5,2291
+Morocco,18-29,Q867A,Better,51.7,875
+Morocco,18-29,Q867A,Same,35.1,875
+Morocco,18-29,Q867A,Worse,13.2,875
+Morocco,18-29,Q867B,Better,63.0,813
+Morocco,18-29,Q867B,Same,28.9,813
+Morocco,18-29,Q867B,Worse,8.1,813
+Morocco,30-49,Q867A,Better,47.8,921
+Morocco,30-49,Q867A,Same,38.4,921
+Morocco,30-49,Q867A,Worse,13.8,921
+Morocco,30-49,Q867B,Better,64.6,881
+Morocco,30-49,Q867B,Same,25.6,881
+Morocco,30-49,Q867B,Worse,9.8,881
+Morocco,50+,Q867A,Better,42.6,502
+Morocco,50+,Q867A,Same,46.4,502
+Morocco,50+,Q867A,Worse,10.9,502
+Morocco,50+,Q867B,Better,70.6,491
+Morocco,50+,Q867B,Same,25.0,491
+Morocco,50+,Q867B,Worse,4.5,491
+Morocco,18-29 F,Q867A,Better,50.9,471
+Morocco,18-29 F,Q867A,Same,34.8,471
+Morocco,18-29 F,Q867A,Worse,14.3,471
+Morocco,18-29 F,Q867B,Better,61.5,451
+Morocco,18-29 F,Q867B,Same,27.9,451
+Morocco,18-29 F,Q867B,Worse,10.6,451
+Morocco,18-29 M,Q867A,Better,52.7,404
+Morocco,18-29 M,Q867A,Same,35.4,404
+Morocco,18-29 M,Q867A,Worse,11.9,404
+Morocco,18-29 M,Q867B,Better,65.1,362
+Morocco,18-29 M,Q867B,Same,30.1,362
+Morocco,18-29 M,Q867B,Worse,4.8,362
+Morocco,50+ F,Q867A,Better,39.8,203
+Morocco,50+ F,Q867A,Same,46.8,203
+Morocco,50+ F,Q867A,Worse,13.4,203
+Morocco,50+ F,Q867B,Better,64.6,203
+Morocco,50+ F,Q867B,Same,28.4,203
+Morocco,50+ F,Q867B,Worse,7.0,203
+Morocco,50+ M,Q867A,Better,44.8,299
+Morocco,50+ M,Q867A,Same,46.1,299
+Morocco,50+ M,Q867A,Worse,9.1,299
+Morocco,50+ M,Q867B,Better,75.2,288
+Morocco,50+ M,Q867B,Same,22.3,288
+Morocco,50+ M,Q867B,Worse,2.5,288
+Palestine,all,Q867A,Better,40.9,1187
+Palestine,all,Q867A,Same,25.1,1187
+Palestine,all,Q867A,Worse,34.1,1187
+Palestine,all,Q867B,Better,48.5,1131
+Palestine,all,Q867B,Same,19.3,1131
+Palestine,all,Q867B,Worse,32.2,1131
+Palestine,18-29,Q867A,Better,41.2,406
+Palestine,18-29,Q867A,Same,24.5,406
+Palestine,18-29,Q867A,Worse,34.3,406
+Palestine,18-29,Q867B,Better,49.0,381
+Palestine,18-29,Q867B,Same,19.7,381
+Palestine,18-29,Q867B,Worse,31.3,381
+Palestine,30-49,Q867A,Better,40.4,568
+Palestine,30-49,Q867A,Same,27.3,568
+Palestine,30-49,Q867A,Worse,32.4,568
+Palestine,30-49,Q867B,Better,46.2,546
+Palestine,30-49,Q867B,Same,21.1,546
+Palestine,30-49,Q867B,Worse,32.6,546
+Palestine,50+,Q867A,Better,41.7,212
+Palestine,50+,Q867A,Same,20.3,212
+Palestine,50+,Q867A,Worse,38.0,212
+Palestine,50+,Q867B,Better,54.1,203
+Palestine,50+,Q867B,Same,13.4,203
+Palestine,50+,Q867B,Worse,32.5,203
+Palestine,18-29 F,Q867A,Better,44.5,212
+Palestine,18-29 F,Q867A,Same,26.3,212
+Palestine,18-29 F,Q867A,Worse,29.2,212
+Palestine,18-29 F,Q867B,Better,51.4,199
+Palestine,18-29 F,Q867B,Same,20.0,199
+Palestine,18-29 F,Q867B,Worse,28.5,199
+Palestine,18-29 M,Q867A,Better,37.5,194
+Palestine,18-29 M,Q867A,Same,22.5,194
+Palestine,18-29 M,Q867A,Worse,40.0,194
+Palestine,18-29 M,Q867B,Better,46.2,182
+Palestine,18-29 M,Q867B,Same,19.3,182
+Palestine,18-29 M,Q867B,Worse,34.5,182
+Palestine,50+ F,Q867A,Better,40.4,89
+Palestine,50+ F,Q867A,Same,25.6,89
+Palestine,50+ F,Q867A,Worse,34.0,89
+Palestine,50+ F,Q867B,Better,62.4,85
+Palestine,50+ F,Q867B,Same,10.3,85
+Palestine,50+ F,Q867B,Worse,27.4,85
+Palestine,50+ M,Q867A,Better,42.6,123
+Palestine,50+ M,Q867A,Same,16.6,123
+Palestine,50+ M,Q867A,Worse,40.8,123
+Palestine,50+ M,Q867B,Better,48.1,118
+Palestine,50+ M,Q867B,Same,15.7,118
+Palestine,50+ M,Q867B,Worse,36.2,118
+Tunisia,all,Q867A,Better,49.6,2398
+Tunisia,all,Q867A,Same,15.1,2398
+Tunisia,all,Q867A,Worse,35.3,2398
+Tunisia,all,Q867B,Better,69.3,2317
+Tunisia,all,Q867B,Same,7.2,2317
+Tunisia,all,Q867B,Worse,23.4,2317
+Tunisia,18-29,Q867A,Better,48.4,477
+Tunisia,18-29,Q867A,Same,18.7,477
+Tunisia,18-29,Q867A,Worse,32.9,477
+Tunisia,18-29,Q867B,Better,75.4,466
+Tunisia,18-29,Q867B,Same,5.8,466
+Tunisia,18-29,Q867B,Worse,18.8,466
+Tunisia,30-49,Q867A,Better,43.7,959
+Tunisia,30-49,Q867A,Same,16.7,959
+Tunisia,30-49,Q867A,Worse,39.6,959
+Tunisia,30-49,Q867B,Better,66.6,918
+Tunisia,30-49,Q867B,Same,8.1,918
+Tunisia,30-49,Q867B,Worse,25.2,918
+Tunisia,50+,Q867A,Better,58.5,851
+Tunisia,50+,Q867A,Same,10.5,851
+Tunisia,50+,Q867A,Worse,31.0,851
+Tunisia,50+,Q867B,Better,68.5,824
+Tunisia,50+,Q867B,Same,7.5,824
+Tunisia,50+,Q867B,Worse,23.9,824
+Tunisia,18-29 F,Q867A,Better,54.2,265
+Tunisia,18-29 F,Q867A,Same,20.3,265
+Tunisia,18-29 F,Q867A,Worse,25.5,265
+Tunisia,18-29 F,Q867B,Better,77.7,261
+Tunisia,18-29 F,Q867B,Same,6.1,261
+Tunisia,18-29 F,Q867B,Worse,16.2,261
+Tunisia,18-29 M,Q867A,Better,41.3,212
+Tunisia,18-29 M,Q867A,Same,16.6,212
+Tunisia,18-29 M,Q867A,Worse,42.1,212
+Tunisia,18-29 M,Q867B,Better,72.5,205
+Tunisia,18-29 M,Q867B,Same,5.3,205
+Tunisia,18-29 M,Q867B,Worse,22.2,205
+Tunisia,50+ F,Q867A,Better,54.3,346
+Tunisia,50+ F,Q867A,Same,9.7,346
+Tunisia,50+ F,Q867A,Worse,36.0,346
+Tunisia,50+ F,Q867B,Better,72.2,330
+Tunisia,50+ F,Q867B,Same,5.7,330
+Tunisia,50+ F,Q867B,Worse,22.1,330
+Tunisia,50+ M,Q867A,Better,61.5,505
+Tunisia,50+ M,Q867A,Same,11.1,505
+Tunisia,50+ M,Q867A,Worse,27.4,505
+Tunisia,50+ M,Q867B,Better,65.9,494
+Tunisia,50+ M,Q867B,Same,8.8,494
+Tunisia,50+ M,Q867B,Worse,25.2,494

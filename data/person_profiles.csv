@@ -1,0 +1,193 @@
+wave,country,age_group,education,economy,wants_leave,n
+VIII (2023-24),Iraq,18-29,All,Good,29.7,511
+VIII (2023-24),Iraq,18-29,All,Bad,31.7,641
+VIII (2023-24),Iraq,18-29,Basic or less,Good,27.1,281
+VIII (2023-24),Iraq,18-29,Basic or less,Bad,28.7,320
+VIII (2023-24),Iraq,18-29,Secondary,Good,23.7,121
+VIII (2023-24),Iraq,18-29,Secondary,Bad,34.7,173
+VIII (2023-24),Iraq,18-29,University,Good,41.4,109
+VIII (2023-24),Iraq,18-29,University,Bad,34.8,148
+VIII (2023-24),Iraq,30-49,All,Good,22.2,431
+VIII (2023-24),Iraq,30-49,All,Bad,29.3,569
+VIII (2023-24),Iraq,30-49,Basic or less,Good,17.6,265
+VIII (2023-24),Iraq,30-49,Basic or less,Bad,24.5,356
+VIII (2023-24),Iraq,30-49,Secondary,Good,30.1,90
+VIII (2023-24),Iraq,30-49,Secondary,Bad,32.0,124
+VIII (2023-24),Iraq,30-49,University,Good,29.3,76
+VIII (2023-24),Iraq,30-49,University,Bad,44.7,89
+VIII (2023-24),Iraq,50+,All,Good,17.3,112
+VIII (2023-24),Iraq,50+,All,Bad,16.6,141
+VIII (2023-24),Iraq,50+,Basic or less,Good,15.9,77
+VIII (2023-24),Iraq,50+,Basic or less,Bad,15.2,101
+VIII (2023-24),Iraq,50+,Secondary,Good,,26
+VIII (2023-24),Iraq,50+,Secondary,Bad,,22
+VIII (2023-24),Iraq,50+,University,Good,,9
+VIII (2023-24),Iraq,50+,University,Bad,,18
+VIII (2023-24),Jordan,18-29,All,Good,36.4,137
+VIII (2023-24),Jordan,18-29,All,Bad,59.5,444
+VIII (2023-24),Jordan,18-29,Basic or less,Good,,17
+VIII (2023-24),Jordan,18-29,Basic or less,Bad,50.0,69
+VIII (2023-24),Jordan,18-29,Secondary,Good,42.3,84
+VIII (2023-24),Jordan,18-29,Secondary,Bad,61.4,247
+VIII (2023-24),Jordan,18-29,University,Good,,36
+VIII (2023-24),Jordan,18-29,University,Bad,60.3,128
+VIII (2023-24),Jordan,30-49,All,Good,37.4,229
+VIII (2023-24),Jordan,30-49,All,Bad,43.7,847
+VIII (2023-24),Jordan,30-49,Basic or less,Good,,45
+VIII (2023-24),Jordan,30-49,Basic or less,Bad,34.8,205
+VIII (2023-24),Jordan,30-49,Secondary,Good,37.6,121
+VIII (2023-24),Jordan,30-49,Secondary,Bad,41.6,446
+VIII (2023-24),Jordan,30-49,University,Good,43.8,63
+VIII (2023-24),Jordan,30-49,University,Bad,57.7,196
+VIII (2023-24),Jordan,50+,All,Good,14.8,138
+VIII (2023-24),Jordan,50+,All,Bad,25.6,602
+VIII (2023-24),Jordan,50+,Basic or less,Good,7.6,51
+VIII (2023-24),Jordan,50+,Basic or less,Bad,15.6,255
+VIII (2023-24),Jordan,50+,Secondary,Good,19.5,60
+VIII (2023-24),Jordan,50+,Secondary,Bad,32.7,266
+VIII (2023-24),Jordan,50+,University,Good,,27
+VIII (2023-24),Jordan,50+,University,Bad,31.2,81
+VIII (2023-24),Kuwait,18-29,All,Good,23.6,214
+VIII (2023-24),Kuwait,18-29,All,Bad,32.6,108
+VIII (2023-24),Kuwait,18-29,Basic or less,Good,,0
+VIII (2023-24),Kuwait,18-29,Basic or less,Bad,,0
+VIII (2023-24),Kuwait,18-29,Secondary,Good,14.0,80
+VIII (2023-24),Kuwait,18-29,Secondary,Bad,40.4,57
+VIII (2023-24),Kuwait,18-29,University,Good,29.4,134
+VIII (2023-24),Kuwait,18-29,University,Bad,23.1,51
+VIII (2023-24),Kuwait,30-49,All,Good,11.8,322
+VIII (2023-24),Kuwait,30-49,All,Bad,20.1,169
+VIII (2023-24),Kuwait,30-49,Basic or less,Good,,9
+VIII (2023-24),Kuwait,30-49,Basic or less,Bad,,1
+VIII (2023-24),Kuwait,30-49,Secondary,Good,9.2,94
+VIII (2023-24),Kuwait,30-49,Secondary,Bad,16.0,62
+VIII (2023-24),Kuwait,30-49,University,Good,13.2,219
+VIII (2023-24),Kuwait,30-49,University,Bad,23.4,106
+VIII (2023-24),Kuwait,50+,All,Good,3.8,276
+VIII (2023-24),Kuwait,50+,All,Bad,4.7,117
+VIII (2023-24),Kuwait,50+,Basic or less,Good,0.0,55
+VIII (2023-24),Kuwait,50+,Basic or less,Bad,,16
+VIII (2023-24),Kuwait,50+,Secondary,Good,4.3,120
+VIII (2023-24),Kuwait,50+,Secondary,Bad,4.5,73
+VIII (2023-24),Kuwait,50+,University,Good,5.4,101
+VIII (2023-24),Kuwait,50+,University,Bad,,28
+VIII (2023-24),Lebanon,18-29,All,Good,,7
+VIII (2023-24),Lebanon,18-29,All,Bad,58.5,588
+VIII (2023-24),Lebanon,18-29,Basic or less,Good,,0
+VIII (2023-24),Lebanon,18-29,Basic or less,Bad,54.0,71
+VIII (2023-24),Lebanon,18-29,Secondary,Good,,2
+VIII (2023-24),Lebanon,18-29,Secondary,Bad,52.7,263
+VIII (2023-24),Lebanon,18-29,University,Good,,5
+VIII (2023-24),Lebanon,18-29,University,Bad,65.8,254
+VIII (2023-24),Lebanon,30-49,All,Good,,14
+VIII (2023-24),Lebanon,30-49,All,Bad,34.3,971
+VIII (2023-24),Lebanon,30-49,Basic or less,Good,,2
+VIII (2023-24),Lebanon,30-49,Basic or less,Bad,34.4,302
+VIII (2023-24),Lebanon,30-49,Secondary,Good,,8
+VIII (2023-24),Lebanon,30-49,Secondary,Bad,32.9,414
+VIII (2023-24),Lebanon,30-49,University,Good,,4
+VIII (2023-24),Lebanon,30-49,University,Bad,36.6,254
+VIII (2023-24),Lebanon,50+,All,Good,,1
+VIII (2023-24),Lebanon,50+,All,Bad,23.0,809
+VIII (2023-24),Lebanon,50+,Basic or less,Good,,0
+VIII (2023-24),Lebanon,50+,Basic or less,Bad,22.3,444
+VIII (2023-24),Lebanon,50+,Secondary,Good,,1
+VIII (2023-24),Lebanon,50+,Secondary,Bad,24.8,262
+VIII (2023-24),Lebanon,50+,University,Good,,0
+VIII (2023-24),Lebanon,50+,University,Bad,21.7,101
+VIII (2023-24),Mauritania,18-29,All,Good,16.6,158
+VIII (2023-24),Mauritania,18-29,All,Bad,35.1,261
+VIII (2023-24),Mauritania,18-29,Basic or less,Good,4.6,52
+VIII (2023-24),Mauritania,18-29,Basic or less,Bad,28.7,88
+VIII (2023-24),Mauritania,18-29,Secondary,Good,21.9,91
+VIII (2023-24),Mauritania,18-29,Secondary,Bad,36.2,136
+VIII (2023-24),Mauritania,18-29,University,Good,,15
+VIII (2023-24),Mauritania,18-29,University,Bad,,37
+VIII (2023-24),Mauritania,30-49,All,Good,14.3,168
+VIII (2023-24),Mauritania,30-49,All,Bad,25.6,336
+VIII (2023-24),Mauritania,30-49,Basic or less,Good,11.4,95
+VIII (2023-24),Mauritania,30-49,Basic or less,Bad,21.0,193
+VIII (2023-24),Mauritania,30-49,Secondary,Good,19.7,53
+VIII (2023-24),Mauritania,30-49,Secondary,Bad,22.8,96
+VIII (2023-24),Mauritania,30-49,University,Good,,20
+VIII (2023-24),Mauritania,30-49,University,Bad,,44
+VIII (2023-24),Mauritania,50+,All,Good,7.2,68
+VIII (2023-24),Mauritania,50+,All,Bad,11.0,151
+VIII (2023-24),Mauritania,50+,Basic or less,Good,,47
+VIII (2023-24),Mauritania,50+,Basic or less,Bad,1.9,100
+VIII (2023-24),Mauritania,50+,Secondary,Good,,14
+VIII (2023-24),Mauritania,50+,Secondary,Bad,,29
+VIII (2023-24),Mauritania,50+,University,Good,,7
+VIII (2023-24),Mauritania,50+,University,Bad,,20
+VIII (2023-24),Morocco,18-29,All,Good,45.2,286
+VIII (2023-24),Morocco,18-29,All,Bad,60.3,590
+VIII (2023-24),Morocco,18-29,Basic or less,Good,,44
+VIII (2023-24),Morocco,18-29,Basic or less,Bad,55.4,132
+VIII (2023-24),Morocco,18-29,Secondary,Good,46.0,128
+VIII (2023-24),Morocco,18-29,Secondary,Bad,63.9,311
+VIII (2023-24),Morocco,18-29,University,Good,47.3,114
+VIII (2023-24),Morocco,18-29,University,Bad,55.5,147
+VIII (2023-24),Morocco,30-49,All,Good,26.1,323
+VIII (2023-24),Morocco,30-49,All,Bad,35.3,597
+VIII (2023-24),Morocco,30-49,Basic or less,Good,30.6,96
+VIII (2023-24),Morocco,30-49,Basic or less,Bad,37.5,321
+VIII (2023-24),Morocco,30-49,Secondary,Good,21.5,120
+VIII (2023-24),Morocco,30-49,Secondary,Bad,32.4,210
+VIII (2023-24),Morocco,30-49,University,Good,26.2,107
+VIII (2023-24),Morocco,30-49,University,Bad,29.1,65
+VIII (2023-24),Morocco,50+,All,Good,9.5,211
+VIII (2023-24),Morocco,50+,All,Bad,12.7,286
+VIII (2023-24),Morocco,50+,Basic or less,Good,11.5,120
+VIII (2023-24),Morocco,50+,Basic or less,Bad,11.6,204
+VIII (2023-24),Morocco,50+,Secondary,Good,5.4,60
+VIII (2023-24),Morocco,50+,Secondary,Bad,13.7,61
+VIII (2023-24),Morocco,50+,University,Good,,31
+VIII (2023-24),Morocco,50+,University,Bad,,21
+VIII (2023-24),Palestine,18-29,All,Good,21.7,83
+VIII (2023-24),Palestine,18-29,All,Bad,37.9,320
+VIII (2023-24),Palestine,18-29,Basic or less,Good,,13
+VIII (2023-24),Palestine,18-29,Basic or less,Bad,,31
+VIII (2023-24),Palestine,18-29,Secondary,Good,15.4,51
+VIII (2023-24),Palestine,18-29,Secondary,Bad,38.9,196
+VIII (2023-24),Palestine,18-29,University,Good,,19
+VIII (2023-24),Palestine,18-29,University,Bad,38.8,93
+VIII (2023-24),Palestine,30-49,All,Good,19.1,120
+VIII (2023-24),Palestine,30-49,All,Bad,23.2,448
+VIII (2023-24),Palestine,30-49,Basic or less,Good,,36
+VIII (2023-24),Palestine,30-49,Basic or less,Bad,17.3,87
+VIII (2023-24),Palestine,30-49,Secondary,Good,12.8,52
+VIII (2023-24),Palestine,30-49,Secondary,Bad,25.5,220
+VIII (2023-24),Palestine,30-49,University,Good,,32
+VIII (2023-24),Palestine,30-49,University,Bad,22.1,140
+VIII (2023-24),Palestine,50+,All,Good,,41
+VIII (2023-24),Palestine,50+,All,Bad,10.6,170
+VIII (2023-24),Palestine,50+,Basic or less,Good,,19
+VIII (2023-24),Palestine,50+,Basic or less,Bad,12.4,89
+VIII (2023-24),Palestine,50+,Secondary,Good,,15
+VIII (2023-24),Palestine,50+,Secondary,Bad,6.8,64
+VIII (2023-24),Palestine,50+,University,Good,,7
+VIII (2023-24),Palestine,50+,University,Bad,,17
+VIII (2023-24),Tunisia,18-29,All,Good,58.2,53
+VIII (2023-24),Tunisia,18-29,All,Bad,72.4,429
+VIII (2023-24),Tunisia,18-29,Basic or less,Good,,16
+VIII (2023-24),Tunisia,18-29,Basic or less,Bad,66.2,91
+VIII (2023-24),Tunisia,18-29,Secondary,Good,,21
+VIII (2023-24),Tunisia,18-29,Secondary,Bad,67.4,182
+VIII (2023-24),Tunisia,18-29,University,Good,,16
+VIII (2023-24),Tunisia,18-29,University,Bad,81.3,155
+VIII (2023-24),Tunisia,30-49,All,Good,42.3,77
+VIII (2023-24),Tunisia,30-49,All,Bad,49.5,880
+VIII (2023-24),Tunisia,30-49,Basic or less,Good,,43
+VIII (2023-24),Tunisia,30-49,Basic or less,Bad,44.3,406
+VIII (2023-24),Tunisia,30-49,Secondary,Good,,20
+VIII (2023-24),Tunisia,30-49,Secondary,Bad,48.9,273
+VIII (2023-24),Tunisia,30-49,University,Good,,14
+VIII (2023-24),Tunisia,30-49,University,Bad,60.1,198
+VIII (2023-24),Tunisia,50+,All,Good,8.0,140
+VIII (2023-24),Tunisia,50+,All,Bad,23.4,709
+VIII (2023-24),Tunisia,50+,Basic or less,Good,7.5,85
+VIII (2023-24),Tunisia,50+,Basic or less,Bad,22.6,414
+VIII (2023-24),Tunisia,50+,Secondary,Good,,40
+VIII (2023-24),Tunisia,50+,Secondary,Bad,21.2,226
+VIII (2023-24),Tunisia,50+,University,Good,,15
+VIII (2023-24),Tunisia,50+,University,Bad,35.7,69

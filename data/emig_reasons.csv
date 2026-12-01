@@ -1,0 +1,449 @@
+country,group,reason,code,share,n
+Iraq,all,Economic,1,63.6,665
+Iraq,all,Political,2,15.1,665
+Iraq,all,Religious,3,5.7,665
+Iraq,all,Security,4,32.6,665
+Iraq,all,Education,5,15.9,665
+Iraq,all,Family,6,3.2,665
+Iraq,all,Corruption,7,18.0,665
+Iraq,18-29,Economic,1,56.3,342
+Iraq,18-29,Political,2,12.4,342
+Iraq,18-29,Religious,3,3.7,342
+Iraq,18-29,Security,4,30.4,342
+Iraq,18-29,Education,5,16.1,342
+Iraq,18-29,Family,6,1.9,342
+Iraq,18-29,Corruption,7,17.3,342
+Iraq,30-49,Economic,1,68.8,271
+Iraq,30-49,Political,2,18.1,271
+Iraq,30-49,Religious,3,6.9,271
+Iraq,30-49,Security,4,34.5,271
+Iraq,30-49,Education,5,18.3,271
+Iraq,30-49,Family,6,5.4,271
+Iraq,30-49,Corruption,7,19.1,271
+Iraq,50+,Economic,1,76.3,52
+Iraq,50+,Political,2,16.0,52
+Iraq,50+,Religious,3,9.8,52
+Iraq,50+,Security,4,35.2,52
+Iraq,50+,Education,5,7.9,52
+Iraq,50+,Family,6,1.6,52
+Iraq,50+,Corruption,7,17.4,52
+Iraq,18-29 F,Economic,1,56.3,128
+Iraq,18-29 F,Political,2,7.7,128
+Iraq,18-29 F,Religious,3,3.3,128
+Iraq,18-29 F,Security,4,33.5,128
+Iraq,18-29 F,Education,5,17.3,128
+Iraq,18-29 F,Family,6,2.3,128
+Iraq,18-29 F,Corruption,7,16.8,128
+Iraq,18-29 M,Economic,1,56.3,214
+Iraq,18-29 M,Political,2,15.6,214
+Iraq,18-29 M,Religious,3,4.1,214
+Iraq,18-29 M,Security,4,28.3,214
+Iraq,18-29 M,Education,5,15.2,214
+Iraq,18-29 M,Family,6,1.7,214
+Iraq,18-29 M,Corruption,7,17.6,214
+Iraq,50+ F,Economic,1,,22
+Iraq,50+ F,Political,2,,22
+Iraq,50+ F,Religious,3,,22
+Iraq,50+ F,Security,4,,22
+Iraq,50+ F,Education,5,,22
+Iraq,50+ F,Family,6,,22
+Iraq,50+ F,Corruption,7,,22
+Iraq,50+ M,Economic,1,,30
+Iraq,50+ M,Political,2,,30
+Iraq,50+ M,Religious,3,,30
+Iraq,50+ M,Security,4,,30
+Iraq,50+ M,Education,5,,30
+Iraq,50+ M,Family,6,,30
+Iraq,50+ M,Corruption,7,,30
+Jordan,all,Economic,1,89.7,905
+Jordan,all,Political,2,1.3,905
+Jordan,all,Religious,3,0.9,905
+Jordan,all,Security,4,1.2,905
+Jordan,all,Education,5,7.5,905
+Jordan,all,Family,6,2.4,905
+Jordan,all,Corruption,7,1.9,905
+Jordan,18-29,Economic,1,89.9,308
+Jordan,18-29,Political,2,0.5,308
+Jordan,18-29,Religious,3,0.8,308
+Jordan,18-29,Security,4,1.3,308
+Jordan,18-29,Education,5,8.3,308
+Jordan,18-29,Family,6,1.9,308
+Jordan,18-29,Corruption,7,1.6,308
+Jordan,30-49,Economic,1,90.5,438
+Jordan,30-49,Political,2,1.0,438
+Jordan,30-49,Religious,3,0.6,438
+Jordan,30-49,Security,4,0.9,438
+Jordan,30-49,Education,5,7.6,438
+Jordan,30-49,Family,6,2.7,438
+Jordan,30-49,Corruption,7,1.9,438
+Jordan,50+,Economic,1,86.9,159
+Jordan,50+,Political,2,4.6,159
+Jordan,50+,Religious,3,2.0,159
+Jordan,50+,Security,4,1.9,159
+Jordan,50+,Education,5,4.5,159
+Jordan,50+,Family,6,3.0,159
+Jordan,50+,Corruption,7,3.1,159
+Jordan,18-29 F,Economic,1,82.7,107
+Jordan,18-29 F,Political,2,0.0,107
+Jordan,18-29 F,Religious,3,0.0,107
+Jordan,18-29 F,Security,4,0.0,107
+Jordan,18-29 F,Education,5,13.7,107
+Jordan,18-29 F,Family,6,3.6,107
+Jordan,18-29 F,Corruption,7,1.4,107
+Jordan,18-29 M,Economic,1,93.1,201
+Jordan,18-29 M,Political,2,0.8,201
+Jordan,18-29 M,Religious,3,1.2,201
+Jordan,18-29 M,Security,4,1.9,201
+Jordan,18-29 M,Education,5,5.9,201
+Jordan,18-29 M,Family,6,1.2,201
+Jordan,18-29 M,Corruption,7,1.8,201
+Jordan,50+ F,Economic,1,80.8,59
+Jordan,50+ F,Political,2,3.1,59
+Jordan,50+ F,Religious,3,3.7,59
+Jordan,50+ F,Security,4,4.7,59
+Jordan,50+ F,Education,5,8.2,59
+Jordan,50+ F,Family,6,6.3,59
+Jordan,50+ F,Corruption,7,0.0,59
+Jordan,50+ M,Economic,1,90.9,100
+Jordan,50+ M,Political,2,5.6,100
+Jordan,50+ M,Religious,3,0.9,100
+Jordan,50+ M,Security,4,0.0,100
+Jordan,50+ M,Education,5,2.0,100
+Jordan,50+ M,Family,6,0.9,100
+Jordan,50+ M,Corruption,7,5.1,100
+Kuwait,all,Economic,1,31.3,166
+Kuwait,all,Political,2,4.6,166
+Kuwait,all,Religious,3,0.0,166
+Kuwait,all,Security,4,1.0,166
+Kuwait,all,Education,5,58.7,166
+Kuwait,all,Family,6,5.1,166
+Kuwait,all,Corruption,7,9.2,166
+Kuwait,18-29,Economic,1,26.5,85
+Kuwait,18-29,Political,2,5.5,85
+Kuwait,18-29,Religious,3,0.0,85
+Kuwait,18-29,Security,4,0.7,85
+Kuwait,18-29,Education,5,65.4,85
+Kuwait,18-29,Family,6,4.3,85
+Kuwait,18-29,Corruption,7,7.0,85
+Kuwait,30-49,Economic,1,36.5,63
+Kuwait,30-49,Political,2,3.8,63
+Kuwait,30-49,Religious,3,0.0,63
+Kuwait,30-49,Security,4,0.6,63
+Kuwait,30-49,Education,5,51.7,63
+Kuwait,30-49,Family,6,6.5,63
+Kuwait,30-49,Corruption,7,11.3,63
+Kuwait,50+,Economic,1,,18
+Kuwait,50+,Political,2,,18
+Kuwait,50+,Religious,3,,18
+Kuwait,50+,Security,4,,18
+Kuwait,50+,Education,5,,18
+Kuwait,50+,Family,6,,18
+Kuwait,50+,Corruption,7,,18
+Kuwait,18-29 F,Economic,1,,42
+Kuwait,18-29 F,Political,2,,42
+Kuwait,18-29 F,Religious,3,,42
+Kuwait,18-29 F,Security,4,,42
+Kuwait,18-29 F,Education,5,,42
+Kuwait,18-29 F,Family,6,,42
+Kuwait,18-29 F,Corruption,7,,42
+Kuwait,18-29 M,Economic,1,,43
+Kuwait,18-29 M,Political,2,,43
+Kuwait,18-29 M,Religious,3,,43
+Kuwait,18-29 M,Security,4,,43
+Kuwait,18-29 M,Education,5,,43
+Kuwait,18-29 M,Family,6,,43
+Kuwait,18-29 M,Corruption,7,,43
+Kuwait,50+ F,Economic,1,,4
+Kuwait,50+ F,Political,2,,4
+Kuwait,50+ F,Religious,3,,4
+Kuwait,50+ F,Security,4,,4
+Kuwait,50+ F,Education,5,,4
+Kuwait,50+ F,Family,6,,4
+Kuwait,50+ F,Corruption,7,,4
+Kuwait,50+ M,Economic,1,,14
+Kuwait,50+ M,Political,2,,14
+Kuwait,50+ M,Religious,3,,14
+Kuwait,50+ M,Security,4,,14
+Kuwait,50+ M,Education,5,,14
+Kuwait,50+ M,Family,6,,14
+Kuwait,50+ M,Corruption,7,,14
+Lebanon,all,Economic,1,73.0,818
+Lebanon,all,Political,2,23.2,818
+Lebanon,all,Religious,3,5.5,818
+Lebanon,all,Security,4,27.4,818
+Lebanon,all,Education,5,21.2,818
+Lebanon,all,Family,6,6.2,818
+Lebanon,all,Corruption,7,24.0,818
+Lebanon,18-29,Economic,1,73.1,319
+Lebanon,18-29,Political,2,18.8,319
+Lebanon,18-29,Religious,3,6.3,319
+Lebanon,18-29,Security,4,25.5,319
+Lebanon,18-29,Education,5,30.8,319
+Lebanon,18-29,Family,6,3.8,319
+Lebanon,18-29,Corruption,7,16.4,319
+Lebanon,30-49,Economic,1,72.8,330
+Lebanon,30-49,Political,2,25.6,330
+Lebanon,30-49,Religious,3,5.4,330
+Lebanon,30-49,Security,4,28.5,330
+Lebanon,30-49,Education,5,13.4,330
+Lebanon,30-49,Family,6,8.1,330
+Lebanon,30-49,Corruption,7,29.9,330
+Lebanon,50+,Economic,1,73.3,168
+Lebanon,50+,Political,2,30.3,168
+Lebanon,50+,Religious,3,3.7,168
+Lebanon,50+,Security,4,30.3,168
+Lebanon,50+,Education,5,10.1,168
+Lebanon,50+,Family,6,9.2,168
+Lebanon,50+,Corruption,7,33.7,168
+Lebanon,18-29 F,Economic,1,65.9,158
+Lebanon,18-29 F,Political,2,14.5,158
+Lebanon,18-29 F,Religious,3,4.4,158
+Lebanon,18-29 F,Security,4,24.4,158
+Lebanon,18-29 F,Education,5,36.0,158
+Lebanon,18-29 F,Family,6,4.7,158
+Lebanon,18-29 F,Corruption,7,17.1,158
+Lebanon,18-29 M,Economic,1,79.8,161
+Lebanon,18-29 M,Political,2,22.7,161
+Lebanon,18-29 M,Religious,3,8.0,161
+Lebanon,18-29 M,Security,4,26.4,161
+Lebanon,18-29 M,Education,5,25.8,161
+Lebanon,18-29 M,Family,6,2.9,161
+Lebanon,18-29 M,Corruption,7,15.7,161
+Lebanon,50+ F,Economic,1,68.5,82
+Lebanon,50+ F,Political,2,40.6,82
+Lebanon,50+ F,Religious,3,4.6,82
+Lebanon,50+ F,Security,4,33.6,82
+Lebanon,50+ F,Education,5,7.4,82
+Lebanon,50+ F,Family,6,12.8,82
+Lebanon,50+ F,Corruption,7,38.1,82
+Lebanon,50+ M,Economic,1,76.9,86
+Lebanon,50+ M,Political,2,22.6,86
+Lebanon,50+ M,Religious,3,3.0,86
+Lebanon,50+ M,Security,4,27.8,86
+Lebanon,50+ M,Education,5,12.2,86
+Lebanon,50+ M,Family,6,6.6,86
+Lebanon,50+ M,Corruption,7,30.3,86
+Mauritania,all,Economic,1,70.9,249
+Mauritania,all,Political,2,10.8,249
+Mauritania,all,Religious,3,7.4,249
+Mauritania,all,Security,4,7.4,249
+Mauritania,all,Education,5,22.1,249
+Mauritania,all,Family,6,5.3,249
+Mauritania,all,Corruption,7,11.9,249
+Mauritania,18-29,Economic,1,68.4,113
+Mauritania,18-29,Political,2,6.9,113
+Mauritania,18-29,Religious,3,0.0,113
+Mauritania,18-29,Security,4,3.3,113
+Mauritania,18-29,Education,5,28.0,113
+Mauritania,18-29,Family,6,3.0,113
+Mauritania,18-29,Corruption,7,8.1,113
+Mauritania,30-49,Economic,1,73.6,116
+Mauritania,30-49,Political,2,12.1,116
+Mauritania,30-49,Religious,3,5.8,116
+Mauritania,30-49,Security,4,7.1,116
+Mauritania,30-49,Education,5,15.3,116
+Mauritania,30-49,Family,6,4.6,116
+Mauritania,30-49,Corruption,7,14.9,116
+Mauritania,50+,Economic,1,,17
+Mauritania,50+,Political,2,,17
+Mauritania,50+,Religious,3,,17
+Mauritania,50+,Security,4,,17
+Mauritania,50+,Education,5,,17
+Mauritania,50+,Family,6,,17
+Mauritania,50+,Corruption,7,,17
+Mauritania,18-29 F,Economic,1,,18
+Mauritania,18-29 F,Political,2,,18
+Mauritania,18-29 F,Religious,3,,18
+Mauritania,18-29 F,Security,4,,18
+Mauritania,18-29 F,Education,5,,18
+Mauritania,18-29 F,Family,6,,18
+Mauritania,18-29 F,Corruption,7,,18
+Mauritania,18-29 M,Economic,1,71.0,95
+Mauritania,18-29 M,Political,2,7.1,95
+Mauritania,18-29 M,Religious,3,0.0,95
+Mauritania,18-29 M,Security,4,2.9,95
+Mauritania,18-29 M,Education,5,24.0,95
+Mauritania,18-29 M,Family,6,1.7,95
+Mauritania,18-29 M,Corruption,7,6.9,95
+Mauritania,50+ F,Economic,1,,4
+Mauritania,50+ F,Political,2,,4
+Mauritania,50+ F,Religious,3,,4
+Mauritania,50+ F,Security,4,,4
+Mauritania,50+ F,Education,5,,4
+Mauritania,50+ F,Family,6,,4
+Mauritania,50+ F,Corruption,7,,4
+Mauritania,50+ M,Economic,1,,13
+Mauritania,50+ M,Political,2,,13
+Mauritania,50+ M,Religious,3,,13
+Mauritania,50+ M,Security,4,,13
+Mauritania,50+ M,Education,5,,13
+Mauritania,50+ M,Family,6,,13
+Mauritania,50+ M,Corruption,7,,13
+Morocco,all,Economic,1,48.4,858
+Morocco,all,Political,2,13.4,858
+Morocco,all,Religious,3,0.6,858
+Morocco,all,Security,4,2.8,858
+Morocco,all,Education,5,18.4,858
+Morocco,all,Family,6,11.2,858
+Morocco,all,Corruption,7,14.9,858
+Morocco,18-29,Economic,1,51.5,483
+Morocco,18-29,Political,2,6.5,483
+Morocco,18-29,Religious,3,1.1,483
+Morocco,18-29,Security,4,2.9,483
+Morocco,18-29,Education,5,24.4,483
+Morocco,18-29,Family,6,13.1,483
+Morocco,18-29,Corruption,7,10.9,483
+Morocco,30-49,Economic,1,43.7,289
+Morocco,30-49,Political,2,20.8,289
+Morocco,30-49,Religious,3,0.2,289
+Morocco,30-49,Security,4,2.3,289
+Morocco,30-49,Education,5,10.9,289
+Morocco,30-49,Family,6,6.6,289
+Morocco,30-49,Corruption,7,21.7,289
+Morocco,50+,Economic,1,42.8,54
+Morocco,50+,Political,2,35.9,54
+Morocco,50+,Religious,3,0.0,54
+Morocco,50+,Security,4,6.2,54
+Morocco,50+,Education,5,3.9,54
+Morocco,50+,Family,6,16.8,54
+Morocco,50+,Corruption,7,21.2,54
+Morocco,18-29 F,Economic,1,44.1,203
+Morocco,18-29 F,Political,2,1.7,203
+Morocco,18-29 F,Religious,3,0.7,203
+Morocco,18-29 F,Security,4,3.4,203
+Morocco,18-29 F,Education,5,31.2,203
+Morocco,18-29 F,Family,6,15.4,203
+Morocco,18-29 F,Corruption,7,13.1,203
+Morocco,18-29 M,Economic,1,57.4,280
+Morocco,18-29 M,Political,2,10.4,280
+Morocco,18-29 M,Religious,3,1.4,280
+Morocco,18-29 M,Security,4,2.6,280
+Morocco,18-29 M,Education,5,19.0,280
+Morocco,18-29 M,Family,6,11.3,280
+Morocco,18-29 M,Corruption,7,9.2,280
+Morocco,50+ F,Economic,1,,10
+Morocco,50+ F,Political,2,,10
+Morocco,50+ F,Religious,3,,10
+Morocco,50+ F,Security,4,,10
+Morocco,50+ F,Education,5,,10
+Morocco,50+ F,Family,6,,10
+Morocco,50+ F,Corruption,7,,10
+Morocco,50+ M,Economic,1,,44
+Morocco,50+ M,Political,2,,44
+Morocco,50+ M,Religious,3,,44
+Morocco,50+ M,Security,4,,44
+Morocco,50+ M,Education,5,,44
+Morocco,50+ M,Family,6,,44
+Morocco,50+ M,Corruption,7,,44
+Palestine,all,Economic,1,59.6,293
+Palestine,all,Political,2,16.4,293
+Palestine,all,Religious,3,2.2,293
+Palestine,all,Security,4,15.9,293
+Palestine,all,Education,5,16.8,293
+Palestine,all,Family,6,2.7,293
+Palestine,all,Corruption,7,12.3,293
+Palestine,18-29,Economic,1,50.4,141
+Palestine,18-29,Political,2,10.9,141
+Palestine,18-29,Religious,3,4.3,141
+Palestine,18-29,Security,4,15.6,141
+Palestine,18-29,Education,5,27.1,141
+Palestine,18-29,Family,6,2.0,141
+Palestine,18-29,Corruption,7,11.2,141
+Palestine,30-49,Economic,1,66.2,128
+Palestine,30-49,Political,2,22.4,128
+Palestine,30-49,Religious,3,0.3,128
+Palestine,30-49,Security,4,16.7,128
+Palestine,30-49,Education,5,8.3,128
+Palestine,30-49,Family,6,3.0,128
+Palestine,30-49,Corruption,7,15.0,128
+Palestine,50+,Economic,1,,24
+Palestine,50+,Political,2,,24
+Palestine,50+,Religious,3,,24
+Palestine,50+,Security,4,,24
+Palestine,50+,Education,5,,24
+Palestine,50+,Family,6,,24
+Palestine,50+,Corruption,7,,24
+Palestine,18-29 F,Economic,1,51.9,66
+Palestine,18-29 F,Political,2,9.8,66
+Palestine,18-29 F,Religious,3,5.9,66
+Palestine,18-29 F,Security,4,20.6,66
+Palestine,18-29 F,Education,5,23.0,66
+Palestine,18-29 F,Family,6,2.2,66
+Palestine,18-29 F,Corruption,7,8.2,66
+Palestine,18-29 M,Economic,1,49.0,75
+Palestine,18-29 M,Political,2,11.9,75
+Palestine,18-29 M,Religious,3,2.8,75
+Palestine,18-29 M,Security,4,11.0,75
+Palestine,18-29 M,Education,5,31.0,75
+Palestine,18-29 M,Family,6,1.9,75
+Palestine,18-29 M,Corruption,7,14.0,75
+Palestine,50+ F,Economic,1,,7
+Palestine,50+ F,Political,2,,7
+Palestine,50+ F,Religious,3,,7
+Palestine,50+ F,Security,4,,7
+Palestine,50+ F,Education,5,,7
+Palestine,50+ F,Family,6,,7
+Palestine,50+ F,Corruption,7,,7
+Palestine,50+ M,Economic,1,,17
+Palestine,50+ M,Political,2,,17
+Palestine,50+ M,Religious,3,,17
+Palestine,50+ M,Security,4,,17
+Palestine,50+ M,Education,5,,17
+Palestine,50+ M,Family,6,,17
+Palestine,50+ M,Corruption,7,,17
+Tunisia,all,Economic,1,89.7,1016
+Tunisia,all,Political,2,4.3,1016
+Tunisia,all,Religious,3,1.2,1016
+Tunisia,all,Security,4,4.8,1016
+Tunisia,all,Education,5,6.6,1016
+Tunisia,all,Family,6,2.8,1016
+Tunisia,all,Corruption,7,3.3,1016
+Tunisia,18-29,Economic,1,90.9,336
+Tunisia,18-29,Political,2,5.5,336
+Tunisia,18-29,Religious,3,1.4,336
+Tunisia,18-29,Security,4,5.1,336
+Tunisia,18-29,Education,5,8.2,336
+Tunisia,18-29,Family,6,1.7,336
+Tunisia,18-29,Corruption,7,3.8,336
+Tunisia,30-49,Economic,1,88.4,465
+Tunisia,30-49,Political,2,3.4,465
+Tunisia,30-49,Religious,3,1.1,465
+Tunisia,30-49,Security,4,4.3,465
+Tunisia,30-49,Education,5,5.9,465
+Tunisia,30-49,Family,6,3.0,465
+Tunisia,30-49,Corruption,7,3.0,465
+Tunisia,50+,Economic,1,86.6,172
+Tunisia,50+,Political,2,4.0,172
+Tunisia,50+,Religious,3,1.1,172
+Tunisia,50+,Security,4,7.2,172
+Tunisia,50+,Education,5,5.9,172
+Tunisia,50+,Family,6,6.2,172
+Tunisia,50+,Corruption,7,2.7,172
+Tunisia,18-29 F,Economic,1,90.1,170
+Tunisia,18-29 F,Political,2,4.5,170
+Tunisia,18-29 F,Religious,3,0.4,170
+Tunisia,18-29 F,Security,4,4.1,170
+Tunisia,18-29 F,Education,5,11.6,170
+Tunisia,18-29 F,Family,6,0.6,170
+Tunisia,18-29 F,Corruption,7,4.2,170
+Tunisia,18-29 M,Economic,1,91.7,166
+Tunisia,18-29 M,Political,2,6.6,166
+Tunisia,18-29 M,Religious,3,2.5,166
+Tunisia,18-29 M,Security,4,6.2,166
+Tunisia,18-29 M,Education,5,4.5,166
+Tunisia,18-29 M,Family,6,2.9,166
+Tunisia,18-29 M,Corruption,7,3.5,166
+Tunisia,50+ F,Economic,1,84.4,93
+Tunisia,50+ F,Political,2,3.3,93
+Tunisia,50+ F,Religious,3,1.2,93
+Tunisia,50+ F,Security,4,8.5,93
+Tunisia,50+ F,Education,5,8.5,93
+Tunisia,50+ F,Family,6,9.4,93
+Tunisia,50+ F,Corruption,7,2.6,93
+Tunisia,50+ M,Economic,1,89.5,79
+Tunisia,50+ M,Political,2,5.0,79
+Tunisia,50+ M,Religious,3,1.0,79
+Tunisia,50+ M,Security,4,5.5,79
+Tunisia,50+ M,Education,5,2.5,79
+Tunisia,50+ M,Family,6,2.1,79
+Tunisia,50+ M,Corruption,7,3.0,79

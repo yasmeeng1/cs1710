@@ -1,0 +1,513 @@
+country,group,variable,option,label,share,n
+Iraq,all,Q273C,1,Contact gov officials on social media,9.8,1206
+Iraq,all,Q273C,2,Use family connections with gov officials,20.5,1206
+Iraq,all,Q273C,3,Contact the media,6.0,1206
+Iraq,all,Q273C,4,Form a group,6.7,1206
+Iraq,all,Q273C,5,Work through a political party,12.5,1206
+Iraq,all,Q273C,6,Participate in a protest,16.8,1206
+Iraq,all,Q273C,7,Virtual campaign,12.3,1206
+Iraq,all,Q273C,97,Not applicable - nothing is effective,15.4,1206
+Iraq,18-29,Q273C,1,Contact gov officials on social media,11.0,564
+Iraq,18-29,Q273C,2,Use family connections with gov officials,19.5,564
+Iraq,18-29,Q273C,3,Contact the media,6.3,564
+Iraq,18-29,Q273C,4,Form a group,7.9,564
+Iraq,18-29,Q273C,5,Work through a political party,14.6,564
+Iraq,18-29,Q273C,6,Participate in a protest,15.4,564
+Iraq,18-29,Q273C,7,Virtual campaign,14.5,564
+Iraq,18-29,Q273C,97,Not applicable - nothing is effective,10.7,564
+Iraq,30-49,Q273C,1,Contact gov officials on social media,9.1,515
+Iraq,30-49,Q273C,2,Use family connections with gov officials,20.8,515
+Iraq,30-49,Q273C,3,Contact the media,6.8,515
+Iraq,30-49,Q273C,4,Form a group,5.7,515
+Iraq,30-49,Q273C,5,Work through a political party,9.7,515
+Iraq,30-49,Q273C,6,Participate in a protest,18.9,515
+Iraq,30-49,Q273C,7,Virtual campaign,12.6,515
+Iraq,30-49,Q273C,97,Not applicable - nothing is effective,16.4,515
+Iraq,50+,Q273C,1,Contact gov officials on social media,8.5,127
+Iraq,50+,Q273C,2,Use family connections with gov officials,22.3,127
+Iraq,50+,Q273C,3,Contact the media,3.4,127
+Iraq,50+,Q273C,4,Form a group,6.4,127
+Iraq,50+,Q273C,5,Work through a political party,13.9,127
+Iraq,50+,Q273C,6,Participate in a protest,15.4,127
+Iraq,50+,Q273C,7,Virtual campaign,6.8,127
+Iraq,50+,Q273C,97,Not applicable - nothing is effective,23.1,127
+Iraq,18-29 F,Q273C,1,Contact gov officials on social media,11.0,286
+Iraq,18-29 F,Q273C,2,Use family connections with gov officials,18.7,286
+Iraq,18-29 F,Q273C,3,Contact the media,6.1,286
+Iraq,18-29 F,Q273C,4,Form a group,7.4,286
+Iraq,18-29 F,Q273C,5,Work through a political party,13.8,286
+Iraq,18-29 F,Q273C,6,Participate in a protest,13.8,286
+Iraq,18-29 F,Q273C,7,Virtual campaign,15.2,286
+Iraq,18-29 F,Q273C,97,Not applicable - nothing is effective,13.9,286
+Iraq,18-29 M,Q273C,1,Contact gov officials on social media,11.0,278
+Iraq,18-29 M,Q273C,2,Use family connections with gov officials,20.4,278
+Iraq,18-29 M,Q273C,3,Contact the media,6.6,278
+Iraq,18-29 M,Q273C,4,Form a group,8.5,278
+Iraq,18-29 M,Q273C,5,Work through a political party,15.5,278
+Iraq,18-29 M,Q273C,6,Participate in a protest,17.2,278
+Iraq,18-29 M,Q273C,7,Virtual campaign,13.7,278
+Iraq,18-29 M,Q273C,97,Not applicable - nothing is effective,7.0,278
+Iraq,50+ F,Q273C,1,Contact gov officials on social media,14.0,54
+Iraq,50+ F,Q273C,2,Use family connections with gov officials,18.0,54
+Iraq,50+ F,Q273C,3,Contact the media,2.6,54
+Iraq,50+ F,Q273C,4,Form a group,9.4,54
+Iraq,50+ F,Q273C,5,Work through a political party,7.3,54
+Iraq,50+ F,Q273C,6,Participate in a protest,6.6,54
+Iraq,50+ F,Q273C,7,Virtual campaign,10.2,54
+Iraq,50+ F,Q273C,97,Not applicable - nothing is effective,31.7,54
+Iraq,50+ M,Q273C,1,Contact gov officials on social media,4.6,73
+Iraq,50+ M,Q273C,2,Use family connections with gov officials,25.4,73
+Iraq,50+ M,Q273C,3,Contact the media,4.0,73
+Iraq,50+ M,Q273C,4,Form a group,4.3,73
+Iraq,50+ M,Q273C,5,Work through a political party,18.7,73
+Iraq,50+ M,Q273C,6,Participate in a protest,21.8,73
+Iraq,50+ M,Q273C,7,Virtual campaign,4.3,73
+Iraq,50+ M,Q273C,97,Not applicable - nothing is effective,16.9,73
+Jordan,all,Q273C,1,Contact gov officials on social media,10.0,1131
+Jordan,all,Q273C,2,Use family connections with gov officials,27.0,1131
+Jordan,all,Q273C,3,Contact the media,11.9,1131
+Jordan,all,Q273C,4,Form a group,6.4,1131
+Jordan,all,Q273C,5,Work through a political party,3.6,1131
+Jordan,all,Q273C,6,Participate in a protest,12.3,1131
+Jordan,all,Q273C,7,Virtual campaign,10.8,1131
+Jordan,all,Q273C,97,Not applicable - nothing is effective,17.9,1131
+Jordan,18-29,Q273C,1,Contact gov officials on social media,11.1,273
+Jordan,18-29,Q273C,2,Use family connections with gov officials,22.8,273
+Jordan,18-29,Q273C,3,Contact the media,9.3,273
+Jordan,18-29,Q273C,4,Form a group,5.7,273
+Jordan,18-29,Q273C,5,Work through a political party,3.6,273
+Jordan,18-29,Q273C,6,Participate in a protest,13.4,273
+Jordan,18-29,Q273C,7,Virtual campaign,15.9,273
+Jordan,18-29,Q273C,97,Not applicable - nothing is effective,18.3,273
+Jordan,30-49,Q273C,1,Contact gov officials on social media,8.6,525
+Jordan,30-49,Q273C,2,Use family connections with gov officials,30.0,525
+Jordan,30-49,Q273C,3,Contact the media,14.1,525
+Jordan,30-49,Q273C,4,Form a group,7.8,525
+Jordan,30-49,Q273C,5,Work through a political party,2.5,525
+Jordan,30-49,Q273C,6,Participate in a protest,13.2,525
+Jordan,30-49,Q273C,7,Virtual campaign,8.8,525
+Jordan,30-49,Q273C,97,Not applicable - nothing is effective,14.9,525
+Jordan,50+,Q273C,1,Contact gov officials on social media,11.2,333
+Jordan,50+,Q273C,2,Use family connections with gov officials,27.8,333
+Jordan,50+,Q273C,3,Contact the media,11.6,333
+Jordan,50+,Q273C,4,Form a group,4.8,333
+Jordan,50+,Q273C,5,Work through a political party,6.0,333
+Jordan,50+,Q273C,6,Participate in a protest,8.7,333
+Jordan,50+,Q273C,7,Virtual campaign,6.6,333
+Jordan,50+,Q273C,97,Not applicable - nothing is effective,23.2,333
+Jordan,18-29 F,Q273C,1,Contact gov officials on social media,6.9,128
+Jordan,18-29 F,Q273C,2,Use family connections with gov officials,21.3,128
+Jordan,18-29 F,Q273C,3,Contact the media,8.9,128
+Jordan,18-29 F,Q273C,4,Form a group,9.5,128
+Jordan,18-29 F,Q273C,5,Work through a political party,5.1,128
+Jordan,18-29 F,Q273C,6,Participate in a protest,14.2,128
+Jordan,18-29 F,Q273C,7,Virtual campaign,19.3,128
+Jordan,18-29 F,Q273C,97,Not applicable - nothing is effective,14.9,128
+Jordan,18-29 M,Q273C,1,Contact gov officials on social media,14.0,145
+Jordan,18-29 M,Q273C,2,Use family connections with gov officials,23.8,145
+Jordan,18-29 M,Q273C,3,Contact the media,9.5,145
+Jordan,18-29 M,Q273C,4,Form a group,3.0,145
+Jordan,18-29 M,Q273C,5,Work through a political party,2.5,145
+Jordan,18-29 M,Q273C,6,Participate in a protest,12.9,145
+Jordan,18-29 M,Q273C,7,Virtual campaign,13.5,145
+Jordan,18-29 M,Q273C,97,Not applicable - nothing is effective,20.7,145
+Jordan,50+ F,Q273C,1,Contact gov officials on social media,15.4,152
+Jordan,50+ F,Q273C,2,Use family connections with gov officials,28.4,152
+Jordan,50+ F,Q273C,3,Contact the media,15.9,152
+Jordan,50+ F,Q273C,4,Form a group,4.4,152
+Jordan,50+ F,Q273C,5,Work through a political party,7.2,152
+Jordan,50+ F,Q273C,6,Participate in a protest,3.9,152
+Jordan,50+ F,Q273C,7,Virtual campaign,5.3,152
+Jordan,50+ F,Q273C,97,Not applicable - nothing is effective,19.6,152
+Jordan,50+ M,Q273C,1,Contact gov officials on social media,7.7,181
+Jordan,50+ M,Q273C,2,Use family connections with gov officials,27.2,181
+Jordan,50+ M,Q273C,3,Contact the media,8.0,181
+Jordan,50+ M,Q273C,4,Form a group,5.1,181
+Jordan,50+ M,Q273C,5,Work through a political party,4.9,181
+Jordan,50+ M,Q273C,6,Participate in a protest,12.9,181
+Jordan,50+ M,Q273C,7,Virtual campaign,7.8,181
+Jordan,50+ M,Q273C,97,Not applicable - nothing is effective,26.4,181
+Kuwait,all,Q273C_KUW,1,Contact gov officials on social media,8.6,580
+Kuwait,all,Q273C_KUW,2,Use family connections with gov officials,12.5,580
+Kuwait,all,Q273C_KUW,3,Contact the media,9.3,580
+Kuwait,all,Q273C_KUW,4,Form a group,3.6,580
+Kuwait,all,Q273C_KUW,5,Work through a political movement,4.2,580
+Kuwait,all,Q273C_KUW,7,Virtual campaign,12.4,580
+Kuwait,all,Q273C_KUW,8,Work through the National Assembly,42.2,580
+Kuwait,all,Q273C_KUW,97,Not applicable - nothing is effective,7.3,580
+Kuwait,18-29,Q273C_KUW,1,Contact gov officials on social media,12.6,157
+Kuwait,18-29,Q273C_KUW,2,Use family connections with gov officials,14.6,157
+Kuwait,18-29,Q273C_KUW,3,Contact the media,7.5,157
+Kuwait,18-29,Q273C_KUW,4,Form a group,2.2,157
+Kuwait,18-29,Q273C_KUW,5,Work through a political movement,2.6,157
+Kuwait,18-29,Q273C_KUW,7,Virtual campaign,11.7,157
+Kuwait,18-29,Q273C_KUW,8,Work through the National Assembly,41.4,157
+Kuwait,18-29,Q273C_KUW,97,Not applicable - nothing is effective,7.3,157
+Kuwait,30-49,Q273C_KUW,1,Contact gov officials on social media,7.4,243
+Kuwait,30-49,Q273C_KUW,2,Use family connections with gov officials,10.2,243
+Kuwait,30-49,Q273C_KUW,3,Contact the media,12.6,243
+Kuwait,30-49,Q273C_KUW,4,Form a group,4.6,243
+Kuwait,30-49,Q273C_KUW,5,Work through a political movement,5.4,243
+Kuwait,30-49,Q273C_KUW,7,Virtual campaign,14.9,243
+Kuwait,30-49,Q273C_KUW,8,Work through the National Assembly,38.5,243
+Kuwait,30-49,Q273C_KUW,97,Not applicable - nothing is effective,6.5,243
+Kuwait,50+,Q273C_KUW,1,Contact gov officials on social media,4.8,180
+Kuwait,50+,Q273C_KUW,2,Use family connections with gov officials,13.4,180
+Kuwait,50+,Q273C_KUW,3,Contact the media,6.6,180
+Kuwait,50+,Q273C_KUW,4,Form a group,3.7,180
+Kuwait,50+,Q273C_KUW,5,Work through a political movement,4.3,180
+Kuwait,50+,Q273C_KUW,7,Virtual campaign,9.5,180
+Kuwait,50+,Q273C_KUW,8,Work through the National Assembly,49.3,180
+Kuwait,50+,Q273C_KUW,97,Not applicable - nothing is effective,8.5,180
+Kuwait,18-29 F,Q273C_KUW,1,Contact gov officials on social media,9.8,90
+Kuwait,18-29 F,Q273C_KUW,2,Use family connections with gov officials,13.8,90
+Kuwait,18-29 F,Q273C_KUW,3,Contact the media,9.1,90
+Kuwait,18-29 F,Q273C_KUW,4,Form a group,2.4,90
+Kuwait,18-29 F,Q273C_KUW,5,Work through a political movement,1.5,90
+Kuwait,18-29 F,Q273C_KUW,7,Virtual campaign,11.4,90
+Kuwait,18-29 F,Q273C_KUW,8,Work through the National Assembly,44.8,90
+Kuwait,18-29 F,Q273C_KUW,97,Not applicable - nothing is effective,7.3,90
+Kuwait,18-29 M,Q273C_KUW,1,Contact gov officials on social media,16.9,67
+Kuwait,18-29 M,Q273C_KUW,2,Use family connections with gov officials,15.8,67
+Kuwait,18-29 M,Q273C_KUW,3,Contact the media,5.0,67
+Kuwait,18-29 M,Q273C_KUW,4,Form a group,2.0,67
+Kuwait,18-29 M,Q273C_KUW,5,Work through a political movement,4.5,67
+Kuwait,18-29 M,Q273C_KUW,7,Virtual campaign,12.2,67
+Kuwait,18-29 M,Q273C_KUW,8,Work through the National Assembly,36.1,67
+Kuwait,18-29 M,Q273C_KUW,97,Not applicable - nothing is effective,7.4,67
+Kuwait,50+ F,Q273C_KUW,1,Contact gov officials on social media,2.1,88
+Kuwait,50+ F,Q273C_KUW,2,Use family connections with gov officials,16.5,88
+Kuwait,50+ F,Q273C_KUW,3,Contact the media,6.9,88
+Kuwait,50+ F,Q273C_KUW,4,Form a group,1.4,88
+Kuwait,50+ F,Q273C_KUW,5,Work through a political movement,2.7,88
+Kuwait,50+ F,Q273C_KUW,7,Virtual campaign,8.1,88
+Kuwait,50+ F,Q273C_KUW,8,Work through the National Assembly,53.8,88
+Kuwait,50+ F,Q273C_KUW,97,Not applicable - nothing is effective,8.5,88
+Kuwait,50+ M,Q273C_KUW,1,Contact gov officials on social media,7.8,92
+Kuwait,50+ M,Q273C_KUW,2,Use family connections with gov officials,9.9,92
+Kuwait,50+ M,Q273C_KUW,3,Contact the media,6.2,92
+Kuwait,50+ M,Q273C_KUW,4,Form a group,6.3,92
+Kuwait,50+ M,Q273C_KUW,5,Work through a political movement,6.2,92
+Kuwait,50+ M,Q273C_KUW,7,Virtual campaign,10.9,92
+Kuwait,50+ M,Q273C_KUW,8,Work through the National Assembly,44.2,92
+Kuwait,50+ M,Q273C_KUW,97,Not applicable - nothing is effective,8.5,92
+Lebanon,all,Q273C,1,Contact gov officials on social media,6.7,1142
+Lebanon,all,Q273C,2,Use family connections with gov officials,13.2,1142
+Lebanon,all,Q273C,3,Contact the media,5.8,1142
+Lebanon,all,Q273C,4,Form a group,8.0,1142
+Lebanon,all,Q273C,5,Work through a political party,10.7,1142
+Lebanon,all,Q273C,6,Participate in a protest,24.6,1142
+Lebanon,all,Q273C,7,Virtual campaign,9.4,1142
+Lebanon,all,Q273C,97,Not applicable - nothing is effective,21.7,1142
+Lebanon,18-29,Q273C,1,Contact gov officials on social media,6.2,281
+Lebanon,18-29,Q273C,2,Use family connections with gov officials,13.4,281
+Lebanon,18-29,Q273C,3,Contact the media,6.4,281
+Lebanon,18-29,Q273C,4,Form a group,10.9,281
+Lebanon,18-29,Q273C,5,Work through a political party,8.3,281
+Lebanon,18-29,Q273C,6,Participate in a protest,25.9,281
+Lebanon,18-29,Q273C,7,Virtual campaign,12.9,281
+Lebanon,18-29,Q273C,97,Not applicable - nothing is effective,16.0,281
+Lebanon,30-49,Q273C,1,Contact gov officials on social media,6.5,477
+Lebanon,30-49,Q273C,2,Use family connections with gov officials,11.8,477
+Lebanon,30-49,Q273C,3,Contact the media,4.7,477
+Lebanon,30-49,Q273C,4,Form a group,6.5,477
+Lebanon,30-49,Q273C,5,Work through a political party,12.2,477
+Lebanon,30-49,Q273C,6,Participate in a protest,23.0,477
+Lebanon,30-49,Q273C,7,Virtual campaign,10.3,477
+Lebanon,30-49,Q273C,97,Not applicable - nothing is effective,25.0,477
+Lebanon,50+,Q273C,1,Contact gov officials on social media,7.3,384
+Lebanon,50+,Q273C,2,Use family connections with gov officials,14.6,384
+Lebanon,50+,Q273C,3,Contact the media,6.5,384
+Lebanon,50+,Q273C,4,Form a group,6.6,384
+Lebanon,50+,Q273C,5,Work through a political party,11.5,384
+Lebanon,50+,Q273C,6,Participate in a protest,25.1,384
+Lebanon,50+,Q273C,7,Virtual campaign,4.5,384
+Lebanon,50+,Q273C,97,Not applicable - nothing is effective,23.9,384
+Lebanon,18-29 F,Q273C,1,Contact gov officials on social media,7.0,152
+Lebanon,18-29 F,Q273C,2,Use family connections with gov officials,15.9,152
+Lebanon,18-29 F,Q273C,3,Contact the media,7.9,152
+Lebanon,18-29 F,Q273C,4,Form a group,11.3,152
+Lebanon,18-29 F,Q273C,5,Work through a political party,5.3,152
+Lebanon,18-29 F,Q273C,6,Participate in a protest,25.5,152
+Lebanon,18-29 F,Q273C,7,Virtual campaign,10.1,152
+Lebanon,18-29 F,Q273C,97,Not applicable - nothing is effective,17.1,152
+Lebanon,18-29 M,Q273C,1,Contact gov officials on social media,5.3,129
+Lebanon,18-29 M,Q273C,2,Use family connections with gov officials,10.8,129
+Lebanon,18-29 M,Q273C,3,Contact the media,4.9,129
+Lebanon,18-29 M,Q273C,4,Form a group,10.5,129
+Lebanon,18-29 M,Q273C,5,Work through a political party,11.4,129
+Lebanon,18-29 M,Q273C,6,Participate in a protest,26.4,129
+Lebanon,18-29 M,Q273C,7,Virtual campaign,15.9,129
+Lebanon,18-29 M,Q273C,97,Not applicable - nothing is effective,14.8,129
+Lebanon,50+ F,Q273C,1,Contact gov officials on social media,5.9,183
+Lebanon,50+ F,Q273C,2,Use family connections with gov officials,14.0,183
+Lebanon,50+ F,Q273C,3,Contact the media,6.1,183
+Lebanon,50+ F,Q273C,4,Form a group,8.4,183
+Lebanon,50+ F,Q273C,5,Work through a political party,9.9,183
+Lebanon,50+ F,Q273C,6,Participate in a protest,30.5,183
+Lebanon,50+ F,Q273C,7,Virtual campaign,5.8,183
+Lebanon,50+ F,Q273C,97,Not applicable - nothing is effective,19.5,183
+Lebanon,50+ M,Q273C,1,Contact gov officials on social media,8.5,201
+Lebanon,50+ M,Q273C,2,Use family connections with gov officials,15.0,201
+Lebanon,50+ M,Q273C,3,Contact the media,6.9,201
+Lebanon,50+ M,Q273C,4,Form a group,5.1,201
+Lebanon,50+ M,Q273C,5,Work through a political party,12.9,201
+Lebanon,50+ M,Q273C,6,Participate in a protest,20.5,201
+Lebanon,50+ M,Q273C,7,Virtual campaign,3.5,201
+Lebanon,50+ M,Q273C,97,Not applicable - nothing is effective,27.7,201
+Mauritania,all,Q273C,1,Contact gov officials on social media,5.9,579
+Mauritania,all,Q273C,2,Use family connections with gov officials,26.0,579
+Mauritania,all,Q273C,3,Contact the media,6.6,579
+Mauritania,all,Q273C,4,Form a group,11.6,579
+Mauritania,all,Q273C,5,Work through a political party,15.6,579
+Mauritania,all,Q273C,6,Participate in a protest,16.3,579
+Mauritania,all,Q273C,7,Virtual campaign,12.1,579
+Mauritania,all,Q273C,97,Not applicable - nothing is effective,6.0,579
+Mauritania,18-29,Q273C,1,Contact gov officials on social media,2.8,218
+Mauritania,18-29,Q273C,2,Use family connections with gov officials,26.8,218
+Mauritania,18-29,Q273C,3,Contact the media,4.5,218
+Mauritania,18-29,Q273C,4,Form a group,14.6,218
+Mauritania,18-29,Q273C,5,Work through a political party,16.0,218
+Mauritania,18-29,Q273C,6,Participate in a protest,16.1,218
+Mauritania,18-29,Q273C,7,Virtual campaign,13.6,218
+Mauritania,18-29,Q273C,97,Not applicable - nothing is effective,5.6,218
+Mauritania,30-49,Q273C,1,Contact gov officials on social media,10.7,256
+Mauritania,30-49,Q273C,2,Use family connections with gov officials,21.4,256
+Mauritania,30-49,Q273C,3,Contact the media,5.1,256
+Mauritania,30-49,Q273C,4,Form a group,8.0,256
+Mauritania,30-49,Q273C,5,Work through a political party,15.8,256
+Mauritania,30-49,Q273C,6,Participate in a protest,17.5,256
+Mauritania,30-49,Q273C,7,Virtual campaign,14.7,256
+Mauritania,30-49,Q273C,97,Not applicable - nothing is effective,6.8,256
+Mauritania,50+,Q273C,1,Contact gov officials on social media,4.6,98
+Mauritania,50+,Q273C,2,Use family connections with gov officials,34.6,98
+Mauritania,50+,Q273C,3,Contact the media,11.7,98
+Mauritania,50+,Q273C,4,Form a group,10.1,98
+Mauritania,50+,Q273C,5,Work through a political party,14.1,98
+Mauritania,50+,Q273C,6,Participate in a protest,15.1,98
+Mauritania,50+,Q273C,7,Virtual campaign,4.2,98
+Mauritania,50+,Q273C,97,Not applicable - nothing is effective,5.6,98
+Mauritania,18-29 F,Q273C,1,Contact gov officials on social media,2.2,107
+Mauritania,18-29 F,Q273C,2,Use family connections with gov officials,28.9,107
+Mauritania,18-29 F,Q273C,3,Contact the media,2.9,107
+Mauritania,18-29 F,Q273C,4,Form a group,7.1,107
+Mauritania,18-29 F,Q273C,5,Work through a political party,21.7,107
+Mauritania,18-29 F,Q273C,6,Participate in a protest,14.5,107
+Mauritania,18-29 F,Q273C,7,Virtual campaign,15.6,107
+Mauritania,18-29 F,Q273C,97,Not applicable - nothing is effective,7.1,107
+Mauritania,18-29 M,Q273C,1,Contact gov officials on social media,3.4,111
+Mauritania,18-29 M,Q273C,2,Use family connections with gov officials,24.8,111
+Mauritania,18-29 M,Q273C,3,Contact the media,6.1,111
+Mauritania,18-29 M,Q273C,4,Form a group,22.0,111
+Mauritania,18-29 M,Q273C,5,Work through a political party,10.2,111
+Mauritania,18-29 M,Q273C,6,Participate in a protest,17.7,111
+Mauritania,18-29 M,Q273C,7,Virtual campaign,11.6,111
+Mauritania,18-29 M,Q273C,97,Not applicable - nothing is effective,4.1,111
+Mauritania,50+ F,Q273C,1,Contact gov officials on social media,,41
+Mauritania,50+ F,Q273C,2,Use family connections with gov officials,,41
+Mauritania,50+ F,Q273C,3,Contact the media,,41
+Mauritania,50+ F,Q273C,4,Form a group,,41
+Mauritania,50+ F,Q273C,5,Work through a political party,,41
+Mauritania,50+ F,Q273C,6,Participate in a protest,,41
+Mauritania,50+ F,Q273C,7,Virtual campaign,,41
+Mauritania,50+ F,Q273C,97,Not applicable - nothing is effective,,41
+Mauritania,50+ M,Q273C,1,Contact gov officials on social media,7.6,57
+Mauritania,50+ M,Q273C,2,Use family connections with gov officials,23.5,57
+Mauritania,50+ M,Q273C,3,Contact the media,9.0,57
+Mauritania,50+ M,Q273C,4,Form a group,13.5,57
+Mauritania,50+ M,Q273C,5,Work through a political party,11.6,57
+Mauritania,50+ M,Q273C,6,Participate in a protest,22.0,57
+Mauritania,50+ M,Q273C,7,Virtual campaign,5.0,57
+Mauritania,50+ M,Q273C,97,Not applicable - nothing is effective,7.7,57
+Morocco,all,Q273C,1,Contact gov officials on social media,6.1,1215
+Morocco,all,Q273C,2,Use family connections with gov officials,7.3,1215
+Morocco,all,Q273C,3,Contact the media,10.6,1215
+Morocco,all,Q273C,4,Form a group,11.6,1215
+Morocco,all,Q273C,5,Work through a political party,11.1,1215
+Morocco,all,Q273C,6,Participate in a protest,31.0,1215
+Morocco,all,Q273C,7,Virtual campaign,11.4,1215
+Morocco,all,Q273C,97,Not applicable - nothing is effective,10.9,1215
+Morocco,18-29,Q273C,1,Contact gov officials on social media,7.4,444
+Morocco,18-29,Q273C,2,Use family connections with gov officials,4.6,444
+Morocco,18-29,Q273C,3,Contact the media,8.7,444
+Morocco,18-29,Q273C,4,Form a group,10.4,444
+Morocco,18-29,Q273C,5,Work through a political party,9.9,444
+Morocco,18-29,Q273C,6,Participate in a protest,33.1,444
+Morocco,18-29,Q273C,7,Virtual campaign,15.3,444
+Morocco,18-29,Q273C,97,Not applicable - nothing is effective,10.7,444
+Morocco,30-49,Q273C,1,Contact gov officials on social media,4.8,461
+Morocco,30-49,Q273C,2,Use family connections with gov officials,7.9,461
+Morocco,30-49,Q273C,3,Contact the media,12.7,461
+Morocco,30-49,Q273C,4,Form a group,12.2,461
+Morocco,30-49,Q273C,5,Work through a political party,12.8,461
+Morocco,30-49,Q273C,6,Participate in a protest,30.5,461
+Morocco,30-49,Q273C,7,Virtual campaign,10.8,461
+Morocco,30-49,Q273C,97,Not applicable - nothing is effective,8.4,461
+Morocco,50+,Q273C,1,Contact gov officials on social media,6.4,259
+Morocco,50+,Q273C,2,Use family connections with gov officials,11.3,259
+Morocco,50+,Q273C,3,Contact the media,11.2,259
+Morocco,50+,Q273C,4,Form a group,13.2,259
+Morocco,50+,Q273C,5,Work through a political party,10.1,259
+Morocco,50+,Q273C,6,Participate in a protest,24.4,259
+Morocco,50+,Q273C,7,Virtual campaign,8.1,259
+Morocco,50+,Q273C,97,Not applicable - nothing is effective,15.2,259
+Morocco,18-29 F,Q273C,1,Contact gov officials on social media,9.7,244
+Morocco,18-29 F,Q273C,2,Use family connections with gov officials,6.2,244
+Morocco,18-29 F,Q273C,3,Contact the media,5.2,244
+Morocco,18-29 F,Q273C,4,Form a group,9.9,244
+Morocco,18-29 F,Q273C,5,Work through a political party,9.8,244
+Morocco,18-29 F,Q273C,6,Participate in a protest,34.9,244
+Morocco,18-29 F,Q273C,7,Virtual campaign,13.1,244
+Morocco,18-29 F,Q273C,97,Not applicable - nothing is effective,11.2,244
+Morocco,18-29 M,Q273C,1,Contact gov officials on social media,4.5,200
+Morocco,18-29 M,Q273C,2,Use family connections with gov officials,2.4,200
+Morocco,18-29 M,Q273C,3,Contact the media,13.1,200
+Morocco,18-29 M,Q273C,4,Form a group,11.1,200
+Morocco,18-29 M,Q273C,5,Work through a political party,10.1,200
+Morocco,18-29 M,Q273C,6,Participate in a protest,30.8,200
+Morocco,18-29 M,Q273C,7,Virtual campaign,18.1,200
+Morocco,18-29 M,Q273C,97,Not applicable - nothing is effective,9.9,200
+Morocco,50+ F,Q273C,1,Contact gov officials on social media,8.8,110
+Morocco,50+ F,Q273C,2,Use family connections with gov officials,6.5,110
+Morocco,50+ F,Q273C,3,Contact the media,16.7,110
+Morocco,50+ F,Q273C,4,Form a group,14.0,110
+Morocco,50+ F,Q273C,5,Work through a political party,7.2,110
+Morocco,50+ F,Q273C,6,Participate in a protest,21.8,110
+Morocco,50+ F,Q273C,7,Virtual campaign,7.7,110
+Morocco,50+ F,Q273C,97,Not applicable - nothing is effective,17.3,110
+Morocco,50+ M,Q273C,1,Contact gov officials on social media,4.5,149
+Morocco,50+ M,Q273C,2,Use family connections with gov officials,15.1,149
+Morocco,50+ M,Q273C,3,Contact the media,6.9,149
+Morocco,50+ M,Q273C,4,Form a group,12.5,149
+Morocco,50+ M,Q273C,5,Work through a political party,12.4,149
+Morocco,50+ M,Q273C,6,Participate in a protest,26.6,149
+Morocco,50+ M,Q273C,7,Virtual campaign,8.4,149
+Morocco,50+ M,Q273C,97,Not applicable - nothing is effective,13.5,149
+Palestine,all,Q273C,1,Contact gov officials on social media,10.0,547
+Palestine,all,Q273C,2,Use family connections with gov officials,16.2,547
+Palestine,all,Q273C,3,Contact the media,9.7,547
+Palestine,all,Q273C,4,Form a group,12.1,547
+Palestine,all,Q273C,5,Work through a political party,6.4,547
+Palestine,all,Q273C,6,Participate in a protest,15.5,547
+Palestine,all,Q273C,7,Virtual campaign,13.4,547
+Palestine,all,Q273C,97,Not applicable - nothing is effective,16.6,547
+Palestine,18-29,Q273C,1,Contact gov officials on social media,10.5,176
+Palestine,18-29,Q273C,2,Use family connections with gov officials,18.7,176
+Palestine,18-29,Q273C,3,Contact the media,9.1,176
+Palestine,18-29,Q273C,4,Form a group,11.5,176
+Palestine,18-29,Q273C,5,Work through a political party,7.8,176
+Palestine,18-29,Q273C,6,Participate in a protest,11.3,176
+Palestine,18-29,Q273C,7,Virtual campaign,16.1,176
+Palestine,18-29,Q273C,97,Not applicable - nothing is effective,15.0,176
+Palestine,30-49,Q273C,1,Contact gov officials on social media,9.3,279
+Palestine,30-49,Q273C,2,Use family connections with gov officials,14.8,279
+Palestine,30-49,Q273C,3,Contact the media,11.3,279
+Palestine,30-49,Q273C,4,Form a group,11.4,279
+Palestine,30-49,Q273C,5,Work through a political party,6.5,279
+Palestine,30-49,Q273C,6,Participate in a protest,16.9,279
+Palestine,30-49,Q273C,7,Virtual campaign,12.3,279
+Palestine,30-49,Q273C,97,Not applicable - nothing is effective,17.5,279
+Palestine,50+,Q273C,1,Contact gov officials on social media,11.4,92
+Palestine,50+,Q273C,2,Use family connections with gov officials,15.6,92
+Palestine,50+,Q273C,3,Contact the media,5.9,92
+Palestine,50+,Q273C,4,Form a group,15.6,92
+Palestine,50+,Q273C,5,Work through a political party,3.5,92
+Palestine,50+,Q273C,6,Participate in a protest,19.6,92
+Palestine,50+,Q273C,7,Virtual campaign,11.6,92
+Palestine,50+,Q273C,97,Not applicable - nothing is effective,16.9,92
+Palestine,18-29 F,Q273C,1,Contact gov officials on social media,8.6,93
+Palestine,18-29 F,Q273C,2,Use family connections with gov officials,20.9,93
+Palestine,18-29 F,Q273C,3,Contact the media,8.6,93
+Palestine,18-29 F,Q273C,4,Form a group,12.1,93
+Palestine,18-29 F,Q273C,5,Work through a political party,7.2,93
+Palestine,18-29 F,Q273C,6,Participate in a protest,12.2,93
+Palestine,18-29 F,Q273C,7,Virtual campaign,16.9,93
+Palestine,18-29 F,Q273C,97,Not applicable - nothing is effective,13.5,93
+Palestine,18-29 M,Q273C,1,Contact gov officials on social media,12.7,83
+Palestine,18-29 M,Q273C,2,Use family connections with gov officials,16.2,83
+Palestine,18-29 M,Q273C,3,Contact the media,9.7,83
+Palestine,18-29 M,Q273C,4,Form a group,10.8,83
+Palestine,18-29 M,Q273C,5,Work through a political party,8.4,83
+Palestine,18-29 M,Q273C,6,Participate in a protest,10.2,83
+Palestine,18-29 M,Q273C,7,Virtual campaign,15.2,83
+Palestine,18-29 M,Q273C,97,Not applicable - nothing is effective,16.8,83
+Palestine,50+ F,Q273C,1,Contact gov officials on social media,,34
+Palestine,50+ F,Q273C,2,Use family connections with gov officials,,34
+Palestine,50+ F,Q273C,3,Contact the media,,34
+Palestine,50+ F,Q273C,4,Form a group,,34
+Palestine,50+ F,Q273C,5,Work through a political party,,34
+Palestine,50+ F,Q273C,6,Participate in a protest,,34
+Palestine,50+ F,Q273C,7,Virtual campaign,,34
+Palestine,50+ F,Q273C,97,Not applicable - nothing is effective,,34
+Palestine,50+ M,Q273C,1,Contact gov officials on social media,10.3,58
+Palestine,50+ M,Q273C,2,Use family connections with gov officials,14.0,58
+Palestine,50+ M,Q273C,3,Contact the media,7.5,58
+Palestine,50+ M,Q273C,4,Form a group,15.1,58
+Palestine,50+ M,Q273C,5,Work through a political party,3.2,58
+Palestine,50+ M,Q273C,6,Participate in a protest,14.6,58
+Palestine,50+ M,Q273C,7,Virtual campaign,13.8,58
+Palestine,50+ M,Q273C,97,Not applicable - nothing is effective,21.4,58
+Tunisia,all,Q273C,1,Contact gov officials on social media,12.5,1152
+Tunisia,all,Q273C,2,Use family connections with gov officials,10.7,1152
+Tunisia,all,Q273C,3,Contact the media,24.0,1152
+Tunisia,all,Q273C,4,Form a group,7.3,1152
+Tunisia,all,Q273C,5,Work through a political party,5.8,1152
+Tunisia,all,Q273C,6,Participate in a protest,16.8,1152
+Tunisia,all,Q273C,7,Virtual campaign,15.1,1152
+Tunisia,all,Q273C,97,Not applicable - nothing is effective,7.8,1152
+Tunisia,18-29,Q273C,1,Contact gov officials on social media,10.3,247
+Tunisia,18-29,Q273C,2,Use family connections with gov officials,11.4,247
+Tunisia,18-29,Q273C,3,Contact the media,23.0,247
+Tunisia,18-29,Q273C,4,Form a group,8.7,247
+Tunisia,18-29,Q273C,5,Work through a political party,4.7,247
+Tunisia,18-29,Q273C,6,Participate in a protest,20.4,247
+Tunisia,18-29,Q273C,7,Virtual campaign,18.0,247
+Tunisia,18-29,Q273C,97,Not applicable - nothing is effective,3.5,247
+Tunisia,30-49,Q273C,1,Contact gov officials on social media,15.1,448
+Tunisia,30-49,Q273C,2,Use family connections with gov officials,11.1,448
+Tunisia,30-49,Q273C,3,Contact the media,21.6,448
+Tunisia,30-49,Q273C,4,Form a group,6.4,448
+Tunisia,30-49,Q273C,5,Work through a political party,5.0,448
+Tunisia,30-49,Q273C,6,Participate in a protest,17.1,448
+Tunisia,30-49,Q273C,7,Virtual campaign,17.3,448
+Tunisia,30-49,Q273C,97,Not applicable - nothing is effective,6.5,448
+Tunisia,50+,Q273C,1,Contact gov officials on social media,13.4,391
+Tunisia,50+,Q273C,2,Use family connections with gov officials,9.2,391
+Tunisia,50+,Q273C,3,Contact the media,27.7,391
+Tunisia,50+,Q273C,4,Form a group,7.8,391
+Tunisia,50+,Q273C,5,Work through a political party,6.1,391
+Tunisia,50+,Q273C,6,Participate in a protest,12.0,391
+Tunisia,50+,Q273C,7,Virtual campaign,10.9,391
+Tunisia,50+,Q273C,97,Not applicable - nothing is effective,13.0,391
+Tunisia,18-29 F,Q273C,1,Contact gov officials on social media,8.7,137
+Tunisia,18-29 F,Q273C,2,Use family connections with gov officials,12.7,137
+Tunisia,18-29 F,Q273C,3,Contact the media,21.8,137
+Tunisia,18-29 F,Q273C,4,Form a group,9.4,137
+Tunisia,18-29 F,Q273C,5,Work through a political party,5.1,137
+Tunisia,18-29 F,Q273C,6,Participate in a protest,18.7,137
+Tunisia,18-29 F,Q273C,7,Virtual campaign,20.6,137
+Tunisia,18-29 F,Q273C,97,Not applicable - nothing is effective,3.0,137
+Tunisia,18-29 M,Q273C,1,Contact gov officials on social media,12.5,110
+Tunisia,18-29 M,Q273C,2,Use family connections with gov officials,9.8,110
+Tunisia,18-29 M,Q273C,3,Contact the media,24.5,110
+Tunisia,18-29 M,Q273C,4,Form a group,7.8,110
+Tunisia,18-29 M,Q273C,5,Work through a political party,4.2,110
+Tunisia,18-29 M,Q273C,6,Participate in a protest,22.7,110
+Tunisia,18-29 M,Q273C,7,Virtual campaign,14.5,110
+Tunisia,18-29 M,Q273C,97,Not applicable - nothing is effective,4.1,110
+Tunisia,50+ F,Q273C,1,Contact gov officials on social media,14.3,162
+Tunisia,50+ F,Q273C,2,Use family connections with gov officials,10.3,162
+Tunisia,50+ F,Q273C,3,Contact the media,23.4,162
+Tunisia,50+ F,Q273C,4,Form a group,7.9,162
+Tunisia,50+ F,Q273C,5,Work through a political party,6.6,162
+Tunisia,50+ F,Q273C,6,Participate in a protest,15.9,162
+Tunisia,50+ F,Q273C,7,Virtual campaign,10.4,162
+Tunisia,50+ F,Q273C,97,Not applicable - nothing is effective,11.1,162
+Tunisia,50+ M,Q273C,1,Contact gov officials on social media,12.6,229
+Tunisia,50+ M,Q273C,2,Use family connections with gov officials,8.3,229
+Tunisia,50+ M,Q273C,3,Contact the media,31.0,229
+Tunisia,50+ M,Q273C,4,Form a group,7.6,229
+Tunisia,50+ M,Q273C,5,Work through a political party,5.6,229
+Tunisia,50+ M,Q273C,6,Participate in a protest,9.1,229
+Tunisia,50+ M,Q273C,7,Virtual campaign,11.3,229
+Tunisia,50+ M,Q273C,97,Not applicable - nothing is effective,14.5,229

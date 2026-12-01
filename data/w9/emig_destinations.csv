@@ -1,0 +1,433 @@
+country,group,destination,share,n
+Egypt,all,Gulf,69.0,235
+Egypt,all,Other Arab,1.2,235
+Egypt,all,Turkey,2.8,235
+Egypt,all,North America,10.1,235
+Egypt,all,Europe,19.7,235
+Egypt,all,Other,6.0,235
+Egypt,18-29,Gulf,67.4,76
+Egypt,18-29,Other Arab,0.0,76
+Egypt,18-29,Turkey,5.5,76
+Egypt,18-29,North America,10.4,76
+Egypt,18-29,Europe,25.0,76
+Egypt,18-29,Other,0.7,76
+Egypt,30-49,Gulf,73.0,124
+Egypt,30-49,Other Arab,1.7,124
+Egypt,30-49,Turkey,0.3,124
+Egypt,30-49,North America,7.0,124
+Egypt,30-49,Europe,17.3,124
+Egypt,30-49,Other,7.5,124
+Egypt,50+,Gulf,,34
+Egypt,50+,Other Arab,,34
+Egypt,50+,Turkey,,34
+Egypt,50+,North America,,34
+Egypt,50+,Europe,,34
+Egypt,50+,Other,,34
+Egypt,18-29 F,Gulf,,17
+Egypt,18-29 F,Other Arab,,17
+Egypt,18-29 F,Turkey,,17
+Egypt,18-29 F,North America,,17
+Egypt,18-29 F,Europe,,17
+Egypt,18-29 F,Other,,17
+Egypt,18-29 M,Gulf,73.0,59
+Egypt,18-29 M,Other Arab,0.0,59
+Egypt,18-29 M,Turkey,2.9,59
+Egypt,18-29 M,North America,13.4,59
+Egypt,18-29 M,Europe,19.2,59
+Egypt,18-29 M,Other,1.0,59
+Egypt,50+ F,Gulf,,1
+Egypt,50+ F,Other Arab,,1
+Egypt,50+ F,Turkey,,1
+Egypt,50+ F,North America,,1
+Egypt,50+ F,Europe,,1
+Egypt,50+ F,Other,,1
+Egypt,50+ M,Gulf,,33
+Egypt,50+ M,Other Arab,,33
+Egypt,50+ M,Turkey,,33
+Egypt,50+ M,North America,,33
+Egypt,50+ M,Europe,,33
+Egypt,50+ M,Other,,33
+Iraq,all,Gulf,10.3,310
+Iraq,all,Other Arab,2.6,310
+Iraq,all,Turkey,15.6,310
+Iraq,all,North America,12.6,310
+Iraq,all,Europe,47.0,310
+Iraq,all,Other,16.6,310
+Iraq,18-29,Gulf,8.5,163
+Iraq,18-29,Other Arab,1.6,163
+Iraq,18-29,Turkey,15.8,163
+Iraq,18-29,North America,13.6,163
+Iraq,18-29,Europe,49.2,163
+Iraq,18-29,Other,16.2,163
+Iraq,30-49,Gulf,11.2,124
+Iraq,30-49,Other Arab,0.8,124
+Iraq,30-49,Turkey,13.7,124
+Iraq,30-49,North America,13.0,124
+Iraq,30-49,Europe,50.4,124
+Iraq,30-49,Other,14.8,124
+Iraq,50+,Gulf,,23
+Iraq,50+,Other Arab,,23
+Iraq,50+,Turkey,,23
+Iraq,50+,North America,,23
+Iraq,50+,Europe,,23
+Iraq,50+,Other,,23
+Iraq,18-29 F,Gulf,7.7,79
+Iraq,18-29 F,Other Arab,3.5,79
+Iraq,18-29 F,Turkey,26.8,79
+Iraq,18-29 F,North America,15.3,79
+Iraq,18-29 F,Europe,36.6,79
+Iraq,18-29 F,Other,20.0,79
+Iraq,18-29 M,Gulf,9.2,84
+Iraq,18-29 M,Other Arab,0.0,84
+Iraq,18-29 M,Turkey,7.0,84
+Iraq,18-29 M,North America,12.2,84
+Iraq,18-29 M,Europe,59.3,84
+Iraq,18-29 M,Other,13.1,84
+Iraq,50+ F,Gulf,,8
+Iraq,50+ F,Other Arab,,8
+Iraq,50+ F,Turkey,,8
+Iraq,50+ F,North America,,8
+Iraq,50+ F,Europe,,8
+Iraq,50+ F,Other,,8
+Iraq,50+ M,Gulf,,15
+Iraq,50+ M,Other Arab,,15
+Iraq,50+ M,Turkey,,15
+Iraq,50+ M,North America,,15
+Iraq,50+ M,Europe,,15
+Iraq,50+ M,Other,,15
+Jordan,all,Gulf,32.9,436
+Jordan,all,Other Arab,0.6,436
+Jordan,all,Turkey,5.5,436
+Jordan,all,North America,59.8,436
+Jordan,all,Europe,23.3,436
+Jordan,all,Other,7.3,436
+Jordan,18-29,Gulf,36.9,134
+Jordan,18-29,Other Arab,0.0,134
+Jordan,18-29,Turkey,6.6,134
+Jordan,18-29,North America,57.6,134
+Jordan,18-29,Europe,27.0,134
+Jordan,18-29,Other,4.5,134
+Jordan,30-49,Gulf,30.6,183
+Jordan,30-49,Other Arab,0.5,183
+Jordan,30-49,Turkey,4.9,183
+Jordan,30-49,North America,61.7,183
+Jordan,30-49,Europe,22.6,183
+Jordan,30-49,Other,7.9,183
+Jordan,50+,Gulf,26.7,119
+Jordan,50+,Other Arab,3.1,119
+Jordan,50+,Turkey,3.3,119
+Jordan,50+,North America,61.3,119
+Jordan,50+,Europe,12.7,119
+Jordan,50+,Other,15.4,119
+Jordan,18-29 F,Gulf,,49
+Jordan,18-29 F,Other Arab,,49
+Jordan,18-29 F,Turkey,,49
+Jordan,18-29 F,North America,,49
+Jordan,18-29 F,Europe,,49
+Jordan,18-29 F,Other,,49
+Jordan,18-29 M,Gulf,28.8,85
+Jordan,18-29 M,Other Arab,0.0,85
+Jordan,18-29 M,Turkey,4.1,85
+Jordan,18-29 M,North America,71.0,85
+Jordan,18-29 M,Europe,31.4,85
+Jordan,18-29 M,Other,3.8,85
+Jordan,50+ F,Gulf,,38
+Jordan,50+ F,Other Arab,,38
+Jordan,50+ F,Turkey,,38
+Jordan,50+ F,North America,,38
+Jordan,50+ F,Europe,,38
+Jordan,50+ F,Other,,38
+Jordan,50+ M,Gulf,20.5,81
+Jordan,50+ M,Other Arab,4.3,81
+Jordan,50+ M,Turkey,2.8,81
+Jordan,50+ M,North America,64.7,81
+Jordan,50+ M,Europe,14.6,81
+Jordan,50+ M,Other,16.2,81
+Lebanon,all,Gulf,33.1,300
+Lebanon,all,Other Arab,1.4,300
+Lebanon,all,Turkey,2.5,300
+Lebanon,all,North America,37.9,300
+Lebanon,all,Europe,47.1,300
+Lebanon,all,Other,26.4,300
+Lebanon,18-29,Gulf,33.3,94
+Lebanon,18-29,Other Arab,0.0,94
+Lebanon,18-29,Turkey,3.2,94
+Lebanon,18-29,North America,29.2,94
+Lebanon,18-29,Europe,44.0,94
+Lebanon,18-29,Other,20.4,94
+Lebanon,30-49,Gulf,32.6,132
+Lebanon,30-49,Other Arab,2.9,132
+Lebanon,30-49,Turkey,1.2,132
+Lebanon,30-49,North America,42.3,132
+Lebanon,30-49,Europe,51.8,132
+Lebanon,30-49,Other,27.2,132
+Lebanon,50+,Gulf,33.5,74
+Lebanon,50+,Other Arab,2.3,74
+Lebanon,50+,Turkey,2.7,74
+Lebanon,50+,North America,48.5,74
+Lebanon,50+,Europe,47.3,74
+Lebanon,50+,Other,36.4,74
+Lebanon,18-29 F,Gulf,30.4,50
+Lebanon,18-29 F,Other Arab,0.0,50
+Lebanon,18-29 F,Turkey,1.6,50
+Lebanon,18-29 F,North America,31.9,50
+Lebanon,18-29 F,Europe,49.9,50
+Lebanon,18-29 F,Other,18.5,50
+Lebanon,18-29 M,Gulf,,44
+Lebanon,18-29 M,Other Arab,,44
+Lebanon,18-29 M,Turkey,,44
+Lebanon,18-29 M,North America,,44
+Lebanon,18-29 M,Europe,,44
+Lebanon,18-29 M,Other,,44
+Lebanon,50+ F,Gulf,,38
+Lebanon,50+ F,Other Arab,,38
+Lebanon,50+ F,Turkey,,38
+Lebanon,50+ F,North America,,38
+Lebanon,50+ F,Europe,,38
+Lebanon,50+ F,Other,,38
+Lebanon,50+ M,Gulf,,36
+Lebanon,50+ M,Other Arab,,36
+Lebanon,50+ M,Turkey,,36
+Lebanon,50+ M,North America,,36
+Lebanon,50+ M,Europe,,36
+Lebanon,50+ M,Other,,36
+Mauritania,all,Gulf,15.6,173
+Mauritania,all,Other Arab,11.6,173
+Mauritania,all,Turkey,3.7,173
+Mauritania,all,North America,46.9,173
+Mauritania,all,Europe,36.3,173
+Mauritania,all,Other,6.5,173
+Mauritania,18-29,Gulf,8.7,93
+Mauritania,18-29,Other Arab,12.0,93
+Mauritania,18-29,Turkey,5.0,93
+Mauritania,18-29,North America,49.3,93
+Mauritania,18-29,Europe,39.2,93
+Mauritania,18-29,Other,7.4,93
+Mauritania,30-49,Gulf,19.3,64
+Mauritania,30-49,Other Arab,8.8,64
+Mauritania,30-49,Turkey,2.5,64
+Mauritania,30-49,North America,54.6,64
+Mauritania,30-49,Europe,30.7,64
+Mauritania,30-49,Other,5.5,64
+Mauritania,50+,Gulf,,15
+Mauritania,50+,Other Arab,,15
+Mauritania,50+,Turkey,,15
+Mauritania,50+,North America,,15
+Mauritania,50+,Europe,,15
+Mauritania,50+,Other,,15
+Mauritania,18-29 F,Gulf,,27
+Mauritania,18-29 F,Other Arab,,27
+Mauritania,18-29 F,Turkey,,27
+Mauritania,18-29 F,North America,,27
+Mauritania,18-29 F,Europe,,27
+Mauritania,18-29 F,Other,,27
+Mauritania,18-29 M,Gulf,5.4,66
+Mauritania,18-29 M,Other Arab,9.3,66
+Mauritania,18-29 M,Turkey,5.8,66
+Mauritania,18-29 M,North America,53.4,66
+Mauritania,18-29 M,Europe,39.3,66
+Mauritania,18-29 M,Other,7.9,66
+Mauritania,50+ F,Gulf,,3
+Mauritania,50+ F,Other Arab,,3
+Mauritania,50+ F,Turkey,,3
+Mauritania,50+ F,North America,,3
+Mauritania,50+ F,Europe,,3
+Mauritania,50+ F,Other,,3
+Mauritania,50+ M,Gulf,,12
+Mauritania,50+ M,Other Arab,,12
+Mauritania,50+ M,Turkey,,12
+Mauritania,50+ M,North America,,12
+Mauritania,50+ M,Europe,,12
+Mauritania,50+ M,Other,,12
+Morocco,all,Gulf,27.4,211
+Morocco,all,Other Arab,1.8,211
+Morocco,all,Turkey,3.1,211
+Morocco,all,North America,39.2,211
+Morocco,all,Europe,47.7,211
+Morocco,all,Other,3.9,211
+Morocco,18-29,Gulf,23.6,101
+Morocco,18-29,Other Arab,3.1,101
+Morocco,18-29,Turkey,3.8,101
+Morocco,18-29,North America,36.0,101
+Morocco,18-29,Europe,52.6,101
+Morocco,18-29,Other,2.1,101
+Morocco,30-49,Gulf,30.3,100
+Morocco,30-49,Other Arab,1.1,100
+Morocco,30-49,Turkey,3.4,100
+Morocco,30-49,North America,43.2,100
+Morocco,30-49,Europe,45.7,100
+Morocco,30-49,Other,1.7,100
+Morocco,50+,Gulf,,10
+Morocco,50+,Other Arab,,10
+Morocco,50+,Turkey,,10
+Morocco,50+,North America,,10
+Morocco,50+,Europe,,10
+Morocco,50+,Other,,10
+Morocco,18-29 F,Gulf,26.5,60
+Morocco,18-29 F,Other Arab,3.8,60
+Morocco,18-29 F,Turkey,3.5,60
+Morocco,18-29 F,North America,24.6,60
+Morocco,18-29 F,Europe,59.7,60
+Morocco,18-29 F,Other,3.6,60
+Morocco,18-29 M,Gulf,,41
+Morocco,18-29 M,Other Arab,,41
+Morocco,18-29 M,Turkey,,41
+Morocco,18-29 M,North America,,41
+Morocco,18-29 M,Europe,,41
+Morocco,18-29 M,Other,,41
+Morocco,50+ F,Gulf,,5
+Morocco,50+ F,Other Arab,,5
+Morocco,50+ F,Turkey,,5
+Morocco,50+ F,North America,,5
+Morocco,50+ F,Europe,,5
+Morocco,50+ F,Other,,5
+Morocco,50+ M,Gulf,,5
+Morocco,50+ M,Other Arab,,5
+Morocco,50+ M,Turkey,,5
+Morocco,50+ M,North America,,5
+Morocco,50+ M,Europe,,5
+Morocco,50+ M,Other,,5
+Palestine,all,Gulf,16.8,198
+Palestine,all,Other Arab,6.5,198
+Palestine,all,Turkey,9.8,198
+Palestine,all,North America,39.8,198
+Palestine,all,Europe,35.9,198
+Palestine,all,Other,10.5,198
+Palestine,18-29,Gulf,18.2,58
+Palestine,18-29,Other Arab,0.7,58
+Palestine,18-29,Turkey,12.2,58
+Palestine,18-29,North America,44.4,58
+Palestine,18-29,Europe,37.2,58
+Palestine,18-29,Other,11.4,58
+Palestine,30-49,Gulf,13.7,108
+Palestine,30-49,Other Arab,9.4,108
+Palestine,30-49,Turkey,8.7,108
+Palestine,30-49,North America,40.5,108
+Palestine,30-49,Europe,38.7,108
+Palestine,30-49,Other,6.0,108
+Palestine,50+,Gulf,,32
+Palestine,50+,Other Arab,,32
+Palestine,50+,Turkey,,32
+Palestine,50+,North America,,32
+Palestine,50+,Europe,,32
+Palestine,50+,Other,,32
+Palestine,18-29 F,Gulf,,27
+Palestine,18-29 F,Other Arab,,27
+Palestine,18-29 F,Turkey,,27
+Palestine,18-29 F,North America,,27
+Palestine,18-29 F,Europe,,27
+Palestine,18-29 F,Other,,27
+Palestine,18-29 M,Gulf,,31
+Palestine,18-29 M,Other Arab,,31
+Palestine,18-29 M,Turkey,,31
+Palestine,18-29 M,North America,,31
+Palestine,18-29 M,Europe,,31
+Palestine,18-29 M,Other,,31
+Palestine,50+ F,Gulf,,12
+Palestine,50+ F,Other Arab,,12
+Palestine,50+ F,Turkey,,12
+Palestine,50+ F,North America,,12
+Palestine,50+ F,Europe,,12
+Palestine,50+ F,Other,,12
+Palestine,50+ M,Gulf,,20
+Palestine,50+ M,Other Arab,,20
+Palestine,50+ M,Turkey,,20
+Palestine,50+ M,North America,,20
+Palestine,50+ M,Europe,,20
+Palestine,50+ M,Other,,20
+Syria,all,Gulf,28.4,323
+Syria,all,Other Arab,14.1,323
+Syria,all,Turkey,23.2,323
+Syria,all,North America,17.0,323
+Syria,all,Europe,35.2,323
+Syria,all,Other,5.5,323
+Syria,18-29,Gulf,29.0,87
+Syria,18-29,Other Arab,9.6,87
+Syria,18-29,Turkey,22.6,87
+Syria,18-29,North America,13.8,87
+Syria,18-29,Europe,42.8,87
+Syria,18-29,Other,8.3,87
+Syria,30-49,Gulf,24.3,168
+Syria,30-49,Other Arab,15.5,168
+Syria,30-49,Turkey,24.8,168
+Syria,30-49,North America,17.1,168
+Syria,30-49,Europe,33.6,168
+Syria,30-49,Other,4.5,168
+Syria,50+,Gulf,32.8,62
+Syria,50+,Other Arab,18.5,62
+Syria,50+,Turkey,21.7,62
+Syria,50+,North America,22.4,62
+Syria,50+,Europe,29.6,62
+Syria,50+,Other,4.0,62
+Syria,18-29 F,Gulf,31.0,53
+Syria,18-29 F,Other Arab,13.3,53
+Syria,18-29 F,Turkey,14.1,53
+Syria,18-29 F,North America,18.5,53
+Syria,18-29 F,Europe,47.8,53
+Syria,18-29 F,Other,10.7,53
+Syria,18-29 M,Gulf,,34
+Syria,18-29 M,Other Arab,,34
+Syria,18-29 M,Turkey,,34
+Syria,18-29 M,North America,,34
+Syria,18-29 M,Europe,,34
+Syria,18-29 M,Other,,34
+Syria,50+ F,Gulf,,20
+Syria,50+ F,Other Arab,,20
+Syria,50+ F,Turkey,,20
+Syria,50+ F,North America,,20
+Syria,50+ F,Europe,,20
+Syria,50+ F,Other,,20
+Syria,50+ M,Gulf,,42
+Syria,50+ M,Other Arab,,42
+Syria,50+ M,Turkey,,42
+Syria,50+ M,North America,,42
+Syria,50+ M,Europe,,42
+Syria,50+ M,Other,,42
+Tunisia,all,Gulf,11.7,378
+Tunisia,all,Other Arab,1.5,378
+Tunisia,all,Turkey,1.2,378
+Tunisia,all,North America,13.3,378
+Tunisia,all,Europe,71.4,378
+Tunisia,all,Other,15.4,378
+Tunisia,18-29,Gulf,15.1,115
+Tunisia,18-29,Other Arab,0.9,115
+Tunisia,18-29,Turkey,2.5,115
+Tunisia,18-29,North America,17.3,115
+Tunisia,18-29,Europe,71.2,115
+Tunisia,18-29,Other,12.6,115
+Tunisia,30-49,Gulf,8.4,174
+Tunisia,30-49,Other Arab,1.8,174
+Tunisia,30-49,Turkey,0.4,174
+Tunisia,30-49,North America,14.6,174
+Tunisia,30-49,Europe,76.2,174
+Tunisia,30-49,Other,14.0,174
+Tunisia,50+,Gulf,11.5,87
+Tunisia,50+,Other Arab,1.9,87
+Tunisia,50+,Turkey,0.8,87
+Tunisia,50+,North America,4.2,87
+Tunisia,50+,Europe,62.2,87
+Tunisia,50+,Other,23.1,87
+Tunisia,18-29 F,Gulf,24.6,51
+Tunisia,18-29 F,Other Arab,2.0,51
+Tunisia,18-29 F,Turkey,5.5,51
+Tunisia,18-29 F,North America,18.7,51
+Tunisia,18-29 F,Europe,61.9,51
+Tunisia,18-29 F,Other,5.7,51
+Tunisia,18-29 M,Gulf,7.0,64
+Tunisia,18-29 M,Other Arab,0.0,64
+Tunisia,18-29 M,Turkey,0.0,64
+Tunisia,18-29 M,North America,16.0,64
+Tunisia,18-29 M,Europe,79.2,64
+Tunisia,18-29 M,Other,18.5,64
+Tunisia,50+ F,Gulf,,29
+Tunisia,50+ F,Other Arab,,29
+Tunisia,50+ F,Turkey,,29
+Tunisia,50+ F,North America,,29
+Tunisia,50+ F,Europe,,29
+Tunisia,50+ F,Other,,29
+Tunisia,50+ M,Gulf,4.7,58
+Tunisia,50+ M,Other Arab,2.6,58
+Tunisia,50+ M,Turkey,0.0,58
+Tunisia,50+ M,North America,5.9,58
+Tunisia,50+ M,Europe,65.4,58
+Tunisia,50+ M,Other,26.8,58

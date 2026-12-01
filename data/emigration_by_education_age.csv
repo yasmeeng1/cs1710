@@ -1,0 +1,49 @@
+country,group,education,value,n
+Iraq,all,Basic or less,22.6,1400
+Iraq,all,Secondary,28.8,556
+Iraq,all,University,36.1,449
+Iraq,18-29,Basic or less,28.0,601
+Iraq,18-29,Secondary,30.5,294
+Iraq,18-29,University,37.5,257
+Jordan,all,Basic or less,28.2,644
+Jordan,all,Secondary,44.8,1224
+Jordan,all,University,50.6,531
+Jordan,18-29,Basic or less,44.1,87
+Jordan,18-29,Secondary,57.0,331
+Jordan,18-29,University,53.8,164
+Kuwait,all,Basic or less,0.0,81
+Kuwait,all,Secondary,14.5,488
+Kuwait,all,University,19.0,640
+Kuwait,18-29,Basic or less,,0
+Kuwait,18-29,Secondary,25.2,137
+Kuwait,18-29,University,27.7,185
+Lebanon,all,Basic or less,29.9,820
+Lebanon,all,Secondary,38.3,953
+Lebanon,all,University,49.1,618
+Lebanon,18-29,Basic or less,54.0,71
+Lebanon,18-29,Secondary,52.4,265
+Lebanon,18-29,University,65.2,259
+Mauritania,all,Basic or less,13.9,595
+Mauritania,all,Secondary,25.7,432
+Mauritania,all,University,39.1,147
+Mauritania,18-29,Basic or less,18.6,141
+Mauritania,18-29,Secondary,30.2,229
+Mauritania,18-29,University,37.1,52
+Morocco,all,Basic or less,28.4,964
+Morocco,all,Secondary,41.6,934
+Morocco,all,University,39.7,505
+Morocco,18-29,Basic or less,51.3,176
+Morocco,18-29,Secondary,58.7,439
+Morocco,18-29,University,52.2,262
+Palestine,all,Basic or less,16.2,276
+Palestine,all,Secondary,26.2,598
+Palestine,all,University,28.7,311
+Palestine,18-29,Basic or less,,44
+Palestine,18-29,Secondary,34.3,247
+Palestine,18-29,University,38.3,113
+Tunisia,all,Basic or less,36.9,1126
+Tunisia,all,Secondary,46.1,798
+Tunisia,all,University,64.5,475
+Tunisia,18-29,Basic or less,66.1,107
+Tunisia,18-29,Secondary,66.9,203
+Tunisia,18-29,University,78.3,171
